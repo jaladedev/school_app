@@ -241,6 +241,25 @@ describe("startRenewalCardPayment", () => {
     });
   });
 
+  it("starts a card payment for a top-up, and records it as a top-up", async () => {
+    cardReady();
+    expect(await startRenewalCardPayment({ reference: "TOP-1A2B3C4D" })).toEqual({
+      ok: true,
+      data: { url: authUrl },
+    });
+    expect(m.startCardCheckout).toHaveBeenCalledWith(CFG, {
+      reference: "TOP-1A2B3C4D",
+      email: "bursar@greenfield.example",
+      returnUrl: "https://school.example.com/dashboard/bursar/renewal?card=returned",
+    });
+    expect(m.writeAuditLog).toHaveBeenCalledWith(
+      expect.objectContaining({
+        action: "license.card_checkout_started",
+        metadata: { topup: "TOP-1A2B3C4D" },
+      })
+    );
+  });
+
   it("follows a proxy's forwarded host and protocol", async () => {
     cardReady();
     m.hdrs.set("x-forwarded-host", "app.greenfield.example");
@@ -262,7 +281,15 @@ describe("startRenewalCardPayment", () => {
 
   it("refuses a reference that is not an invoice's, with nothing started", async () => {
     cardReady();
-    for (const reference of ["", "sub-0a1b2c3d", "SUB-XYZ", "SUB-0A1B2C3D; drop"]) {
+    for (const reference of [
+      "",
+      "sub-0a1b2c3d",
+      "SUB-XYZ",
+      "SUB-0A1B2C3D; drop",
+      "top-1a2b3c4d",
+      "TOP-XYZ",
+      "PSK-0123456789ABCDEF",
+    ]) {
       expect((await startRenewalCardPayment({ reference })).ok).toBe(false);
     }
     expect(m.startCardCheckout).not.toHaveBeenCalled();

@@ -28,13 +28,13 @@
 - [ ] Decide: should the school's admins be able to deactivate the support account? Today it is reactivated on every session.
 - [x] The login page now shows a message for `?reason=support-session-ended` (and `deactivated`).
 - [ ] Audit `view` entries mean "opened or prefetched" (Next.js hides prefetch signals from middleware); decide whether that wording needs to reach the schools.
-- [ ] Control plane: build link signing with `lib/impersonation.ts` (`signImpersonationToken`).
+- [x] Control plane: build link signing with `lib/impersonation.ts` (`signImpersonationToken`). Done in the control plane (`lib/impersonation.ts`, `lib/actions/support.ts`).
 
 ## Containers and deploy
 
-- [ ] `/api/health` is shallow (config only). Consider a deep check (database reachable, `school_license` present) and reporting `SCHOOL_SLUG` so a mismatched env file is caught.
+- [x] `/api/health?deep=1` checks the database and `school_license`, and the response reports `SCHOOL_SLUG`, so a mismatched env file is caught.
 - [ ] Make the new CI jobs (`sql-tests`, `docker-smoke`) required checks on `main`.
-- [ ] `TELEGRAM_BOT_TOKEN` is still a planned, unvalidated variable.
+- [x] `TELEGRAM_BOT_TOKEN` is used (`lib/telegram.ts`). It is optional and read directly, like `RESEND_API_KEY`, so it is deliberately not validated in `env.server.ts`.
 
 ## Later (from the plan)
 

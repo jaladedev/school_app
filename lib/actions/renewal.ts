@@ -106,14 +106,16 @@ export async function submitRenewalClaim(formData: FormData) {
   });
 }
 
-/** Starts a card payment for one invoice and returns the Paystack page to open. */
+/** Starts a card payment for one invoice or top-up and returns the Paystack page to open. */
 export async function startRenewalCardPayment(input: { reference: string }) {
   return runAction(async () => {
     await guard();
     const cfg = config();
     const user = await getAuthenticatedUser();
     if (!user.email) throw new Error("Your account has no email address to send the receipt to.");
-    if (!/^SUB-[0-9A-F]{8}$/.test(input.reference)) throw new Error("Choose which invoice to pay.");
+    if (!/^(SUB|TOP)-[0-9A-F]{8}$/.test(input.reference)) {
+      throw new Error("Choose which invoice to pay.");
+    }
 
     // Where Paystack sends the payer afterwards: this same page, on the host they used.
     const h = await headers();
@@ -131,7 +133,9 @@ export async function startRenewalCardPayment(input: { reference: string }) {
       entityId: user.id,
       action: "license.card_checkout_started",
       actorId: user.id,
-      metadata: { invoice: input.reference },
+      metadata: input.reference.startsWith("TOP-")
+        ? { topup: input.reference }
+        : { invoice: input.reference },
     });
     return { url: authorizationUrl };
   });

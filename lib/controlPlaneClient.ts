@@ -115,6 +115,19 @@ const invoicesSchema = z.object({
       ),
     })
   ),
+  // Extra students invoiced on a paid invoice, waiting for payment. A control plane that
+  // does not know about top-ups yet sends none.
+  topups: z
+    .array(
+      z.object({
+        reference: z.string(),
+        invoice_reference: z.string(),
+        session: z.string(),
+        extra_students: z.number().int(),
+        amount_kobo: z.number().int(),
+      })
+    )
+    .default([]),
   pay_to: z.object({ name: z.string(), lines: z.array(z.string()) }),
   card_enabled: z.boolean(),
   proof_enabled: z.boolean(),
@@ -223,7 +236,11 @@ export async function submitClaim(
   return { claimId: String(json.claim_id ?? "") };
 }
 
-/** Starts a card payment and returns the Paystack page to send the payer to. */
+/**
+ * Starts a card payment and returns the Paystack page to send the payer to. The
+ * reference is an invoice (SUB-...) or a top-up (TOP-...); the amount is never sent,
+ * the control plane reads it.
+ */
 export async function startCardCheckout(
   cfg: ControlPlaneConfig,
   input: { reference: string; email: string; returnUrl: string },
@@ -234,7 +251,9 @@ export async function startCardCheckout(
     "/api/paystack/checkout",
     "checkout-v1",
     {
-      subscription_reference: input.reference,
+      ...(input.reference.startsWith("TOP-")
+        ? { topup_reference: input.reference }
+        : { subscription_reference: input.reference }),
       payer_email: input.email,
       return_url: input.returnUrl,
     },

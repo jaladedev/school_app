@@ -157,6 +157,29 @@ describe("fetchOpenInvoices", () => {
     expect(lastCall(f)[0].pathname).toBe("/api/invoices");
   });
 
+  it("treats a control plane that does not know about top-ups as having none", async () => {
+    const f = vi.fn(async () => json(invoicesReply));
+    expect((await fetchOpenInvoices(cfg, { fetchImpl: asFetch(f) })).topups).toEqual([]);
+  });
+
+  it("reads the open top-ups, each with the paid invoice it belongs to", async () => {
+    const topup = {
+      reference: "TOP-1A2B3C4D",
+      invoice_reference: "SUB-0A1B2C3D",
+      session: "2026/2027",
+      extra_students: 12,
+      amount_kobo: 60_000,
+    };
+    const f = vi.fn(async () => json({ ...invoicesReply, topups: [topup] }));
+    expect((await fetchOpenInvoices(cfg, { fetchImpl: asFetch(f) })).topups).toEqual([topup]);
+    const bad = vi.fn(async () =>
+      json({ ...invoicesReply, topups: [{ ...topup, amount_kobo: "60000" }] })
+    );
+    await expect(fetchOpenInvoices(cfg, { fetchImpl: asFetch(bad) })).rejects.toThrow(
+      /not responding/
+    );
+  });
+
   it("refuses a reply that is not the shape it expects, rather than showing half of it", async () => {
     const f = vi.fn(async () => json({ ...invoicesReply, invoices: [{ reference: "x" }] }));
     await expect(fetchOpenInvoices(cfg, { fetchImpl: asFetch(f) })).rejects.toThrow(
@@ -301,6 +324,21 @@ describe("startCardCheckout", () => {
     });
     expect(JSON.parse(lastCall(f)[1].body as string)).toEqual({
       subscription_reference: "SUB-0A1B2C3D",
+      payer_email: "bursar@greenfield.example",
+      return_url: "https://s.example/r",
+    });
+  });
+  it("sends a top-up's reference as topup_reference, never as an invoice", async () => {
+    const f = vi.fn(async () =>
+      json({ ok: true, authorization_url: "https://checkout.paystack.com/abc" }, 201)
+    );
+    await startCardCheckout(
+      cfg,
+      { ...input, reference: "TOP-1A2B3C4D" },
+      { fetchImpl: asFetch(f) }
+    );
+    expect(JSON.parse(lastCall(f)[1].body as string)).toEqual({
+      topup_reference: "TOP-1A2B3C4D",
       payer_email: "bursar@greenfield.example",
       return_url: "https://s.example/r",
     });

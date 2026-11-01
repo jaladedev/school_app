@@ -1,4 +1,5 @@
 import { RenewalPanel } from "@/components/RenewalPanel";
+import { RenewalTopups } from "@/components/RenewalTopups";
 import { EmptyState } from "@/components/EmptyState";
 import { STATUS_LABELS } from "@/lib/license";
 import { getLicenseInfo } from "@/lib/licenseInfo";
@@ -65,9 +66,11 @@ export default async function RenewalPage({
         <p className="rounded-lg bg-clay/10 px-3 py-2 text-sm text-clay">{renewal.message}</p>
       )}
 
-      {renewal.state === "ready" && renewal.data.invoices.length === 0 && (
-        <EmptyState message="Nothing to pay right now. There is no open invoice for your school. When one is issued it will appear here." />
-      )}
+      {renewal.state === "ready" &&
+        renewal.data.invoices.length === 0 &&
+        renewal.data.topups.length === 0 && (
+          <EmptyState message="Nothing to pay right now. There is no open invoice for your school. When one is issued it will appear here." />
+        )}
 
       {renewal.state === "ready" &&
         renewal.data.invoices.map((inv) => (
@@ -90,6 +93,20 @@ export default async function RenewalPage({
             proofEnabled={renewal.data.proof_enabled}
           />
         ))}
+
+      {renewal.state === "ready" && renewal.data.topups.length > 0 && (
+        <RenewalTopups
+          topups={renewal.data.topups.map((t) => ({
+            reference: t.reference,
+            invoiceReference: t.invoice_reference,
+            session: t.session,
+            extraStudents: t.extra_students,
+            amountKobo: t.amount_kobo,
+          }))}
+          payTo={renewal.data.pay_to}
+          cardEnabled={renewal.data.card_enabled}
+        />
+      )}
 
       {renewal.state === "ready" && renewal.receipts.length > 0 && (
         <section className="space-y-2">
