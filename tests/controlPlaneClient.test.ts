@@ -171,7 +171,18 @@ describe("fetchOpenInvoices", () => {
       amount_kobo: 60_000,
     };
     const f = vi.fn(async () => json({ ...invoicesReply, topups: [topup] }));
-    expect((await fetchOpenInvoices(cfg, { fetchImpl: asFetch(f) })).topups).toEqual([topup]);
+    // A control plane that does not say whether a claim is waiting means "none".
+    expect((await fetchOpenInvoices(cfg, { fetchImpl: asFetch(f) })).topups).toEqual([
+      { ...topup, claim_pending: false },
+    ]);
+    const waiting = vi.fn(async () =>
+      json({ ...invoicesReply, topups: [{ ...topup, claim_pending: true }] })
+    );
+    expect((await fetchOpenInvoices(cfg, { fetchImpl: asFetch(waiting) })).topups[0]).toMatchObject(
+      {
+        claim_pending: true,
+      }
+    );
     const bad = vi.fn(async () =>
       json({ ...invoicesReply, topups: [{ ...topup, amount_kobo: "60000" }] })
     );
@@ -263,7 +274,7 @@ describe("uploadProof", () => {
 
 describe("submitClaim", () => {
   const claim = {
-    subscriptionReference: "SUB-0A1B2C3D",
+    reference: "SUB-0A1B2C3D",
     clientRef: "claim-123e4567-e89b-42d3-a456-426614174000",
     amountKobo: 15_500_000,
     sentOn: "2026-10-24",
@@ -283,6 +294,17 @@ describe("submitClaim", () => {
       sender_name: "Greenfield Academy",
       claimed_by: "bursar@greenfield.example",
     });
+  });
+  it("names a top-up by topup_reference, not as an invoice", async () => {
+    const f = vi.fn(async () => json({ ok: true, claim_id: "abc" }, 201));
+    await submitClaim(
+      cfg,
+      { ...claim, reference: "TOP-1A2B3C4D", amountKobo: 500_000 },
+      { fetchImpl: asFetch(f) }
+    );
+    const sent = JSON.parse(lastCall(f)[1].body as string);
+    expect(sent.topup_reference).toBe("TOP-1A2B3C4D");
+    expect(sent).not.toHaveProperty("subscription_reference");
   });
   it("adds the bank reference and proof path when there are some", async () => {
     const f = vi.fn(async () => json({ ok: true, claim_id: "abc" }, 201));

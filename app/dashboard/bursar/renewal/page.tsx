@@ -102,9 +102,11 @@ export default async function RenewalPage({
             session: t.session,
             extraStudents: t.extra_students,
             amountKobo: t.amount_kobo,
+            claimPending: t.claim_pending,
           }))}
           payTo={renewal.data.pay_to}
           cardEnabled={renewal.data.card_enabled}
+          proofEnabled={renewal.data.proof_enabled}
         />
       )}
 

@@ -81,7 +81,7 @@ export async function submitRenewalClaim(formData: FormData) {
 
     const { claimId } = await toPerson("submit claim", () =>
       submitClaim(cfg, {
-        subscriptionReference: parsed.value.reference,
+        reference: parsed.value.reference,
         clientRef,
         amountKobo: parsed.value.amountKobo,
         sentOn: parsed.value.sentOn,
@@ -97,7 +97,9 @@ export async function submitRenewalClaim(formData: FormData) {
       action: "license.claim_submitted",
       actorId: user.id,
       metadata: {
-        invoice: parsed.value.reference,
+        ...(parsed.value.reference.startsWith("TOP-")
+          ? { topup: parsed.value.reference }
+          : { invoice: parsed.value.reference }),
         amount_kobo: parsed.value.amountKobo,
         with_proof: Boolean(proofPath),
       },

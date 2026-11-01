@@ -78,7 +78,7 @@ describe("submitRenewalClaim", () => {
     ready();
     await submitRenewalClaim(form({ payerReference: "NIP123" }));
     expect(m.submitClaim).toHaveBeenCalledWith(CFG, {
-      subscriptionReference: "SUB-0A1B2C3D",
+      reference: "SUB-0A1B2C3D",
       clientRef: CLIENT_REF,
       amountKobo: 15_500_000,
       sentOn: expect.stringMatching(/^\d{4}-\d{2}-\d{2}$/),
@@ -142,7 +142,7 @@ describe("submitRenewalClaim", () => {
   it("explains a bad form in words and sends nothing", async () => {
     ready();
     for (const [over, message] of [
-      [{ reference: "" }, "Choose which invoice you paid."],
+      [{ reference: "" }, "Choose which invoice or top-up you paid."],
       [{ amount: "lots" }, "Enter the amount you sent"],
       [{ senderName: "" }, "Enter the name on the account"],
       [{ clientRef: "x" }, "Reload the page and try again."],
@@ -214,6 +214,23 @@ describe("submitRenewalClaim", () => {
       actorId: "user-1",
       metadata: { invoice: "SUB-0A1B2C3D", amount_kobo: 15_500_000, with_proof: false },
     });
+  });
+
+  it("sends a claim for a top-up by its TOP- reference and audits it as a top-up", async () => {
+    ready();
+    expect(await submitRenewalClaim(form({ reference: "TOP-1A2B3C4D", amount: "5,000" }))).toEqual({
+      ok: true,
+    });
+    expect(m.submitClaim).toHaveBeenCalledWith(
+      CFG,
+      expect.objectContaining({ reference: "TOP-1A2B3C4D", amountKobo: 500_000 })
+    );
+    expect(m.writeAuditLog).toHaveBeenCalledWith(
+      expect.objectContaining({
+        action: "license.claim_submitted",
+        metadata: { topup: "TOP-1A2B3C4D", amount_kobo: 500_000, with_proof: false },
+      })
+    );
   });
 });
 

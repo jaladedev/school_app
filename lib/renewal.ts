@@ -40,8 +40,9 @@ export function parseRenewalClaim(
   today: Date = new Date()
 ): { ok: true; value: RenewalClaimInput } | { ok: false; error: string } {
   const reference = raw.reference.trim();
-  if (!/^SUB-[0-9A-F]{8}$/.test(reference)) {
-    return { ok: false, error: "Choose which invoice you paid." };
+  // An invoice (SUB-...) or a top-up of a paid invoice (TOP-...).
+  if (!/^(SUB|TOP)-[0-9A-F]{8}$/.test(reference)) {
+    return { ok: false, error: "Choose which invoice or top-up you paid." };
   }
   const amountKobo = nairaToKobo(raw.amountText);
   if (amountKobo === null) {

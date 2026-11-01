@@ -125,6 +125,8 @@ const invoicesSchema = z.object({
         session: z.string(),
         extra_students: z.number().int(),
         amount_kobo: z.number().int(),
+        // A transfer claim for it is waiting to be checked. Older control planes do not say.
+        claim_pending: z.boolean().default(false),
       })
     )
     .default([]),
@@ -202,7 +204,8 @@ export async function uploadProof(
 // ---------------------------------------------------------------------------
 
 export type ClaimInput = {
-  subscriptionReference: string;
+  /** An invoice (SUB-...) or a top-up of a paid invoice (TOP-...). */
+  reference: string;
   clientRef: string;
   amountKobo: number;
   sentOn: string;
@@ -222,7 +225,9 @@ export async function submitClaim(
     "/api/claims",
     "claim-v1",
     {
-      subscription_reference: c.subscriptionReference,
+      ...(c.reference.startsWith("TOP-")
+        ? { topup_reference: c.reference }
+        : { subscription_reference: c.reference }),
       client_ref: c.clientRef,
       amount_kobo: c.amountKobo,
       sent_on: c.sentOn,

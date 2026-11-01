@@ -34,6 +34,20 @@ describe("parseRenewalClaim", () => {
       error: "The date you sent the payment cannot be in the future.",
     });
   });
+  it("accepts a top-up reference as well as an invoice reference", () => {
+    expect(parseRenewalClaim({ ...good, reference: "TOP-1A2B3C4D" }, TODAY)).toMatchObject({
+      ok: true,
+      value: { reference: "TOP-1A2B3C4D" },
+    });
+  });
+  it("refuses a refund-looking or lowercase reference", () => {
+    expect(parseRenewalClaim({ ...good, reference: "top-1a2b3c4d" }, TODAY)).toMatchObject({
+      ok: false,
+    });
+    expect(parseRenewalClaim({ ...good, reference: "TOP-1A2B3C4" }, TODAY)).toMatchObject({
+      ok: false,
+    });
+  });
   it("refuses a date more than 90 days back, with a way forward", () => {
     const r = parseRenewalClaim({ ...good, sentOn: "2026-07-01" }, TODAY);
     expect(r).toMatchObject({ ok: false });
@@ -44,8 +58,8 @@ describe("parseRenewalClaim", () => {
       const r = parseRenewalClaim({ ...good, ...over }, TODAY);
       return r.ok ? null : r.error;
     };
-    expect(err({ reference: "" })).toBe("Choose which invoice you paid.");
-    expect(err({ reference: "sub-0a1b2c3d" })).toBe("Choose which invoice you paid.");
+    expect(err({ reference: "" })).toBe("Choose which invoice or top-up you paid.");
+    expect(err({ reference: "sub-0a1b2c3d" })).toBe("Choose which invoice or top-up you paid.");
     expect(err({ amountText: "" })).toMatch(/Enter the amount/);
     expect(err({ amountText: "abc" })).toMatch(/Enter the amount/);
     expect(err({ amountText: "0" })).toMatch(/Enter the amount/);
