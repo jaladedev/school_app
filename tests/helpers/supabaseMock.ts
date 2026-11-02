@@ -39,6 +39,7 @@ export function createQueueSupabaseMock(queue: MockResult[]) {
     const builder: any = {
       select: vi.fn(() => builder),
       eq: vi.fn(() => builder),
+      neq: vi.fn(() => builder),
       in: vi.fn(() => builder),
       or: vi.fn(() => builder),
       gte: vi.fn(() => builder),

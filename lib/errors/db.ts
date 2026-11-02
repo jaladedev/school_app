@@ -33,6 +33,8 @@ const KNOWN_CONSTRAINTS: Record<string, string> = {
     "An installment with this sequence number already exists for this invoice.",
   report_card_remarks_student_term_year_unique:
     "A report card remark already exists for this student, term, and year.",
+  behaviour_traits_name_unique: "There is already a behaviour trait with that name.",
+  behaviour_ratings_unique: "That student already has a rating for this trait this term.",
   enrollments_unique_student_term: "This student is already enrolled for this term.",
   guardian_links_unique_parent_student: "This guardian is already linked to this student.",
 };

@@ -124,6 +124,8 @@ export type ReportCardData = {
     classSize: number;
   };
   attendance: { present: number; absent: number; late: number; excused: number; total: number };
+  /** The class teacher's 1-to-5 ratings for the term, in the school's trait order. */
+  behaviour: { traitId: string; name: string; rating: number }[];
   remark: {
     classTeacherRemark: string | null;
     adminRemark: string | null;

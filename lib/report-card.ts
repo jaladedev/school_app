@@ -29,6 +29,12 @@ type AssessmentWithSubject = {
   subjects: { name: string } | null;
 };
 
+type BehaviourRatingRow = {
+  trait_id: string;
+  rating: number;
+  behaviour_traits: { name: string; sort_order: number } | null;
+};
+
 type LessonWithTimetableEntry = {
   lesson_date: string;
   timetable_entries: { term: number; academic_year: string } | null;
@@ -274,6 +280,25 @@ export async function getReportCardData(
     .eq("academic_year", academicYear)
     .maybeSingle();
 
+  // Read with the admin client like the grades above; who may SEE the card is decided by
+  // the pages (a student or parent only gets it once it is approved).
+  const { data: ratingRows } = await admin
+    .from("behaviour_ratings")
+    .select("trait_id, rating, behaviour_traits(name, sort_order)")
+    .eq("student_id", studentId)
+    .eq("term", term)
+    .eq("academic_year", academicYear)
+    .returns<BehaviourRatingRow[]>();
+
+  const behaviour = (ratingRows ?? [])
+    .filter((r) => r.behaviour_traits)
+    .sort(
+      (a, b) =>
+        a.behaviour_traits!.sort_order - b.behaviour_traits!.sort_order ||
+        a.behaviour_traits!.name.localeCompare(b.behaviour_traits!.name)
+    )
+    .map((r) => ({ traitId: r.trait_id, name: r.behaviour_traits!.name, rating: r.rating }));
+
   return {
     student: {
       id: studentId,
@@ -297,6 +322,7 @@ export async function getReportCardData(
       classSize: overallIds.length,
     },
     attendance,
+    behaviour,
     remark: remark
       ? {
           classTeacherRemark: remark.class_teacher_remark,

@@ -1,5 +1,6 @@
 import type { ReportCardData } from "@/lib/report-card";
 import { PrintButton } from "@/components/PrintButton";
+import { RATING_SCALE, ratingLabel } from "@/lib/behaviour";
 
 export function ReportCardView({
   data,
@@ -129,6 +130,29 @@ export function ReportCardView({
             </p>
           </div>
         </div>
+
+        {/* Behaviour: the class teacher's ratings, 1 to 5 */}
+        {data.behaviour.length > 0 && (
+          <div className="mb-6 border-t border-rule pt-4">
+            <p className="mb-2 text-xs uppercase tracking-wide text-ink-soft">Behaviour</p>
+            <div className="overflow-x-auto">
+              <table className="w-full text-sm">
+                <tbody>
+                  {data.behaviour.map((b) => (
+                    <tr key={b.traitId} className="border-b border-rule last:border-0">
+                      <td className="py-1.5 pr-4 text-ink">{b.name}</td>
+                      <td className="w-12 py-1.5 text-center font-semibold text-ink">{b.rating}</td>
+                      <td className="py-1.5 pl-4 text-ink-soft">{ratingLabel(b.rating)}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-2 text-xs text-ink-soft">
+              Key: {RATING_SCALE.map((r) => `${r.value} ${r.label}`).join(" · ")}
+            </p>
+          </div>
+        )}
 
         {/* Remarks */}
         <div className="space-y-3 border-t border-rule pt-4">

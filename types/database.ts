@@ -375,6 +375,25 @@ export type ReportCardRemark = {
   approved_at: string | null;
 };
 
+export type BehaviourTrait = {
+  id: string;
+  name: string;
+  sort_order: number;
+  is_active: boolean;
+  created_at: string;
+};
+
+export type BehaviourRating = {
+  id: string;
+  student_id: string;
+  trait_id: string;
+  term: number;
+  academic_year: string;
+  rating: number;
+  rated_by: string | null;
+  updated_at: string;
+};
+
 export type GradeScaleEntry = { grade: string; min: number };
 
 export type SchoolSettings = {
@@ -1343,6 +1362,40 @@ export type Database = {
           {
             foreignKeyName: "report_card_remarks_approved_by_fkey";
             columns: ["approved_by"];
+            isOneToOne: false;
+            referencedRelation: "profiles";
+            referencedColumns: ["id"];
+          },
+        ];
+      };
+      behaviour_traits: {
+        Row: BehaviourTrait;
+        Insert: Partial<BehaviourTrait>;
+        Update: Partial<BehaviourTrait>;
+        Relationships: [];
+      };
+      behaviour_ratings: {
+        Row: BehaviourRating;
+        Insert: Partial<BehaviourRating>;
+        Update: Partial<BehaviourRating>;
+        Relationships: [
+          {
+            foreignKeyName: "behaviour_ratings_student_id_fkey";
+            columns: ["student_id"];
+            isOneToOne: false;
+            referencedRelation: "student_profiles";
+            referencedColumns: ["id"];
+          },
+          {
+            foreignKeyName: "behaviour_ratings_trait_id_fkey";
+            columns: ["trait_id"];
+            isOneToOne: false;
+            referencedRelation: "behaviour_traits";
+            referencedColumns: ["id"];
+          },
+          {
+            foreignKeyName: "behaviour_ratings_rated_by_fkey";
+            columns: ["rated_by"];
             isOneToOne: false;
             referencedRelation: "profiles";
             referencedColumns: ["id"];

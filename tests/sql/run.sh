@@ -45,3 +45,5 @@ run_suite "$DB" tests/sql/read-only-session.test.sql
 run_suite "$DB" tests/sql/license-features.test.sql
 
 run_suite "$DB" tests/sql/quiz-attempt-leak.test.sql
+
+run_suite "$DB" tests/sql/behaviour-ratings.test.sql
