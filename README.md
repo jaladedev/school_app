@@ -1,21 +1,213 @@
-# Whiteboard Lessons: Primary 1, First Term, Week 1
+# School Management App
 
-9 animated lessons, one per subject, from the NERDC scheme of work.
+A Next.js 15 + Supabase school management application for a Nigerian school workflow. The app is organized around admin, teacher, student, and parent roles, with a notebook-style UI and data-driven pages for academics, attendance, fees, messaging, and report cards.
 
-## Use
+## Overview
 
-Open `index.html` in any browser (works offline), then pick a lesson.
-Each lesson has Play/Pause, Back/Next, scene progress bars and a "Read aloud" switch
-(uses the device's built-in voice; Yoruba phrases are shown on screen, not spoken).
-Keyboard: Space = play/pause, arrow keys = back/next.
+This project is a full-stack school ERP-style web app built with:
 
-## Files
+- Next.js App Router
+- TypeScript
+- Tailwind CSS
+- Supabase Auth + Postgres + RLS
+- Server actions for authenticated mutations
 
-- `lessons/*.html` one self-contained file per topic (no other files needed)
-- `manifest.json` class, term, week, subject and topic for each file, for linking to curriculum topics in school_app
+The app currently covers:
 
-## Using in school_app
+- Admin account lifecycle and password reset workflows
+- Class, subject, timetable, and enrollment management
+- Student and staff records
+- Teacher lesson planning, attendance, assessments, and grade entry
+- Curriculum notes with markdown + tables + Mermaid rendering
+- Parent portal access for read-only child views
+- Messaging and announcements
+- Invoicing, payments, and printable receipts
+- Report-card generation, ranking, and grading workflows
 
-Upload each lesson file to the `topic-resources` folder, then attach it to the matching
-curriculum topic as a resource and show it in a sandboxed iframe:
-`<iframe src="..." sandbox="allow-scripts" />`
+## Current status
+
+The codebase is already beyond the early scaffold phase. The most recent work includes:
+
+- security/correctness hardening pass: deactivated-user blocking at the middleware layer, an access guard on report-card reads, an overpayment guard on manual fee entry, and a timezone fix for library loan due dates
+- report-card scoring now treats a subject as incomplete (rather than silently averaging over just the graded assessments) until every 1st CA / 2nd CA / Exam component has a grade
+- centralized Supabase Storage bucket names instead of redeclaring them across several files
+- stronger temporary-password generation and account-cleanup safeguards
+- targeted role and RLS hardening across academic and parent flows
+- announcement read-state UX polish
+- shared toast feedback for save actions
+- richer term/year selector syncing and dashboard polish
+
+This README describes the current app state rather than the original starter-era behavior.
+
+## Tech stack
+
+**Core**
+
+- [Next.js](https://nextjs.org/) 15 (App Router, Server Components, Server Actions)
+- [React](https://react.dev/) 18
+- [TypeScript](https://www.typescriptlang.org/) 5
+- [Tailwind CSS](https://tailwindcss.com/) 3
+
+**Backend & data**
+
+- [Supabase](https://supabase.com/) — Postgres, Auth, Storage, and Row Level Security
+- `@supabase/ssr` + `@supabase/supabase-js` for server/browser Supabase clients
+- [Zod](https://zod.dev/) for server-side env and input validation
+- Custom Next.js middleware (`middleware.ts`) for auth/role gating and forced-password-change redirects
+
+**Rich content & editing**
+
+- [Tiptap](https://tiptap.dev/) (ProseMirror-based) for the curriculum note editor — tables, task lists, text alignment, subscript/superscript, and Markdown import/export via `tiptap-markdown`
+- [react-markdown](https://github.com/remarkjs/react-markdown) + `remark-gfm` for rendering saved notes, with `rehype-highlight` / `highlight.js` for code blocks
+- [isomorphic-dompurify](https://github.com/kkomelin/isomorphic-dompurify) for sanitizing rendered HTML
+
+**Math & diagrams**
+
+- [KaTeX](https://katex.org/) + `rehype-katex` / `remark-math` for inline and block math rendering
+- [MathLive](https://cortexjs.io/mathlive/) for interactive math input in notes and quizzes
+- [Mermaid](https://mermaid.js.org/) for flowcharts and diagrams embedded in curriculum notes
+
+**Maps**
+
+- [Leaflet](https://leafletjs.com/) + `react-leaflet` for transport route mapping
+
+**Payments & email**
+
+- [Paystack](https://paystack.com/) for online fee payments, verified server-side
+- [Resend](https://resend.com/) for bulk email (announcements, fee reminders)
+
+**Tooling**
+
+- [Vitest](https://vitest.dev/) for unit tests (`lib/report-card-scoring.ts`, `types/database.ts`, and other pure logic)
+- ESLint (`eslint-config-next`) + Prettier (`prettier-plugin-tailwindcss`) for linting/formatting
+- `undici` for the server-side fetch dispatcher used by the Supabase client wrapper
+
+## Local development
+
+### 1. Install dependencies
+
+```bash
+npm install
+```
+
+### 2. Configure environment variables
+
+Create a local environment file with the Supabase and Paystack values used by the app.
+
+```env
+SUPABASE_URL=your-project-url
+SUPABASE_ANON_KEY=your-anon-key
+SUPABASE_SERVICE_ROLE_KEY=your-service-role-key
+PAYSTACK_PUBLIC_KEY=your-paystack-public-key
+PAYSTACK_SECRET_KEY=your-paystack-secret-key
+R2_ENDPOINT=https://your-account-id.r2.cloudflarestorage.com
+R2_BUCKET=your-dev-bucket
+R2_ACCESS_KEY_ID=your-r2-access-key-id
+R2_SECRET_ACCESS_KEY=your-r2-secret-access-key
+SCHOOL_SLUG=your-school
+IMPERSONATION_SIGNING_SECRET=generate-a-long-random-string-at-least-32-chars
+```
+
+These values come from your Supabase project in the Project Settings → API section, your Paystack dashboard settings, and the Cloudflare R2 dashboard. Uploaded files (homework submissions, topic resources, student photos) are stored in the R2 bucket through `lib/storage.ts`, not in Supabase Storage; `R2_ENDPOINT` is the account endpoint without the bucket name. To move files from an existing Supabase project, see `deploy/r2-migration.md`. These are read when the server starts, not at build time, so one Docker image (see `Dockerfile` and `deploy/school.env.example`) can serve any school. The older `NEXT_PUBLIC_*` names for the Supabase and Paystack public values still work locally. `PAYSTACK_SECRET_KEY` is validated on startup (`lib/env.server.ts`) and must start with `sk_`; the four `R2_*` values, `SCHOOL_SLUG` and `IMPERSONATION_SIGNING_SECRET` (at least 32 characters, signs read-only support links) must also be present.
+
+Optional — only needed if you're testing bulk email (announcements, fee reminders):
+
+```env
+RESEND_API_KEY=your-resend-api-key
+```
+
+`RESEND_API_KEY` isn't part of the validated env schema, so the app runs fine without it; email sending will just fail when attempted.
+
+### 3. Start the app
+
+```bash
+npm run dev
+```
+
+Then open:
+
+```text
+http://localhost:3000/login
+```
+
+## Available scripts
+
+```bash
+npm run dev
+npm run build
+npm run start
+npm run lint
+npm run typecheck
+npm run format
+npm run format:check
+```
+
+## Key product areas
+
+### Admin
+
+- Manage classes, subjects, staff, students, timetables, and school settings
+- Create and reset user accounts
+- Review moderation workflows and fee/invoice operations
+
+### Teacher
+
+- Create lesson plans from timetable slots
+- Take attendance
+- Create assessments and enter grades
+- Author curriculum notes with draft/published status
+
+### Student and parent
+
+- View subject and topic materials
+- Access schedule, attendance, grades, fees, report cards, announcements, and messages
+- Parent accounts can switch across linked children
+
+### Fees and receipts
+
+- Fee structures and invoice generation
+- Manual payment recording
+- Paystack integration with server-side verification
+- Printable receipt pages
+
+### Reporting
+
+- Subject scoring from graded assessments (weighted by explicit `weight_percent`, or by `max_score` ratios for the standard CA + Exam set), only once every assessment for that subject has a grade
+- Report-card generation
+- Class ranking and grade moderation support
+
+## Project structure
+
+```text
+app/                  — App Router pages and role-driven dashboard routes
+components/          — reusable UI components and forms
+lib/                 — server actions, helpers, validators, and Supabase integration
+types/               — shared database typing
+middleware.ts        — Next.js middleware: session refresh, role/auth gating, and
+                       forced-password-change redirects on /dashboard, /login, and
+                       /change-password (runs in every environment, not just locally)
+```
+
+## Notes for contributors
+
+- The app uses Role-Based Access Control and Postgres RLS across many tables.
+- Most page data is server rendered, while interactive pages stay in client components.
+- The database typing file is maintained manually and should be kept aligned with the SQL schema.
+- Work is tracked in the project todo list and should be reconciled with the actual codebase before being marked complete.
+- **Migration files use a 14-digit timestamp prefix**:
+  `YYYYMMDDHHMMSS_short_description.sql` (e.g.
+  `20260920143000_add_hostel_curfew_flag.sql`). The Supabase CLI derives a
+  migration's tracked "version" from the digits before the first
+  underscore in its filename, so every file needs a unique, sortable one.
+  Generate one with `date -u +%Y%m%d%H%M%S`, or let
+  `supabase migration new <n>` generate the filename for you. Files that
+  were originally named with an underscore-separated date
+  (`2026_09_20_...`) were renamed to timestamps derived from that date so
+  the whole directory replays in the right order; a project that already
+  had them applied should mark the new versions as applied with
+  `supabase migration repair --status applied <version>` rather than
+  re-running them.
+
+## License
+
+This project is currently intended for internal or local development use within the workspace and is not yet packaged for public distribution. See [LICENSE](./LICENSE) for the full terms.
