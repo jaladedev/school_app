@@ -1,13 +1,28 @@
 // @vitest-environment jsdom
 //
 //
-import { describe, it, expect } from "vitest";
+import { afterEach, describe, it, expect } from "vitest";
 import { Editor } from "@tiptap/core";
 import StarterKit from "@tiptap/starter-kit";
 import { NodeSelection } from "@tiptap/pm/state";
 import { ResourceChip } from "@/lib/tiptap/resource-node";
 import { Callout } from "@/lib/tiptap/callout-node";
 import { BlockReorderShortcuts } from "@/lib/tiptap/block-reorder";
+
+// Every editor must be destroyed. ProseMirror schedules a DOM observer flush
+// on a timer; if the editor is still alive when jsdom is torn down, that timer
+// fires with no `document` and vitest reports an unhandled ReferenceError
+// (exit code 1 even though every test passed).
+const editors: Editor[] = [];
+
+function track(editor: Editor) {
+  editors.push(editor);
+  return editor;
+}
+
+afterEach(() => {
+  while (editors.length) editors.pop()!.destroy();
+});
 
 function chipIds(editor: Editor) {
   const ids: number[] = [];
@@ -30,20 +45,22 @@ function chipPos(editor: Editor, id: number) {
 
 describe("BlockReorderShortcuts -- block swap (Alt+Up/Down)", () => {
   it("moves a callout down past its next sibling", () => {
-    const editor = new Editor({
-      extensions: [StarterKit, Callout, BlockReorderShortcuts],
-      content: {
-        type: "doc",
-        content: [
-          {
-            type: "callout",
-            attrs: { calloutType: "tip" },
-            content: [{ type: "paragraph", content: [{ type: "text", text: "first" }] }],
-          },
-          { type: "paragraph", content: [{ type: "text", text: "second" }] },
-        ],
-      },
-    });
+    const editor = track(
+      new Editor({
+        extensions: [StarterKit, Callout, BlockReorderShortcuts],
+        content: {
+          type: "doc",
+          content: [
+            {
+              type: "callout",
+              attrs: { calloutType: "tip" },
+              content: [{ type: "paragraph", content: [{ type: "text", text: "first" }] }],
+            },
+            { type: "paragraph", content: [{ type: "text", text: "second" }] },
+          ],
+        },
+      })
+    );
 
     // Put the cursor inside the callout's paragraph.
     editor.commands.setTextSelection(3);
@@ -62,24 +79,26 @@ describe("BlockReorderShortcuts -- block swap (Alt+Up/Down)", () => {
 
 describe("BlockReorderShortcuts -- ResourceChip inline move (Alt+Left/Right)", () => {
   function makeEditor() {
-    return new Editor({
-      extensions: [StarterKit, ResourceChip, BlockReorderShortcuts],
-      content: {
-        type: "doc",
-        content: [
-          {
-            type: "paragraph",
-            content: [
-              { type: "resourceChip", attrs: { id: 1 } },
-              { type: "text", text: " " },
-              { type: "resourceChip", attrs: { id: 2 } },
-              { type: "text", text: " " },
-              { type: "resourceChip", attrs: { id: 3 } },
-            ],
-          },
-        ],
-      },
-    });
+    return track(
+      new Editor({
+        extensions: [StarterKit, ResourceChip, BlockReorderShortcuts],
+        content: {
+          type: "doc",
+          content: [
+            {
+              type: "paragraph",
+              content: [
+                { type: "resourceChip", attrs: { id: 1 } },
+                { type: "text", text: " " },
+                { type: "resourceChip", attrs: { id: 2 } },
+                { type: "text", text: " " },
+                { type: "resourceChip", attrs: { id: 3 } },
+              ],
+            },
+          ],
+        },
+      })
+    );
   }
 
   it("moving right skips over the separator and lands past the next chip", () => {
