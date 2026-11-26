@@ -1,0 +1,92 @@
+[
+  {
+    "id": "p1-t1-w1-basic-science",
+    "class": "Primary 1",
+    "term": 1,
+    "week": 1,
+    "subject": "Basic Science",
+    "topic": "Living and non-living things",
+    "level": "Primary 1 · First Term · Week 1",
+    "file": "lessons/p1-t1-w1-basic-science.html"
+  },
+  {
+    "id": "p1-t1-w1-creative-arts",
+    "class": "Primary 1",
+    "term": 1,
+    "week": 1,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Introduction to drawing shapes",
+    "level": "Primary 1 · First Term · Week 1",
+    "file": "lessons/p1-t1-w1-creative-arts.html"
+  },
+  {
+    "id": "p1-t1-w1-crs",
+    "class": "Primary 1",
+    "term": 1,
+    "week": 1,
+    "subject": "Christian Religious Studies",
+    "topic": "Creation story; God as the Creator",
+    "level": "Primary 1 · First Term · Week 1",
+    "file": "lessons/p1-t1-w1-crs.html"
+  },
+  {
+    "id": "p1-t1-w1-english",
+    "class": "Primary 1",
+    "term": 1,
+    "week": 1,
+    "subject": "English Studies",
+    "topic": "Letters A–E: recognition and pronunciation",
+    "level": "Primary 1 · First Term · Week 1",
+    "file": "lessons/p1-t1-w1-english.html"
+  },
+  {
+    "id": "p1-t1-w1-mathematics",
+    "class": "Primary 1",
+    "term": 1,
+    "week": 1,
+    "subject": "Mathematics",
+    "topic": "Counting objects 1–5; number recognition",
+    "level": "Primary 1 · First Term · Week 1",
+    "file": "lessons/p1-t1-w1-mathematics.html"
+  },
+  {
+    "id": "p1-t1-w1-nigerian-history",
+    "class": "Primary 1",
+    "term": 1,
+    "week": 1,
+    "subject": "Nigerian History",
+    "topic": "Introduction to Nigerian culture and traditions",
+    "level": "Primary 1 · First Term · Week 1",
+    "file": "lessons/p1-t1-w1-nigerian-history.html"
+  },
+  {
+    "id": "p1-t1-w1-phe",
+    "class": "Primary 1",
+    "term": 1,
+    "week": 1,
+    "subject": "Physical and Health Education",
+    "topic": "Basic hygiene practices",
+    "level": "Primary 1 · First Term · Week 1",
+    "file": "lessons/p1-t1-w1-phe.html"
+  },
+  {
+    "id": "p1-t1-w1-social-studies",
+    "class": "Primary 1",
+    "term": 1,
+    "week": 1,
+    "subject": "Social and Citizenship Studies",
+    "topic": "Understanding self and family roles",
+    "level": "Primary 1 · First Term · Week 1",
+    "file": "lessons/p1-t1-w1-social-studies.html"
+  },
+  {
+    "id": "p1-t1-w1-yoruba",
+    "class": "Primary 1",
+    "term": 1,
+    "week": 1,
+    "subject": "Yoruba",
+    "topic": "Greetings and self-introduction phrases",
+    "level": "Primary 1 · First Term · Week 1",
+    "file": "lessons/p1-t1-w1-yoruba.html"
+  }
+]
