@@ -988,5 +988,185 @@
     "topic": "Greetings, self-introduction and conversation",
     "level": "Primary 4 · First Term · Week 1",
     "file": "lessons/p4-t1-w1-yoruba.html"
+  },
+  {
+    "id": "p4-t1-w2-basic-science",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 2,
+    "subject": "Basic Science",
+    "topic": "Plant parts and functions; types of plants",
+    "level": "Primary 4 · First Term · Week 2",
+    "file": "lessons/p4-t1-w2-basic-science.html"
+  },
+  {
+    "id": "p4-t1-w2-creative-arts",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 2,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Simple drawing and pattern-making",
+    "level": "Primary 4 · First Term · Week 2",
+    "file": "lessons/p4-t1-w2-creative-arts.html"
+  },
+  {
+    "id": "p4-t1-w2-crs",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 2,
+    "subject": "Christian Religious Studies",
+    "topic": "Adam and Eve; obedience and consequences",
+    "level": "Primary 4 · First Term · Week 2",
+    "file": "lessons/p4-t1-w2-crs.html"
+  },
+  {
+    "id": "p4-t1-w2-english",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 2,
+    "subject": "English Studies",
+    "topic": "Reading comprehension and vocabulary building",
+    "level": "Primary 4 · First Term · Week 2",
+    "file": "lessons/p4-t1-w2-english.html"
+  },
+  {
+    "id": "p4-t1-w2-mathematics",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 2,
+    "subject": "Mathematics",
+    "topic": "Addition and subtraction within 1000",
+    "level": "Primary 4 · First Term · Week 2",
+    "file": "lessons/p4-t1-w2-mathematics.html"
+  },
+  {
+    "id": "p4-t1-w2-nigerian-history",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 2,
+    "subject": "Nigerian History",
+    "topic": "Nigerian cultural practices and festivals",
+    "level": "Primary 4 · First Term · Week 2",
+    "file": "lessons/p4-t1-w2-nigerian-history.html"
+  },
+  {
+    "id": "p4-t1-w2-phe",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 2,
+    "subject": "Physical and Health Education",
+    "topic": "Importance of exercise; stretching routines",
+    "level": "Primary 4 · First Term · Week 2",
+    "file": "lessons/p4-t1-w2-phe.html"
+  },
+  {
+    "id": "p4-t1-w2-social-studies",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 2,
+    "subject": "Social and Citizenship Studies",
+    "topic": "Roles of community helpers",
+    "level": "Primary 4 · First Term · Week 2",
+    "file": "lessons/p4-t1-w2-social-studies.html"
+  },
+  {
+    "id": "p4-t1-w2-yoruba",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 2,
+    "subject": "Yoruba",
+    "topic": "Numbers 1 to 100; counting exercises",
+    "level": "Primary 4 · First Term · Week 2",
+    "file": "lessons/p4-t1-w2-yoruba.html"
+  },
+  {
+    "id": "p4-t1-w3-basic-science",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 3,
+    "subject": "Basic Science",
+    "topic": "Uses of water in daily life; simple experiments",
+    "level": "Primary 4 · First Term · Week 3",
+    "file": "lessons/p4-t1-w3-basic-science.html"
+  },
+  {
+    "id": "p4-t1-w3-creative-arts",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 3,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Introduction to music and rhythm",
+    "level": "Primary 4 · First Term · Week 3",
+    "file": "lessons/p4-t1-w3-creative-arts.html"
+  },
+  {
+    "id": "p4-t1-w3-crs",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 3,
+    "subject": "Christian Religious Studies",
+    "topic": "Noah's Ark; God's covenant with man",
+    "level": "Primary 4 · First Term · Week 3",
+    "file": "lessons/p4-t1-w3-crs.html"
+  },
+  {
+    "id": "p4-t1-w3-english",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 3,
+    "subject": "English Studies",
+    "topic": "Reading and writing short sentences; comprehension",
+    "level": "Primary 4 · First Term · Week 3",
+    "file": "lessons/p4-t1-w3-english.html"
+  },
+  {
+    "id": "p4-t1-w3-mathematics",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 3,
+    "subject": "Mathematics",
+    "topic": "Addition with regrouping; word problems",
+    "level": "Primary 4 · First Term · Week 3",
+    "file": "lessons/p4-t1-w3-mathematics.html"
+  },
+  {
+    "id": "p4-t1-w3-nigerian-history",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 3,
+    "subject": "Nigerian History",
+    "topic": "Early Nigerian kingdoms and leadership",
+    "level": "Primary 4 · First Term · Week 3",
+    "file": "lessons/p4-t1-w3-nigerian-history.html"
+  },
+  {
+    "id": "p4-t1-w3-phe",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 3,
+    "subject": "Physical and Health Education",
+    "topic": "Health routines and hygiene rules",
+    "level": "Primary 4 · First Term · Week 3",
+    "file": "lessons/p4-t1-w3-phe.html"
+  },
+  {
+    "id": "p4-t1-w3-social-studies",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 3,
+    "subject": "Social and Citizenship Studies",
+    "topic": "Importance of rules and laws in society",
+    "level": "Primary 4 · First Term · Week 3",
+    "file": "lessons/p4-t1-w3-social-studies.html"
+  },
+  {
+    "id": "p4-t1-w3-yoruba",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 3,
+    "subject": "Yoruba",
+    "topic": "Days of the week; forming simple sentences",
+    "level": "Primary 4 · First Term · Week 3",
+    "file": "lessons/p4-t1-w3-yoruba.html"
   }
 ]
