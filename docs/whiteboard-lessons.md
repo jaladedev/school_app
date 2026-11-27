@@ -1,6 +1,14 @@
-# Whiteboard Lessons: Primary 1, First Term, Week 1
+# Whiteboard Lessons: First Term
 
-9 animated lessons, one per subject, from the NERDC scheme of work.
+Animated lessons, one per subject per week, from the NERDC scheme of work.
+
+| Class | Weeks | Lessons |
+|---|---|---|
+| Primary 1 | 1–10 | 90 |
+| Primary 2 | 1–10 | 90 |
+| Primary 4 | 1–10 | 90 |
+
+Each week has 9 subjects: English, Mathematics, Yoruba, Basic Science, PHE, CRS, Nigerian History, Social and Citizenship Studies, and Cultural and Creative Arts. Basic Digital Literacy, Pre-Vocational Studies and French are not covered yet. Primary 3 is not covered yet.
 They are static files in `public/`, so Next.js serves them as-is.
 
 ## Use

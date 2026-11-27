@@ -39,3 +39,12 @@
 ## Later (from the plan)
 
 - [ ] Control-plane dashboard.
+
+## Whiteboard lessons (as of 27 Nov 2026)
+
+- [x] Primary 4, First Term, Weeks 6–10 (45 lessons, 9 subjects each), manifest and `public/index.html` updated.
+- [x] Fixed the start screen on Primary 4 Weeks 2–5 that said "Week 1" on every lesson.
+- [ ] Have a Yoruba speaker check the Yoruba text in the new lessons (idioms, market phrases, family words, transport words, day names).
+- [ ] Primary 4 Weeks 1–5: scene titles are drawn twice (the engine draws `title`, and the lesson repeats it as text). Remove the repeated text element.
+- [ ] Add the three missing subjects (Basic Digital Literacy, Pre-Vocational Studies, French) for Primary 1, 2 and 4.
+- [ ] Primary 3, 5 and 6: not started (the PDF covers Primary 4–6).
