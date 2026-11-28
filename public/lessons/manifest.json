@@ -10,16 +10,6 @@
     "file": "lessons/p1-t1-w1-basic-science.html"
   },
   {
-    "id": "p1-t1-w1-creative-arts",
-    "class": "Primary 1",
-    "term": 1,
-    "week": 1,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Introduction to drawing shapes",
-    "level": "Primary 1 · First Term · Week 1",
-    "file": "lessons/p1-t1-w1-creative-arts.html"
-  },
-  {
     "id": "p1-t1-w1-crs",
     "class": "Primary 1",
     "term": 1,
@@ -28,6 +18,16 @@
     "topic": "Creation story; God as the Creator",
     "level": "Primary 1 · First Term · Week 1",
     "file": "lessons/p1-t1-w1-crs.html"
+  },
+  {
+    "id": "p1-t1-w1-creative-arts",
+    "class": "Primary 1",
+    "term": 1,
+    "week": 1,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Introduction to drawing shapes",
+    "level": "Primary 1 · First Term · Week 1",
+    "file": "lessons/p1-t1-w1-creative-arts.html"
   },
   {
     "id": "p1-t1-w1-english",
@@ -100,16 +100,6 @@
     "file": "lessons/p1-t1-w2-basic-science.html"
   },
   {
-    "id": "p1-t1-w2-creative-arts",
-    "class": "Primary 1",
-    "term": 1,
-    "week": 2,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Colouring and identifying shapes",
-    "level": "Primary 1 · First Term · Week 2",
-    "file": "lessons/p1-t1-w2-creative-arts.html"
-  },
-  {
     "id": "p1-t1-w2-crs",
     "class": "Primary 1",
     "term": 1,
@@ -118,6 +108,16 @@
     "topic": "Adam and Eve; the first humans",
     "level": "Primary 1 · First Term · Week 2",
     "file": "lessons/p1-t1-w2-crs.html"
+  },
+  {
+    "id": "p1-t1-w2-creative-arts",
+    "class": "Primary 1",
+    "term": 1,
+    "week": 2,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Colouring and identifying shapes",
+    "level": "Primary 1 · First Term · Week 2",
+    "file": "lessons/p1-t1-w2-creative-arts.html"
   },
   {
     "id": "p1-t1-w2-english",
@@ -190,16 +190,6 @@
     "file": "lessons/p1-t1-w3-basic-science.html"
   },
   {
-    "id": "p1-t1-w3-creative-arts",
-    "class": "Primary 1",
-    "term": 1,
-    "week": 3,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Introduction to music and rhythm",
-    "level": "Primary 1 · First Term · Week 3",
-    "file": "lessons/p1-t1-w3-creative-arts.html"
-  },
-  {
     "id": "p1-t1-w3-crs",
     "class": "Primary 1",
     "term": 1,
@@ -208,6 +198,16 @@
     "topic": "Noah's Ark; God's promise",
     "level": "Primary 1 · First Term · Week 3",
     "file": "lessons/p1-t1-w3-crs.html"
+  },
+  {
+    "id": "p1-t1-w3-creative-arts",
+    "class": "Primary 1",
+    "term": 1,
+    "week": 3,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Introduction to music and rhythm",
+    "level": "Primary 1 · First Term · Week 3",
+    "file": "lessons/p1-t1-w3-creative-arts.html"
   },
   {
     "id": "p1-t1-w3-english",
@@ -280,16 +280,6 @@
     "file": "lessons/p1-t1-w4-basic-science.html"
   },
   {
-    "id": "p1-t1-w4-creative-arts",
-    "class": "Primary 1",
-    "term": 1,
-    "week": 4,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Introduction to dance and movement",
-    "level": "Primary 1 · First Term · Week 4",
-    "file": "lessons/p1-t1-w4-creative-arts.html"
-  },
-  {
     "id": "p1-t1-w4-crs",
     "class": "Primary 1",
     "term": 1,
@@ -298,6 +288,16 @@
     "topic": "Abraham's faith and obedience",
     "level": "Primary 1 · First Term · Week 4",
     "file": "lessons/p1-t1-w4-crs.html"
+  },
+  {
+    "id": "p1-t1-w4-creative-arts",
+    "class": "Primary 1",
+    "term": 1,
+    "week": 4,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Introduction to dance and movement",
+    "level": "Primary 1 · First Term · Week 4",
+    "file": "lessons/p1-t1-w4-creative-arts.html"
   },
   {
     "id": "p1-t1-w4-english",
@@ -370,16 +370,6 @@
     "file": "lessons/p1-t1-w5-basic-science.html"
   },
   {
-    "id": "p1-t1-w5-creative-arts",
-    "class": "Primary 1",
-    "term": 1,
-    "week": 5,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Creating patterns with colours",
-    "level": "Primary 1 · First Term · Week 5",
-    "file": "lessons/p1-t1-w5-creative-arts.html"
-  },
-  {
     "id": "p1-t1-w5-crs",
     "class": "Primary 1",
     "term": 1,
@@ -388,6 +378,16 @@
     "topic": "Moses and the Ten Commandments",
     "level": "Primary 1 · First Term · Week 5",
     "file": "lessons/p1-t1-w5-crs.html"
+  },
+  {
+    "id": "p1-t1-w5-creative-arts",
+    "class": "Primary 1",
+    "term": 1,
+    "week": 5,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Creating patterns with colours",
+    "level": "Primary 1 · First Term · Week 5",
+    "file": "lessons/p1-t1-w5-creative-arts.html"
   },
   {
     "id": "p1-t1-w5-english",
@@ -460,16 +460,6 @@
     "file": "lessons/p1-t1-w6-basic-science.html"
   },
   {
-    "id": "p1-t1-w6-creative-arts",
-    "class": "Primary 1",
-    "term": 1,
-    "week": 6,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Making simple crafts",
-    "level": "Primary 1 · First Term · Week 6",
-    "file": "lessons/p1-t1-w6-creative-arts.html"
-  },
-  {
     "id": "p1-t1-w6-crs",
     "class": "Primary 1",
     "term": 1,
@@ -478,6 +468,16 @@
     "topic": "Birth of Jesus Christ",
     "level": "Primary 1 · First Term · Week 6",
     "file": "lessons/p1-t1-w6-crs.html"
+  },
+  {
+    "id": "p1-t1-w6-creative-arts",
+    "class": "Primary 1",
+    "term": 1,
+    "week": 6,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Making simple crafts",
+    "level": "Primary 1 · First Term · Week 6",
+    "file": "lessons/p1-t1-w6-creative-arts.html"
   },
   {
     "id": "p1-t1-w6-english",
@@ -550,16 +550,6 @@
     "file": "lessons/p1-t1-w7-basic-science.html"
   },
   {
-    "id": "p1-t1-w7-creative-arts",
-    "class": "Primary 1",
-    "term": 1,
-    "week": 7,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Performing simple plays",
-    "level": "Primary 1 · First Term · Week 7",
-    "file": "lessons/p1-t1-w7-creative-arts.html"
-  },
-  {
     "id": "p1-t1-w7-crs",
     "class": "Primary 1",
     "term": 1,
@@ -568,6 +558,16 @@
     "topic": "The Good Samaritan",
     "level": "Primary 1 · First Term · Week 7",
     "file": "lessons/p1-t1-w7-crs.html"
+  },
+  {
+    "id": "p1-t1-w7-creative-arts",
+    "class": "Primary 1",
+    "term": 1,
+    "week": 7,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Performing simple plays",
+    "level": "Primary 1 · First Term · Week 7",
+    "file": "lessons/p1-t1-w7-creative-arts.html"
   },
   {
     "id": "p1-t1-w7-english",
@@ -640,16 +640,6 @@
     "file": "lessons/p1-t1-w8-basic-science.html"
   },
   {
-    "id": "p1-t1-w8-creative-arts",
-    "class": "Primary 1",
-    "term": 1,
-    "week": 8,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Art from recycled materials",
-    "level": "Primary 1 · First Term · Week 8",
-    "file": "lessons/p1-t1-w8-creative-arts.html"
-  },
-  {
     "id": "p1-t1-w8-crs",
     "class": "Primary 1",
     "term": 1,
@@ -658,6 +648,16 @@
     "topic": "Jesus heals the sick",
     "level": "Primary 1 · First Term · Week 8",
     "file": "lessons/p1-t1-w8-crs.html"
+  },
+  {
+    "id": "p1-t1-w8-creative-arts",
+    "class": "Primary 1",
+    "term": 1,
+    "week": 8,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Art from recycled materials",
+    "level": "Primary 1 · First Term · Week 8",
+    "file": "lessons/p1-t1-w8-creative-arts.html"
   },
   {
     "id": "p1-t1-w8-english",
@@ -730,16 +730,6 @@
     "file": "lessons/p1-t1-w9-basic-science.html"
   },
   {
-    "id": "p1-t1-w9-creative-arts",
-    "class": "Primary 1",
-    "term": 1,
-    "week": 9,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Making models of vehicles",
-    "level": "Primary 1 · First Term · Week 9",
-    "file": "lessons/p1-t1-w9-creative-arts.html"
-  },
-  {
     "id": "p1-t1-w9-crs",
     "class": "Primary 1",
     "term": 1,
@@ -748,6 +738,16 @@
     "topic": "Parable of the lost sheep",
     "level": "Primary 1 · First Term · Week 9",
     "file": "lessons/p1-t1-w9-crs.html"
+  },
+  {
+    "id": "p1-t1-w9-creative-arts",
+    "class": "Primary 1",
+    "term": 1,
+    "week": 9,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Making models of vehicles",
+    "level": "Primary 1 · First Term · Week 9",
+    "file": "lessons/p1-t1-w9-creative-arts.html"
   },
   {
     "id": "p1-t1-w9-english",
@@ -820,16 +820,6 @@
     "file": "lessons/p1-t1-w10-basic-science.html"
   },
   {
-    "id": "p1-t1-w10-creative-arts",
-    "class": "Primary 1",
-    "term": 1,
-    "week": 10,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Review of art and craft activities",
-    "level": "Primary 1 · First Term · Week 10",
-    "file": "lessons/p1-t1-w10-creative-arts.html"
-  },
-  {
     "id": "p1-t1-w10-crs",
     "class": "Primary 1",
     "term": 1,
@@ -838,6 +828,16 @@
     "topic": "Review of Bible stories",
     "level": "Primary 1 · First Term · Week 10",
     "file": "lessons/p1-t1-w10-crs.html"
+  },
+  {
+    "id": "p1-t1-w10-creative-arts",
+    "class": "Primary 1",
+    "term": 1,
+    "week": 10,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Review of art and craft activities",
+    "level": "Primary 1 · First Term · Week 10",
+    "file": "lessons/p1-t1-w10-creative-arts.html"
   },
   {
     "id": "p1-t1-w10-english",
@@ -910,16 +910,6 @@
     "file": "lessons/p2-t1-w1-basic-science.html"
   },
   {
-    "id": "p2-t1-w1-creative-arts",
-    "class": "Primary 2",
-    "term": 1,
-    "week": 1,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Introduction to drawing shapes",
-    "level": "Primary 2 · First Term · Week 1",
-    "file": "lessons/p2-t1-w1-creative-arts.html"
-  },
-  {
     "id": "p2-t1-w1-crs",
     "class": "Primary 2",
     "term": 1,
@@ -928,6 +918,16 @@
     "topic": "Creation story; God as the Creator",
     "level": "Primary 2 · First Term · Week 1",
     "file": "lessons/p2-t1-w1-crs.html"
+  },
+  {
+    "id": "p2-t1-w1-creative-arts",
+    "class": "Primary 2",
+    "term": 1,
+    "week": 1,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Introduction to drawing shapes",
+    "level": "Primary 2 · First Term · Week 1",
+    "file": "lessons/p2-t1-w1-creative-arts.html"
   },
   {
     "id": "p2-t1-w1-english",
@@ -1000,16 +1000,6 @@
     "file": "lessons/p2-t1-w2-basic-science.html"
   },
   {
-    "id": "p2-t1-w2-creative-arts",
-    "class": "Primary 2",
-    "term": 1,
-    "week": 2,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Colouring and identifying shapes",
-    "level": "Primary 2 · First Term · Week 2",
-    "file": "lessons/p2-t1-w2-creative-arts.html"
-  },
-  {
     "id": "p2-t1-w2-crs",
     "class": "Primary 2",
     "term": 1,
@@ -1018,6 +1008,16 @@
     "topic": "Adam and Eve; the first humans",
     "level": "Primary 2 · First Term · Week 2",
     "file": "lessons/p2-t1-w2-crs.html"
+  },
+  {
+    "id": "p2-t1-w2-creative-arts",
+    "class": "Primary 2",
+    "term": 1,
+    "week": 2,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Colouring and identifying shapes",
+    "level": "Primary 2 · First Term · Week 2",
+    "file": "lessons/p2-t1-w2-creative-arts.html"
   },
   {
     "id": "p2-t1-w2-english",
@@ -1090,16 +1090,6 @@
     "file": "lessons/p2-t1-w3-basic-science.html"
   },
   {
-    "id": "p2-t1-w3-creative-arts",
-    "class": "Primary 2",
-    "term": 1,
-    "week": 3,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Introduction to music and rhythm",
-    "level": "Primary 2 · First Term · Week 3",
-    "file": "lessons/p2-t1-w3-creative-arts.html"
-  },
-  {
     "id": "p2-t1-w3-crs",
     "class": "Primary 2",
     "term": 1,
@@ -1108,6 +1098,16 @@
     "topic": "Noah's Ark; God's promise",
     "level": "Primary 2 · First Term · Week 3",
     "file": "lessons/p2-t1-w3-crs.html"
+  },
+  {
+    "id": "p2-t1-w3-creative-arts",
+    "class": "Primary 2",
+    "term": 1,
+    "week": 3,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Introduction to music and rhythm",
+    "level": "Primary 2 · First Term · Week 3",
+    "file": "lessons/p2-t1-w3-creative-arts.html"
   },
   {
     "id": "p2-t1-w3-english",
@@ -1180,16 +1180,6 @@
     "file": "lessons/p2-t1-w4-basic-science.html"
   },
   {
-    "id": "p2-t1-w4-creative-arts",
-    "class": "Primary 2",
-    "term": 1,
-    "week": 4,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Introduction to dance and movement",
-    "level": "Primary 2 · First Term · Week 4",
-    "file": "lessons/p2-t1-w4-creative-arts.html"
-  },
-  {
     "id": "p2-t1-w4-crs",
     "class": "Primary 2",
     "term": 1,
@@ -1198,6 +1188,16 @@
     "topic": "Abraham's faith and obedience",
     "level": "Primary 2 · First Term · Week 4",
     "file": "lessons/p2-t1-w4-crs.html"
+  },
+  {
+    "id": "p2-t1-w4-creative-arts",
+    "class": "Primary 2",
+    "term": 1,
+    "week": 4,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Introduction to dance and movement",
+    "level": "Primary 2 · First Term · Week 4",
+    "file": "lessons/p2-t1-w4-creative-arts.html"
   },
   {
     "id": "p2-t1-w4-english",
@@ -1270,16 +1270,6 @@
     "file": "lessons/p2-t1-w5-basic-science.html"
   },
   {
-    "id": "p2-t1-w5-creative-arts",
-    "class": "Primary 2",
-    "term": 1,
-    "week": 5,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Creating patterns with colours",
-    "level": "Primary 2 · First Term · Week 5",
-    "file": "lessons/p2-t1-w5-creative-arts.html"
-  },
-  {
     "id": "p2-t1-w5-crs",
     "class": "Primary 2",
     "term": 1,
@@ -1288,6 +1278,16 @@
     "topic": "Moses and the Ten Commandments",
     "level": "Primary 2 · First Term · Week 5",
     "file": "lessons/p2-t1-w5-crs.html"
+  },
+  {
+    "id": "p2-t1-w5-creative-arts",
+    "class": "Primary 2",
+    "term": 1,
+    "week": 5,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Creating patterns with colours",
+    "level": "Primary 2 · First Term · Week 5",
+    "file": "lessons/p2-t1-w5-creative-arts.html"
   },
   {
     "id": "p2-t1-w5-english",
@@ -1360,16 +1360,6 @@
     "file": "lessons/p2-t1-w6-basic-science.html"
   },
   {
-    "id": "p2-t1-w6-creative-arts",
-    "class": "Primary 2",
-    "term": 1,
-    "week": 6,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Making simple crafts",
-    "level": "Primary 2 · First Term · Week 6",
-    "file": "lessons/p2-t1-w6-creative-arts.html"
-  },
-  {
     "id": "p2-t1-w6-crs",
     "class": "Primary 2",
     "term": 1,
@@ -1378,6 +1368,16 @@
     "topic": "Birth of Jesus Christ",
     "level": "Primary 2 · First Term · Week 6",
     "file": "lessons/p2-t1-w6-crs.html"
+  },
+  {
+    "id": "p2-t1-w6-creative-arts",
+    "class": "Primary 2",
+    "term": 1,
+    "week": 6,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Making simple crafts",
+    "level": "Primary 2 · First Term · Week 6",
+    "file": "lessons/p2-t1-w6-creative-arts.html"
   },
   {
     "id": "p2-t1-w6-english",
@@ -1450,16 +1450,6 @@
     "file": "lessons/p2-t1-w7-basic-science.html"
   },
   {
-    "id": "p2-t1-w7-creative-arts",
-    "class": "Primary 2",
-    "term": 1,
-    "week": 7,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Performing simple plays",
-    "level": "Primary 2 · First Term · Week 7",
-    "file": "lessons/p2-t1-w7-creative-arts.html"
-  },
-  {
     "id": "p2-t1-w7-crs",
     "class": "Primary 2",
     "term": 1,
@@ -1468,6 +1458,16 @@
     "topic": "The Good Samaritan",
     "level": "Primary 2 · First Term · Week 7",
     "file": "lessons/p2-t1-w7-crs.html"
+  },
+  {
+    "id": "p2-t1-w7-creative-arts",
+    "class": "Primary 2",
+    "term": 1,
+    "week": 7,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Performing simple plays",
+    "level": "Primary 2 · First Term · Week 7",
+    "file": "lessons/p2-t1-w7-creative-arts.html"
   },
   {
     "id": "p2-t1-w7-english",
@@ -1540,16 +1540,6 @@
     "file": "lessons/p2-t1-w8-basic-science.html"
   },
   {
-    "id": "p2-t1-w8-creative-arts",
-    "class": "Primary 2",
-    "term": 1,
-    "week": 8,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Art from recycled materials",
-    "level": "Primary 2 · First Term · Week 8",
-    "file": "lessons/p2-t1-w8-creative-arts.html"
-  },
-  {
     "id": "p2-t1-w8-crs",
     "class": "Primary 2",
     "term": 1,
@@ -1558,6 +1548,16 @@
     "topic": "Jesus heals the sick",
     "level": "Primary 2 · First Term · Week 8",
     "file": "lessons/p2-t1-w8-crs.html"
+  },
+  {
+    "id": "p2-t1-w8-creative-arts",
+    "class": "Primary 2",
+    "term": 1,
+    "week": 8,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Art from recycled materials",
+    "level": "Primary 2 · First Term · Week 8",
+    "file": "lessons/p2-t1-w8-creative-arts.html"
   },
   {
     "id": "p2-t1-w8-english",
@@ -1630,16 +1630,6 @@
     "file": "lessons/p2-t1-w9-basic-science.html"
   },
   {
-    "id": "p2-t1-w9-creative-arts",
-    "class": "Primary 2",
-    "term": 1,
-    "week": 9,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Making models of vehicles",
-    "level": "Primary 2 · First Term · Week 9",
-    "file": "lessons/p2-t1-w9-creative-arts.html"
-  },
-  {
     "id": "p2-t1-w9-crs",
     "class": "Primary 2",
     "term": 1,
@@ -1648,6 +1638,16 @@
     "topic": "Parable of the lost sheep",
     "level": "Primary 2 · First Term · Week 9",
     "file": "lessons/p2-t1-w9-crs.html"
+  },
+  {
+    "id": "p2-t1-w9-creative-arts",
+    "class": "Primary 2",
+    "term": 1,
+    "week": 9,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Making models of vehicles",
+    "level": "Primary 2 · First Term · Week 9",
+    "file": "lessons/p2-t1-w9-creative-arts.html"
   },
   {
     "id": "p2-t1-w9-english",
@@ -1720,16 +1720,6 @@
     "file": "lessons/p2-t1-w10-basic-science.html"
   },
   {
-    "id": "p2-t1-w10-creative-arts",
-    "class": "Primary 2",
-    "term": 1,
-    "week": 10,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Review of art and craft activities",
-    "level": "Primary 2 · First Term · Week 10",
-    "file": "lessons/p2-t1-w10-creative-arts.html"
-  },
-  {
     "id": "p2-t1-w10-crs",
     "class": "Primary 2",
     "term": 1,
@@ -1738,6 +1728,16 @@
     "topic": "Review of Bible stories",
     "level": "Primary 2 · First Term · Week 10",
     "file": "lessons/p2-t1-w10-crs.html"
+  },
+  {
+    "id": "p2-t1-w10-creative-arts",
+    "class": "Primary 2",
+    "term": 1,
+    "week": 10,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Review of art and craft activities",
+    "level": "Primary 2 · First Term · Week 10",
+    "file": "lessons/p2-t1-w10-creative-arts.html"
   },
   {
     "id": "p2-t1-w10-english",
@@ -1810,16 +1810,6 @@
     "file": "lessons/p3-t1-w1-basic-science.html"
   },
   {
-    "id": "p3-t1-w1-creative-arts",
-    "class": "Primary 3",
-    "term": 1,
-    "week": 1,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Introduction to drawing shapes",
-    "level": "Primary 3 · First Term · Week 1",
-    "file": "lessons/p3-t1-w1-creative-arts.html"
-  },
-  {
     "id": "p3-t1-w1-crs",
     "class": "Primary 3",
     "term": 1,
@@ -1828,6 +1818,16 @@
     "topic": "Creation story; God as the Creator",
     "level": "Primary 3 · First Term · Week 1",
     "file": "lessons/p3-t1-w1-crs.html"
+  },
+  {
+    "id": "p3-t1-w1-creative-arts",
+    "class": "Primary 3",
+    "term": 1,
+    "week": 1,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Introduction to drawing shapes",
+    "level": "Primary 3 · First Term · Week 1",
+    "file": "lessons/p3-t1-w1-creative-arts.html"
   },
   {
     "id": "p3-t1-w1-english",
@@ -1900,16 +1900,6 @@
     "file": "lessons/p3-t1-w2-basic-science.html"
   },
   {
-    "id": "p3-t1-w2-creative-arts",
-    "class": "Primary 3",
-    "term": 1,
-    "week": 2,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Colouring and identifying shapes",
-    "level": "Primary 3 · First Term · Week 2",
-    "file": "lessons/p3-t1-w2-creative-arts.html"
-  },
-  {
     "id": "p3-t1-w2-crs",
     "class": "Primary 3",
     "term": 1,
@@ -1918,6 +1908,16 @@
     "topic": "Adam and Eve; the first humans",
     "level": "Primary 3 · First Term · Week 2",
     "file": "lessons/p3-t1-w2-crs.html"
+  },
+  {
+    "id": "p3-t1-w2-creative-arts",
+    "class": "Primary 3",
+    "term": 1,
+    "week": 2,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Colouring and identifying shapes",
+    "level": "Primary 3 · First Term · Week 2",
+    "file": "lessons/p3-t1-w2-creative-arts.html"
   },
   {
     "id": "p3-t1-w2-english",
@@ -1990,16 +1990,6 @@
     "file": "lessons/p3-t1-w3-basic-science.html"
   },
   {
-    "id": "p3-t1-w3-creative-arts",
-    "class": "Primary 3",
-    "term": 1,
-    "week": 3,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Introduction to music and rhythm",
-    "level": "Primary 3 · First Term · Week 3",
-    "file": "lessons/p3-t1-w3-creative-arts.html"
-  },
-  {
     "id": "p3-t1-w3-crs",
     "class": "Primary 3",
     "term": 1,
@@ -2008,6 +1998,16 @@
     "topic": "Noah's Ark; God's promise",
     "level": "Primary 3 · First Term · Week 3",
     "file": "lessons/p3-t1-w3-crs.html"
+  },
+  {
+    "id": "p3-t1-w3-creative-arts",
+    "class": "Primary 3",
+    "term": 1,
+    "week": 3,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Introduction to music and rhythm",
+    "level": "Primary 3 · First Term · Week 3",
+    "file": "lessons/p3-t1-w3-creative-arts.html"
   },
   {
     "id": "p3-t1-w3-english",
@@ -2080,16 +2080,6 @@
     "file": "lessons/p3-t1-w4-basic-science.html"
   },
   {
-    "id": "p3-t1-w4-creative-arts",
-    "class": "Primary 3",
-    "term": 1,
-    "week": 4,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Introduction to dance and movement",
-    "level": "Primary 3 · First Term · Week 4",
-    "file": "lessons/p3-t1-w4-creative-arts.html"
-  },
-  {
     "id": "p3-t1-w4-crs",
     "class": "Primary 3",
     "term": 1,
@@ -2098,6 +2088,16 @@
     "topic": "Abraham's faith and obedience",
     "level": "Primary 3 · First Term · Week 4",
     "file": "lessons/p3-t1-w4-crs.html"
+  },
+  {
+    "id": "p3-t1-w4-creative-arts",
+    "class": "Primary 3",
+    "term": 1,
+    "week": 4,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Introduction to dance and movement",
+    "level": "Primary 3 · First Term · Week 4",
+    "file": "lessons/p3-t1-w4-creative-arts.html"
   },
   {
     "id": "p3-t1-w4-english",
@@ -2170,16 +2170,6 @@
     "file": "lessons/p3-t1-w5-basic-science.html"
   },
   {
-    "id": "p3-t1-w5-creative-arts",
-    "class": "Primary 3",
-    "term": 1,
-    "week": 5,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Creating patterns with colours",
-    "level": "Primary 3 · First Term · Week 5",
-    "file": "lessons/p3-t1-w5-creative-arts.html"
-  },
-  {
     "id": "p3-t1-w5-crs",
     "class": "Primary 3",
     "term": 1,
@@ -2188,6 +2178,16 @@
     "topic": "Moses and the Ten Commandments",
     "level": "Primary 3 · First Term · Week 5",
     "file": "lessons/p3-t1-w5-crs.html"
+  },
+  {
+    "id": "p3-t1-w5-creative-arts",
+    "class": "Primary 3",
+    "term": 1,
+    "week": 5,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Creating patterns with colours",
+    "level": "Primary 3 · First Term · Week 5",
+    "file": "lessons/p3-t1-w5-creative-arts.html"
   },
   {
     "id": "p3-t1-w5-english",
@@ -2260,16 +2260,6 @@
     "file": "lessons/p3-t1-w6-basic-science.html"
   },
   {
-    "id": "p3-t1-w6-creative-arts",
-    "class": "Primary 3",
-    "term": 1,
-    "week": 6,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Making simple crafts related to seasons",
-    "level": "Primary 3 · First Term · Week 6",
-    "file": "lessons/p3-t1-w6-creative-arts.html"
-  },
-  {
     "id": "p3-t1-w6-crs",
     "class": "Primary 3",
     "term": 1,
@@ -2278,6 +2268,16 @@
     "topic": "Birth of Jesus Christ",
     "level": "Primary 3 · First Term · Week 6",
     "file": "lessons/p3-t1-w6-crs.html"
+  },
+  {
+    "id": "p3-t1-w6-creative-arts",
+    "class": "Primary 3",
+    "term": 1,
+    "week": 6,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Making simple crafts related to seasons",
+    "level": "Primary 3 · First Term · Week 6",
+    "file": "lessons/p3-t1-w6-creative-arts.html"
   },
   {
     "id": "p3-t1-w6-english",
@@ -2350,16 +2350,6 @@
     "file": "lessons/p3-t1-w7-basic-science.html"
   },
   {
-    "id": "p3-t1-w7-creative-arts",
-    "class": "Primary 3",
-    "term": 1,
-    "week": 7,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Performing simple plays",
-    "level": "Primary 3 · First Term · Week 7",
-    "file": "lessons/p3-t1-w7-creative-arts.html"
-  },
-  {
     "id": "p3-t1-w7-crs",
     "class": "Primary 3",
     "term": 1,
@@ -2368,6 +2358,16 @@
     "topic": "The Good Samaritan",
     "level": "Primary 3 · First Term · Week 7",
     "file": "lessons/p3-t1-w7-crs.html"
+  },
+  {
+    "id": "p3-t1-w7-creative-arts",
+    "class": "Primary 3",
+    "term": 1,
+    "week": 7,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Performing simple plays",
+    "level": "Primary 3 · First Term · Week 7",
+    "file": "lessons/p3-t1-w7-creative-arts.html"
   },
   {
     "id": "p3-t1-w7-english",
@@ -2440,16 +2440,6 @@
     "file": "lessons/p3-t1-w8-basic-science.html"
   },
   {
-    "id": "p3-t1-w8-creative-arts",
-    "class": "Primary 3",
-    "term": 1,
-    "week": 8,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Art from recycled materials",
-    "level": "Primary 3 · First Term · Week 8",
-    "file": "lessons/p3-t1-w8-creative-arts.html"
-  },
-  {
     "id": "p3-t1-w8-crs",
     "class": "Primary 3",
     "term": 1,
@@ -2458,6 +2448,16 @@
     "topic": "Jesus heals the sick",
     "level": "Primary 3 · First Term · Week 8",
     "file": "lessons/p3-t1-w8-crs.html"
+  },
+  {
+    "id": "p3-t1-w8-creative-arts",
+    "class": "Primary 3",
+    "term": 1,
+    "week": 8,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Art from recycled materials",
+    "level": "Primary 3 · First Term · Week 8",
+    "file": "lessons/p3-t1-w8-creative-arts.html"
   },
   {
     "id": "p3-t1-w8-english",
@@ -2530,16 +2530,6 @@
     "file": "lessons/p3-t1-w9-basic-science.html"
   },
   {
-    "id": "p3-t1-w9-creative-arts",
-    "class": "Primary 3",
-    "term": 1,
-    "week": 9,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Making models of vehicles",
-    "level": "Primary 3 · First Term · Week 9",
-    "file": "lessons/p3-t1-w9-creative-arts.html"
-  },
-  {
     "id": "p3-t1-w9-crs",
     "class": "Primary 3",
     "term": 1,
@@ -2548,6 +2538,16 @@
     "topic": "Parable of the lost sheep",
     "level": "Primary 3 · First Term · Week 9",
     "file": "lessons/p3-t1-w9-crs.html"
+  },
+  {
+    "id": "p3-t1-w9-creative-arts",
+    "class": "Primary 3",
+    "term": 1,
+    "week": 9,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Making models of vehicles",
+    "level": "Primary 3 · First Term · Week 9",
+    "file": "lessons/p3-t1-w9-creative-arts.html"
   },
   {
     "id": "p3-t1-w9-english",
@@ -2620,16 +2620,6 @@
     "file": "lessons/p3-t1-w10-basic-science.html"
   },
   {
-    "id": "p3-t1-w10-creative-arts",
-    "class": "Primary 3",
-    "term": 1,
-    "week": 10,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Review of art and craft activities",
-    "level": "Primary 3 · First Term · Week 10",
-    "file": "lessons/p3-t1-w10-creative-arts.html"
-  },
-  {
     "id": "p3-t1-w10-crs",
     "class": "Primary 3",
     "term": 1,
@@ -2638,6 +2628,16 @@
     "topic": "Review of Bible stories",
     "level": "Primary 3 · First Term · Week 10",
     "file": "lessons/p3-t1-w10-crs.html"
+  },
+  {
+    "id": "p3-t1-w10-creative-arts",
+    "class": "Primary 3",
+    "term": 1,
+    "week": 10,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Review of art and craft activities",
+    "level": "Primary 3 · First Term · Week 10",
+    "file": "lessons/p3-t1-w10-creative-arts.html"
   },
   {
     "id": "p3-t1-w10-english",
@@ -2700,6 +2700,16 @@
     "file": "lessons/p3-t1-w10-yoruba.html"
   },
   {
+    "id": "p4-t1-w1-digital-literacy",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 1,
+    "subject": "Basic Digital Literacy",
+    "topic": "Introduction to computers; parts of a computer",
+    "level": "Primary 4 · First Term · Week 1",
+    "file": "lessons/p4-t1-w1-digital-literacy.html"
+  },
+  {
     "id": "p4-t1-w1-basic-science",
     "class": "Primary 4",
     "term": 1,
@@ -2708,16 +2718,6 @@
     "topic": "Living and non-living things; simple experiments",
     "level": "Primary 4 · First Term · Week 1",
     "file": "lessons/p4-t1-w1-basic-science.html"
-  },
-  {
-    "id": "p4-t1-w1-creative-arts",
-    "class": "Primary 4",
-    "term": 1,
-    "week": 1,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Drawing basic shapes and colouring",
-    "level": "Primary 4 · First Term · Week 1",
-    "file": "lessons/p4-t1-w1-creative-arts.html"
   },
   {
     "id": "p4-t1-w1-crs",
@@ -2730,6 +2730,16 @@
     "file": "lessons/p4-t1-w1-crs.html"
   },
   {
+    "id": "p4-t1-w1-creative-arts",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 1,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Drawing basic shapes and colouring",
+    "level": "Primary 4 · First Term · Week 1",
+    "file": "lessons/p4-t1-w1-creative-arts.html"
+  },
+  {
     "id": "p4-t1-w1-english",
     "class": "Primary 4",
     "term": 1,
@@ -2738,6 +2748,16 @@
     "topic": "Letters, reading and simple sentences",
     "level": "Primary 4 · First Term · Week 1",
     "file": "lessons/p4-t1-w1-english.html"
+  },
+  {
+    "id": "p4-t1-w1-french",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 1,
+    "subject": "French",
+    "topic": "Greetings and simple self-introduction",
+    "level": "Primary 4 · First Term · Week 1",
+    "file": "lessons/p4-t1-w1-french.html"
   },
   {
     "id": "p4-t1-w1-mathematics",
@@ -2770,6 +2790,16 @@
     "file": "lessons/p4-t1-w1-phe.html"
   },
   {
+    "id": "p4-t1-w1-pre-vocational",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 1,
+    "subject": "Pre-Vocational Studies",
+    "topic": "Introduction to simple handcrafts",
+    "level": "Primary 4 · First Term · Week 1",
+    "file": "lessons/p4-t1-w1-pre-vocational.html"
+  },
+  {
     "id": "p4-t1-w1-social-studies",
     "class": "Primary 4",
     "term": 1,
@@ -2790,6 +2820,16 @@
     "file": "lessons/p4-t1-w1-yoruba.html"
   },
   {
+    "id": "p4-t1-w2-digital-literacy",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 2,
+    "subject": "Basic Digital Literacy",
+    "topic": "Turning on/off a computer; introduction to keyboard and mouse",
+    "level": "Primary 4 · First Term · Week 2",
+    "file": "lessons/p4-t1-w2-digital-literacy.html"
+  },
+  {
     "id": "p4-t1-w2-basic-science",
     "class": "Primary 4",
     "term": 1,
@@ -2798,16 +2838,6 @@
     "topic": "Plant parts and functions; types of plants",
     "level": "Primary 4 · First Term · Week 2",
     "file": "lessons/p4-t1-w2-basic-science.html"
-  },
-  {
-    "id": "p4-t1-w2-creative-arts",
-    "class": "Primary 4",
-    "term": 1,
-    "week": 2,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Simple drawing and pattern-making",
-    "level": "Primary 4 · First Term · Week 2",
-    "file": "lessons/p4-t1-w2-creative-arts.html"
   },
   {
     "id": "p4-t1-w2-crs",
@@ -2820,6 +2850,16 @@
     "file": "lessons/p4-t1-w2-crs.html"
   },
   {
+    "id": "p4-t1-w2-creative-arts",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 2,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Simple drawing and pattern-making",
+    "level": "Primary 4 · First Term · Week 2",
+    "file": "lessons/p4-t1-w2-creative-arts.html"
+  },
+  {
     "id": "p4-t1-w2-english",
     "class": "Primary 4",
     "term": 1,
@@ -2828,6 +2868,16 @@
     "topic": "Reading comprehension and vocabulary building",
     "level": "Primary 4 · First Term · Week 2",
     "file": "lessons/p4-t1-w2-english.html"
+  },
+  {
+    "id": "p4-t1-w2-french",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 2,
+    "subject": "French",
+    "topic": "Numbers 1–20; pronunciation practice",
+    "level": "Primary 4 · First Term · Week 2",
+    "file": "lessons/p4-t1-w2-french.html"
   },
   {
     "id": "p4-t1-w2-mathematics",
@@ -2860,6 +2910,16 @@
     "file": "lessons/p4-t1-w2-phe.html"
   },
   {
+    "id": "p4-t1-w2-pre-vocational",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 2,
+    "subject": "Pre-Vocational Studies",
+    "topic": "Making simple items using paper and thread",
+    "level": "Primary 4 · First Term · Week 2",
+    "file": "lessons/p4-t1-w2-pre-vocational.html"
+  },
+  {
     "id": "p4-t1-w2-social-studies",
     "class": "Primary 4",
     "term": 1,
@@ -2880,6 +2940,16 @@
     "file": "lessons/p4-t1-w2-yoruba.html"
   },
   {
+    "id": "p4-t1-w3-digital-literacy",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 3,
+    "subject": "Basic Digital Literacy",
+    "topic": "Using a mouse to open and close applications",
+    "level": "Primary 4 · First Term · Week 3",
+    "file": "lessons/p4-t1-w3-digital-literacy.html"
+  },
+  {
     "id": "p4-t1-w3-basic-science",
     "class": "Primary 4",
     "term": 1,
@@ -2888,16 +2958,6 @@
     "topic": "Uses of water in daily life; simple experiments",
     "level": "Primary 4 · First Term · Week 3",
     "file": "lessons/p4-t1-w3-basic-science.html"
-  },
-  {
-    "id": "p4-t1-w3-creative-arts",
-    "class": "Primary 4",
-    "term": 1,
-    "week": 3,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Introduction to music and rhythm",
-    "level": "Primary 4 · First Term · Week 3",
-    "file": "lessons/p4-t1-w3-creative-arts.html"
   },
   {
     "id": "p4-t1-w3-crs",
@@ -2910,6 +2970,16 @@
     "file": "lessons/p4-t1-w3-crs.html"
   },
   {
+    "id": "p4-t1-w3-creative-arts",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 3,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Introduction to music and rhythm",
+    "level": "Primary 4 · First Term · Week 3",
+    "file": "lessons/p4-t1-w3-creative-arts.html"
+  },
+  {
     "id": "p4-t1-w3-english",
     "class": "Primary 4",
     "term": 1,
@@ -2918,6 +2988,16 @@
     "topic": "Reading and writing short sentences; comprehension",
     "level": "Primary 4 · First Term · Week 3",
     "file": "lessons/p4-t1-w3-english.html"
+  },
+  {
+    "id": "p4-t1-w3-french",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 3,
+    "subject": "French",
+    "topic": "Simple phrases; saying “hello” and “goodbye.”",
+    "level": "Primary 4 · First Term · Week 3",
+    "file": "lessons/p4-t1-w3-french.html"
   },
   {
     "id": "p4-t1-w3-mathematics",
@@ -2950,6 +3030,16 @@
     "file": "lessons/p4-t1-w3-phe.html"
   },
   {
+    "id": "p4-t1-w3-pre-vocational",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 3,
+    "subject": "Pre-Vocational Studies",
+    "topic": "Introduction to basic weaving and stitching",
+    "level": "Primary 4 · First Term · Week 3",
+    "file": "lessons/p4-t1-w3-pre-vocational.html"
+  },
+  {
     "id": "p4-t1-w3-social-studies",
     "class": "Primary 4",
     "term": 1,
@@ -2970,6 +3060,16 @@
     "file": "lessons/p4-t1-w3-yoruba.html"
   },
   {
+    "id": "p4-t1-w4-digital-literacy",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 4,
+    "subject": "Basic Digital Literacy",
+    "topic": "Introduction to MS Word; typing practice",
+    "level": "Primary 4 · First Term · Week 4",
+    "file": "lessons/p4-t1-w4-digital-literacy.html"
+  },
+  {
     "id": "p4-t1-w4-basic-science",
     "class": "Primary 4",
     "term": 1,
@@ -2978,16 +3078,6 @@
     "topic": "Human body parts and their functions",
     "level": "Primary 4 · First Term · Week 4",
     "file": "lessons/p4-t1-w4-basic-science.html"
-  },
-  {
-    "id": "p4-t1-w4-creative-arts",
-    "class": "Primary 4",
-    "term": 1,
-    "week": 4,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Basic dance and movement exercises",
-    "level": "Primary 4 · First Term · Week 4",
-    "file": "lessons/p4-t1-w4-creative-arts.html"
   },
   {
     "id": "p4-t1-w4-crs",
@@ -3000,6 +3090,16 @@
     "file": "lessons/p4-t1-w4-crs.html"
   },
   {
+    "id": "p4-t1-w4-creative-arts",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 4,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Basic dance and movement exercises",
+    "level": "Primary 4 · First Term · Week 4",
+    "file": "lessons/p4-t1-w4-creative-arts.html"
+  },
+  {
     "id": "p4-t1-w4-english",
     "class": "Primary 4",
     "term": 1,
@@ -3008,6 +3108,16 @@
     "topic": "Reading and writing simple paragraphs; comprehension",
     "level": "Primary 4 · First Term · Week 4",
     "file": "lessons/p4-t1-w4-english.html"
+  },
+  {
+    "id": "p4-t1-w4-french",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 4,
+    "subject": "French",
+    "topic": "Days of the week; pronunciation and usage",
+    "level": "Primary 4 · First Term · Week 4",
+    "file": "lessons/p4-t1-w4-french.html"
   },
   {
     "id": "p4-t1-w4-mathematics",
@@ -3040,6 +3150,16 @@
     "file": "lessons/p4-t1-w4-phe.html"
   },
   {
+    "id": "p4-t1-w4-pre-vocational",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 4,
+    "subject": "Pre-Vocational Studies",
+    "topic": "Introduction to hand tools; safety rules",
+    "level": "Primary 4 · First Term · Week 4",
+    "file": "lessons/p4-t1-w4-pre-vocational.html"
+  },
+  {
     "id": "p4-t1-w4-social-studies",
     "class": "Primary 4",
     "term": 1,
@@ -3060,6 +3180,16 @@
     "file": "lessons/p4-t1-w4-yoruba.html"
   },
   {
+    "id": "p4-t1-w5-digital-literacy",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 5,
+    "subject": "Basic Digital Literacy",
+    "topic": "Drawing shapes using MS Paint",
+    "level": "Primary 4 · First Term · Week 5",
+    "file": "lessons/p4-t1-w5-digital-literacy.html"
+  },
+  {
     "id": "p4-t1-w5-basic-science",
     "class": "Primary 4",
     "term": 1,
@@ -3068,16 +3198,6 @@
     "topic": "Weather and seasons; impact on living things",
     "level": "Primary 4 · First Term · Week 5",
     "file": "lessons/p4-t1-w5-basic-science.html"
-  },
-  {
-    "id": "p4-t1-w5-creative-arts",
-    "class": "Primary 4",
-    "term": 1,
-    "week": 5,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Making patterns and art designs",
-    "level": "Primary 4 · First Term · Week 5",
-    "file": "lessons/p4-t1-w5-creative-arts.html"
   },
   {
     "id": "p4-t1-w5-crs",
@@ -3090,6 +3210,16 @@
     "file": "lessons/p4-t1-w5-crs.html"
   },
   {
+    "id": "p4-t1-w5-creative-arts",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 5,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Making patterns and art designs",
+    "level": "Primary 4 · First Term · Week 5",
+    "file": "lessons/p4-t1-w5-creative-arts.html"
+  },
+  {
     "id": "p4-t1-w5-english",
     "class": "Primary 4",
     "term": 1,
@@ -3098,6 +3228,16 @@
     "topic": "Writing sentences using descriptive words",
     "level": "Primary 4 · First Term · Week 5",
     "file": "lessons/p4-t1-w5-english.html"
+  },
+  {
+    "id": "p4-t1-w5-french",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 5,
+    "subject": "French",
+    "topic": "Colors and shapes; pronunciation exercises",
+    "level": "Primary 4 · First Term · Week 5",
+    "file": "lessons/p4-t1-w5-french.html"
   },
   {
     "id": "p4-t1-w5-mathematics",
@@ -3130,6 +3270,16 @@
     "file": "lessons/p4-t1-w5-phe.html"
   },
   {
+    "id": "p4-t1-w5-pre-vocational",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 5,
+    "subject": "Pre-Vocational Studies",
+    "topic": "Using paper and scissors to create simple models",
+    "level": "Primary 4 · First Term · Week 5",
+    "file": "lessons/p4-t1-w5-pre-vocational.html"
+  },
+  {
     "id": "p4-t1-w5-social-studies",
     "class": "Primary 4",
     "term": 1,
@@ -3150,6 +3300,16 @@
     "file": "lessons/p4-t1-w5-yoruba.html"
   },
   {
+    "id": "p4-t1-w6-digital-literacy",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 6,
+    "subject": "Basic Digital Literacy",
+    "topic": "Introduction to file management; creating and saving documents",
+    "level": "Primary 4 · First Term · Week 6",
+    "file": "lessons/p4-t1-w6-digital-literacy.html"
+  },
+  {
     "id": "p4-t1-w6-basic-science",
     "class": "Primary 4",
     "term": 1,
@@ -3158,16 +3318,6 @@
     "topic": "Seasons and changes in the environment",
     "level": "Primary 4 · First Term · Week 6",
     "file": "lessons/p4-t1-w6-basic-science.html"
-  },
-  {
-    "id": "p4-t1-w6-creative-arts",
-    "class": "Primary 4",
-    "term": 1,
-    "week": 6,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Crafting simple seasonal models",
-    "level": "Primary 4 · First Term · Week 6",
-    "file": "lessons/p4-t1-w6-creative-arts.html"
   },
   {
     "id": "p4-t1-w6-crs",
@@ -3180,6 +3330,16 @@
     "file": "lessons/p4-t1-w6-crs.html"
   },
   {
+    "id": "p4-t1-w6-creative-arts",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 6,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Crafting simple seasonal models",
+    "level": "Primary 4 · First Term · Week 6",
+    "file": "lessons/p4-t1-w6-creative-arts.html"
+  },
+  {
     "id": "p4-t1-w6-english",
     "class": "Primary 4",
     "term": 1,
@@ -3188,6 +3348,16 @@
     "topic": "Reading comprehension; writing short stories",
     "level": "Primary 4 · First Term · Week 6",
     "file": "lessons/p4-t1-w6-english.html"
+  },
+  {
+    "id": "p4-t1-w6-french",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 6,
+    "subject": "French",
+    "topic": "Introduction to simple verbs; “être” and “avoir.”",
+    "level": "Primary 4 · First Term · Week 6",
+    "file": "lessons/p4-t1-w6-french.html"
   },
   {
     "id": "p4-t1-w6-mathematics",
@@ -3220,6 +3390,16 @@
     "file": "lessons/p4-t1-w6-phe.html"
   },
   {
+    "id": "p4-t1-w6-pre-vocational",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 6,
+    "subject": "Pre-Vocational Studies",
+    "topic": "Making simple weaving patterns",
+    "level": "Primary 4 · First Term · Week 6",
+    "file": "lessons/p4-t1-w6-pre-vocational.html"
+  },
+  {
     "id": "p4-t1-w6-social-studies",
     "class": "Primary 4",
     "term": 1,
@@ -3240,6 +3420,16 @@
     "file": "lessons/p4-t1-w6-yoruba.html"
   },
   {
+    "id": "p4-t1-w7-digital-literacy",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 7,
+    "subject": "Basic Digital Literacy",
+    "topic": "Introduction to presentation tools; slides basics",
+    "level": "Primary 4 · First Term · Week 7",
+    "file": "lessons/p4-t1-w7-digital-literacy.html"
+  },
+  {
     "id": "p4-t1-w7-basic-science",
     "class": "Primary 4",
     "term": 1,
@@ -3248,16 +3438,6 @@
     "topic": "Waste management and recycling",
     "level": "Primary 4 · First Term · Week 7",
     "file": "lessons/p4-t1-w7-basic-science.html"
-  },
-  {
-    "id": "p4-t1-w7-creative-arts",
-    "class": "Primary 4",
-    "term": 1,
-    "week": 7,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Performing simple plays or skits",
-    "level": "Primary 4 · First Term · Week 7",
-    "file": "lessons/p4-t1-w7-creative-arts.html"
   },
   {
     "id": "p4-t1-w7-crs",
@@ -3270,6 +3450,16 @@
     "file": "lessons/p4-t1-w7-crs.html"
   },
   {
+    "id": "p4-t1-w7-creative-arts",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 7,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Performing simple plays or skits",
+    "level": "Primary 4 · First Term · Week 7",
+    "file": "lessons/p4-t1-w7-creative-arts.html"
+  },
+  {
     "id": "p4-t1-w7-english",
     "class": "Primary 4",
     "term": 1,
@@ -3278,6 +3468,16 @@
     "topic": "Writing simple letters and paragraphs; comprehension",
     "level": "Primary 4 · First Term · Week 7",
     "file": "lessons/p4-t1-w7-english.html"
+  },
+  {
+    "id": "p4-t1-w7-french",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 7,
+    "subject": "French",
+    "topic": "Shopping phrases; “I want…”, “How much…?”",
+    "level": "Primary 4 · First Term · Week 7",
+    "file": "lessons/p4-t1-w7-french.html"
   },
   {
     "id": "p4-t1-w7-mathematics",
@@ -3310,6 +3510,16 @@
     "file": "lessons/p4-t1-w7-phe.html"
   },
   {
+    "id": "p4-t1-w7-pre-vocational",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 7,
+    "subject": "Pre-Vocational Studies",
+    "topic": "Creating simple products from recycled materials",
+    "level": "Primary 4 · First Term · Week 7",
+    "file": "lessons/p4-t1-w7-pre-vocational.html"
+  },
+  {
     "id": "p4-t1-w7-social-studies",
     "class": "Primary 4",
     "term": 1,
@@ -3330,6 +3540,16 @@
     "file": "lessons/p4-t1-w7-yoruba.html"
   },
   {
+    "id": "p4-t1-w8-digital-literacy",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 8,
+    "subject": "Basic Digital Literacy",
+    "topic": "Introduction to internet safety; browsing basics",
+    "level": "Primary 4 · First Term · Week 8",
+    "file": "lessons/p4-t1-w8-digital-literacy.html"
+  },
+  {
     "id": "p4-t1-w8-basic-science",
     "class": "Primary 4",
     "term": 1,
@@ -3338,16 +3558,6 @@
     "topic": "Animal habitats and adaptation",
     "level": "Primary 4 · First Term · Week 8",
     "file": "lessons/p4-t1-w8-basic-science.html"
-  },
-  {
-    "id": "p4-t1-w8-creative-arts",
-    "class": "Primary 4",
-    "term": 1,
-    "week": 8,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Creating art from recycled materials",
-    "level": "Primary 4 · First Term · Week 8",
-    "file": "lessons/p4-t1-w8-creative-arts.html"
   },
   {
     "id": "p4-t1-w8-crs",
@@ -3360,6 +3570,16 @@
     "file": "lessons/p4-t1-w8-crs.html"
   },
   {
+    "id": "p4-t1-w8-creative-arts",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 8,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Creating art from recycled materials",
+    "level": "Primary 4 · First Term · Week 8",
+    "file": "lessons/p4-t1-w8-creative-arts.html"
+  },
+  {
     "id": "p4-t1-w8-english",
     "class": "Primary 4",
     "term": 1,
@@ -3368,6 +3588,16 @@
     "topic": "Reading and writing paragraphs; comprehension",
     "level": "Primary 4 · First Term · Week 8",
     "file": "lessons/p4-t1-w8-english.html"
+  },
+  {
+    "id": "p4-t1-w8-french",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 8,
+    "subject": "French",
+    "topic": "Family members; constructing sentences",
+    "level": "Primary 4 · First Term · Week 8",
+    "file": "lessons/p4-t1-w8-french.html"
   },
   {
     "id": "p4-t1-w8-mathematics",
@@ -3400,6 +3630,16 @@
     "file": "lessons/p4-t1-w8-phe.html"
   },
   {
+    "id": "p4-t1-w8-pre-vocational",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 8,
+    "subject": "Pre-Vocational Studies",
+    "topic": "Making simple models using clay or paper",
+    "level": "Primary 4 · First Term · Week 8",
+    "file": "lessons/p4-t1-w8-pre-vocational.html"
+  },
+  {
     "id": "p4-t1-w8-social-studies",
     "class": "Primary 4",
     "term": 1,
@@ -3420,6 +3660,16 @@
     "file": "lessons/p4-t1-w8-yoruba.html"
   },
   {
+    "id": "p4-t1-w9-digital-literacy",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 9,
+    "subject": "Basic Digital Literacy",
+    "topic": "Introduction to typing and basic formatting in documents",
+    "level": "Primary 4 · First Term · Week 9",
+    "file": "lessons/p4-t1-w9-digital-literacy.html"
+  },
+  {
     "id": "p4-t1-w9-basic-science",
     "class": "Primary 4",
     "term": 1,
@@ -3428,16 +3678,6 @@
     "topic": "Transportation and its impact on the environment",
     "level": "Primary 4 · First Term · Week 9",
     "file": "lessons/p4-t1-w9-basic-science.html"
-  },
-  {
-    "id": "p4-t1-w9-creative-arts",
-    "class": "Primary 4",
-    "term": 1,
-    "week": 9,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Making models of vehicles or boats",
-    "level": "Primary 4 · First Term · Week 9",
-    "file": "lessons/p4-t1-w9-creative-arts.html"
   },
   {
     "id": "p4-t1-w9-crs",
@@ -3450,6 +3690,16 @@
     "file": "lessons/p4-t1-w9-crs.html"
   },
   {
+    "id": "p4-t1-w9-creative-arts",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 9,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Making models of vehicles or boats",
+    "level": "Primary 4 · First Term · Week 9",
+    "file": "lessons/p4-t1-w9-creative-arts.html"
+  },
+  {
     "id": "p4-t1-w9-english",
     "class": "Primary 4",
     "term": 1,
@@ -3458,6 +3708,16 @@
     "topic": "Writing letters to friends; descriptive writing",
     "level": "Primary 4 · First Term · Week 9",
     "file": "lessons/p4-t1-w9-english.html"
+  },
+  {
+    "id": "p4-t1-w9-french",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 9,
+    "subject": "French",
+    "topic": "Transportation vocabulary; forming sentences",
+    "level": "Primary 4 · First Term · Week 9",
+    "file": "lessons/p4-t1-w9-french.html"
   },
   {
     "id": "p4-t1-w9-mathematics",
@@ -3490,6 +3750,16 @@
     "file": "lessons/p4-t1-w9-phe.html"
   },
   {
+    "id": "p4-t1-w9-pre-vocational",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 9,
+    "subject": "Pre-Vocational Studies",
+    "topic": "Simple sewing or craft projects",
+    "level": "Primary 4 · First Term · Week 9",
+    "file": "lessons/p4-t1-w9-pre-vocational.html"
+  },
+  {
     "id": "p4-t1-w9-social-studies",
     "class": "Primary 4",
     "term": 1,
@@ -3510,6 +3780,16 @@
     "file": "lessons/p4-t1-w9-yoruba.html"
   },
   {
+    "id": "p4-t1-w10-digital-literacy",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 10,
+    "subject": "Basic Digital Literacy",
+    "topic": "Review of digital skills learned; assessment",
+    "level": "Primary 4 · First Term · Week 10",
+    "file": "lessons/p4-t1-w10-digital-literacy.html"
+  },
+  {
     "id": "p4-t1-w10-basic-science",
     "class": "Primary 4",
     "term": 1,
@@ -3518,16 +3798,6 @@
     "topic": "Revision of topics; practical assessment",
     "level": "Primary 4 · First Term · Week 10",
     "file": "lessons/p4-t1-w10-basic-science.html"
-  },
-  {
-    "id": "p4-t1-w10-creative-arts",
-    "class": "Primary 4",
-    "term": 1,
-    "week": 10,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Review of art, music, and craft activities",
-    "level": "Primary 4 · First Term · Week 10",
-    "file": "lessons/p4-t1-w10-creative-arts.html"
   },
   {
     "id": "p4-t1-w10-crs",
@@ -3540,6 +3810,16 @@
     "file": "lessons/p4-t1-w10-crs.html"
   },
   {
+    "id": "p4-t1-w10-creative-arts",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 10,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Review of art, music, and craft activities",
+    "level": "Primary 4 · First Term · Week 10",
+    "file": "lessons/p4-t1-w10-creative-arts.html"
+  },
+  {
     "id": "p4-t1-w10-english",
     "class": "Primary 4",
     "term": 1,
@@ -3548,6 +3828,16 @@
     "topic": "Review letters A–Z, reading, comprehension, and writing exercises",
     "level": "Primary 4 · First Term · Week 10",
     "file": "lessons/p4-t1-w10-english.html"
+  },
+  {
+    "id": "p4-t1-w10-french",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 10,
+    "subject": "French",
+    "topic": "Review of greetings, numbers, family, and simple phrases",
+    "level": "Primary 4 · First Term · Week 10",
+    "file": "lessons/p4-t1-w10-french.html"
   },
   {
     "id": "p4-t1-w10-mathematics",
@@ -3580,6 +3870,16 @@
     "file": "lessons/p4-t1-w10-phe.html"
   },
   {
+    "id": "p4-t1-w10-pre-vocational",
+    "class": "Primary 4",
+    "term": 1,
+    "week": 10,
+    "subject": "Pre-Vocational Studies",
+    "topic": "Review of practical projects",
+    "level": "Primary 4 · First Term · Week 10",
+    "file": "lessons/p4-t1-w10-pre-vocational.html"
+  },
+  {
     "id": "p4-t1-w10-social-studies",
     "class": "Primary 4",
     "term": 1,
@@ -3600,6 +3900,16 @@
     "file": "lessons/p4-t1-w10-yoruba.html"
   },
   {
+    "id": "p5-t1-w1-digital-literacy",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 1,
+    "subject": "Basic Digital Literacy",
+    "topic": "Computer parts and functions; turning on/off safely",
+    "level": "Primary 5 · First Term · Week 1",
+    "file": "lessons/p5-t1-w1-digital-literacy.html"
+  },
+  {
     "id": "p5-t1-w1-basic-science",
     "class": "Primary 5",
     "term": 1,
@@ -3608,16 +3918,6 @@
     "topic": "Living and non-living things; introduction to simple classification",
     "level": "Primary 5 · First Term · Week 1",
     "file": "lessons/p5-t1-w1-basic-science.html"
-  },
-  {
-    "id": "p5-t1-w1-creative-arts",
-    "class": "Primary 5",
-    "term": 1,
-    "week": 1,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Drawing, coloring, and pattern exercises",
-    "level": "Primary 5 · First Term · Week 1",
-    "file": "lessons/p5-t1-w1-creative-arts.html"
   },
   {
     "id": "p5-t1-w1-crs",
@@ -3630,6 +3930,16 @@
     "file": "lessons/p5-t1-w1-crs.html"
   },
   {
+    "id": "p5-t1-w1-creative-arts",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 1,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Drawing, coloring, and pattern exercises",
+    "level": "Primary 5 · First Term · Week 1",
+    "file": "lessons/p5-t1-w1-creative-arts.html"
+  },
+  {
     "id": "p5-t1-w1-english",
     "class": "Primary 5",
     "term": 1,
@@ -3638,6 +3948,16 @@
     "topic": "Review of letters and sounds; reading comprehension; writing simple sentences",
     "level": "Primary 5 · First Term · Week 1",
     "file": "lessons/p5-t1-w1-english.html"
+  },
+  {
+    "id": "p5-t1-w1-french",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 1,
+    "subject": "French",
+    "topic": "Greetings, self-introduction, and simple conversation phrases",
+    "level": "Primary 5 · First Term · Week 1",
+    "file": "lessons/p5-t1-w1-french.html"
   },
   {
     "id": "p5-t1-w1-mathematics",
@@ -3670,6 +3990,16 @@
     "file": "lessons/p5-t1-w1-phe.html"
   },
   {
+    "id": "p5-t1-w1-pre-vocational",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 1,
+    "subject": "Pre-Vocational Studies",
+    "topic": "Introduction to simple handcrafts; using basic tools",
+    "level": "Primary 5 · First Term · Week 1",
+    "file": "lessons/p5-t1-w1-pre-vocational.html"
+  },
+  {
     "id": "p5-t1-w1-social-studies",
     "class": "Primary 5",
     "term": 1,
@@ -3690,6 +4020,16 @@
     "file": "lessons/p5-t1-w1-yoruba.html"
   },
   {
+    "id": "p5-t1-w2-digital-literacy",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 2,
+    "subject": "Basic Digital Literacy",
+    "topic": "Using keyboard and mouse; introduction to MS Word",
+    "level": "Primary 5 · First Term · Week 2",
+    "file": "lessons/p5-t1-w2-digital-literacy.html"
+  },
+  {
     "id": "p5-t1-w2-basic-science",
     "class": "Primary 5",
     "term": 1,
@@ -3698,16 +4038,6 @@
     "topic": "Parts and functions of plants; photosynthesis introduction",
     "level": "Primary 5 · First Term · Week 2",
     "file": "lessons/p5-t1-w2-basic-science.html"
-  },
-  {
-    "id": "p5-t1-w2-creative-arts",
-    "class": "Primary 5",
-    "term": 1,
-    "week": 2,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Simple drawing, coloring, and pattern making",
-    "level": "Primary 5 · First Term · Week 2",
-    "file": "lessons/p5-t1-w2-creative-arts.html"
   },
   {
     "id": "p5-t1-w2-crs",
@@ -3720,6 +4050,16 @@
     "file": "lessons/p5-t1-w2-crs.html"
   },
   {
+    "id": "p5-t1-w2-creative-arts",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 2,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Simple drawing, coloring, and pattern making",
+    "level": "Primary 5 · First Term · Week 2",
+    "file": "lessons/p5-t1-w2-creative-arts.html"
+  },
+  {
     "id": "p5-t1-w2-english",
     "class": "Primary 5",
     "term": 1,
@@ -3728,6 +4068,16 @@
     "topic": "Vocabulary building and reading comprehension; writing short paragraphs",
     "level": "Primary 5 · First Term · Week 2",
     "file": "lessons/p5-t1-w2-english.html"
+  },
+  {
+    "id": "p5-t1-w2-french",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 2,
+    "subject": "French",
+    "topic": "Numbers 1–50; pronunciation and usage",
+    "level": "Primary 5 · First Term · Week 2",
+    "file": "lessons/p5-t1-w2-french.html"
   },
   {
     "id": "p5-t1-w2-mathematics",
@@ -3760,6 +4110,16 @@
     "file": "lessons/p5-t1-w2-phe.html"
   },
   {
+    "id": "p5-t1-w2-pre-vocational",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 2,
+    "subject": "Pre-Vocational Studies",
+    "topic": "Simple weaving and stitching exercises",
+    "level": "Primary 5 · First Term · Week 2",
+    "file": "lessons/p5-t1-w2-pre-vocational.html"
+  },
+  {
     "id": "p5-t1-w2-social-studies",
     "class": "Primary 5",
     "term": 1,
@@ -3780,6 +4140,16 @@
     "file": "lessons/p5-t1-w2-yoruba.html"
   },
   {
+    "id": "p5-t1-w3-digital-literacy",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 3,
+    "subject": "Basic Digital Literacy",
+    "topic": "Typing practice; opening and saving documents",
+    "level": "Primary 5 · First Term · Week 3",
+    "file": "lessons/p5-t1-w3-digital-literacy.html"
+  },
+  {
     "id": "p5-t1-w3-basic-science",
     "class": "Primary 5",
     "term": 1,
@@ -3788,16 +4158,6 @@
     "topic": "Uses of water and conservation; simple experiments",
     "level": "Primary 5 · First Term · Week 3",
     "file": "lessons/p5-t1-w3-basic-science.html"
-  },
-  {
-    "id": "p5-t1-w3-creative-arts",
-    "class": "Primary 5",
-    "term": 1,
-    "week": 3,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Introduction to music and rhythm exercises",
-    "level": "Primary 5 · First Term · Week 3",
-    "file": "lessons/p5-t1-w3-creative-arts.html"
   },
   {
     "id": "p5-t1-w3-crs",
@@ -3810,6 +4170,16 @@
     "file": "lessons/p5-t1-w3-crs.html"
   },
   {
+    "id": "p5-t1-w3-creative-arts",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 3,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Introduction to music and rhythm exercises",
+    "level": "Primary 5 · First Term · Week 3",
+    "file": "lessons/p5-t1-w3-creative-arts.html"
+  },
+  {
     "id": "p5-t1-w3-english",
     "class": "Primary 5",
     "term": 1,
@@ -3818,6 +4188,16 @@
     "topic": "Reading comprehension and writing short paragraphs",
     "level": "Primary 5 · First Term · Week 3",
     "file": "lessons/p5-t1-w3-english.html"
+  },
+  {
+    "id": "p5-t1-w3-french",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 3,
+    "subject": "French",
+    "topic": "Simple phrases; asking and answering questions",
+    "level": "Primary 5 · First Term · Week 3",
+    "file": "lessons/p5-t1-w3-french.html"
   },
   {
     "id": "p5-t1-w3-mathematics",
@@ -3850,6 +4230,16 @@
     "file": "lessons/p5-t1-w3-phe.html"
   },
   {
+    "id": "p5-t1-w3-pre-vocational",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 3,
+    "subject": "Pre-Vocational Studies",
+    "topic": "Introduction to hand tools and safety rules",
+    "level": "Primary 5 · First Term · Week 3",
+    "file": "lessons/p5-t1-w3-pre-vocational.html"
+  },
+  {
     "id": "p5-t1-w3-social-studies",
     "class": "Primary 5",
     "term": 1,
@@ -3870,6 +4260,16 @@
     "file": "lessons/p5-t1-w3-yoruba.html"
   },
   {
+    "id": "p5-t1-w4-digital-literacy",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 4,
+    "subject": "Basic Digital Literacy",
+    "topic": "Using MS Word for typing and formatting",
+    "level": "Primary 5 · First Term · Week 4",
+    "file": "lessons/p5-t1-w4-digital-literacy.html"
+  },
+  {
     "id": "p5-t1-w4-basic-science",
     "class": "Primary 5",
     "term": 1,
@@ -3878,16 +4278,6 @@
     "topic": "Human body parts and functions",
     "level": "Primary 5 · First Term · Week 4",
     "file": "lessons/p5-t1-w4-basic-science.html"
-  },
-  {
-    "id": "p5-t1-w4-creative-arts",
-    "class": "Primary 5",
-    "term": 1,
-    "week": 4,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Basic dance and movement",
-    "level": "Primary 5 · First Term · Week 4",
-    "file": "lessons/p5-t1-w4-creative-arts.html"
   },
   {
     "id": "p5-t1-w4-crs",
@@ -3900,6 +4290,16 @@
     "file": "lessons/p5-t1-w4-crs.html"
   },
   {
+    "id": "p5-t1-w4-creative-arts",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 4,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Basic dance and movement",
+    "level": "Primary 5 · First Term · Week 4",
+    "file": "lessons/p5-t1-w4-creative-arts.html"
+  },
+  {
     "id": "p5-t1-w4-english",
     "class": "Primary 5",
     "term": 1,
@@ -3908,6 +4308,16 @@
     "topic": "Constructing simple paragraphs; comprehension exercises",
     "level": "Primary 5 · First Term · Week 4",
     "file": "lessons/p5-t1-w4-english.html"
+  },
+  {
+    "id": "p5-t1-w4-french",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 4,
+    "subject": "French",
+    "topic": "Days of the week; forming sentences and short dialogues",
+    "level": "Primary 5 · First Term · Week 4",
+    "file": "lessons/p5-t1-w4-french.html"
   },
   {
     "id": "p5-t1-w4-mathematics",
@@ -3940,6 +4350,16 @@
     "file": "lessons/p5-t1-w4-phe.html"
   },
   {
+    "id": "p5-t1-w4-pre-vocational",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 4,
+    "subject": "Pre-Vocational Studies",
+    "topic": "Simple sewing and craft skills",
+    "level": "Primary 5 · First Term · Week 4",
+    "file": "lessons/p5-t1-w4-pre-vocational.html"
+  },
+  {
     "id": "p5-t1-w4-social-studies",
     "class": "Primary 5",
     "term": 1,
@@ -3960,6 +4380,16 @@
     "file": "lessons/p5-t1-w4-yoruba.html"
   },
   {
+    "id": "p5-t1-w5-digital-literacy",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 5,
+    "subject": "Basic Digital Literacy",
+    "topic": "Drawing shapes using MS Paint or digital tools",
+    "level": "Primary 5 · First Term · Week 5",
+    "file": "lessons/p5-t1-w5-digital-literacy.html"
+  },
+  {
     "id": "p5-t1-w5-basic-science",
     "class": "Primary 5",
     "term": 1,
@@ -3968,16 +4398,6 @@
     "topic": "Weather, seasons, and environmental impact",
     "level": "Primary 5 · First Term · Week 5",
     "file": "lessons/p5-t1-w5-basic-science.html"
-  },
-  {
-    "id": "p5-t1-w5-creative-arts",
-    "class": "Primary 5",
-    "term": 1,
-    "week": 5,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Creating patterns and designs",
-    "level": "Primary 5 · First Term · Week 5",
-    "file": "lessons/p5-t1-w5-creative-arts.html"
   },
   {
     "id": "p5-t1-w5-crs",
@@ -3990,6 +4410,16 @@
     "file": "lessons/p5-t1-w5-crs.html"
   },
   {
+    "id": "p5-t1-w5-creative-arts",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 5,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Creating patterns and designs",
+    "level": "Primary 5 · First Term · Week 5",
+    "file": "lessons/p5-t1-w5-creative-arts.html"
+  },
+  {
     "id": "p5-t1-w5-english",
     "class": "Primary 5",
     "term": 1,
@@ -3998,6 +4428,16 @@
     "topic": "Writing paragraphs using descriptive words",
     "level": "Primary 5 · First Term · Week 5",
     "file": "lessons/p5-t1-w5-english.html"
+  },
+  {
+    "id": "p5-t1-w5-french",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 5,
+    "subject": "French",
+    "topic": "Colors, shapes, and vocabulary exercises",
+    "level": "Primary 5 · First Term · Week 5",
+    "file": "lessons/p5-t1-w5-french.html"
   },
   {
     "id": "p5-t1-w5-mathematics",
@@ -4030,6 +4470,16 @@
     "file": "lessons/p5-t1-w5-phe.html"
   },
   {
+    "id": "p5-t1-w5-pre-vocational",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 5,
+    "subject": "Pre-Vocational Studies",
+    "topic": "Making simple products using paper, cardboard, and clay",
+    "level": "Primary 5 · First Term · Week 5",
+    "file": "lessons/p5-t1-w5-pre-vocational.html"
+  },
+  {
     "id": "p5-t1-w5-social-studies",
     "class": "Primary 5",
     "term": 1,
@@ -4050,6 +4500,16 @@
     "file": "lessons/p5-t1-w5-yoruba.html"
   },
   {
+    "id": "p5-t1-w6-digital-literacy",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 6,
+    "subject": "Basic Digital Literacy",
+    "topic": "File management; creating, saving, and opening files",
+    "level": "Primary 5 · First Term · Week 6",
+    "file": "lessons/p5-t1-w6-digital-literacy.html"
+  },
+  {
     "id": "p5-t1-w6-basic-science",
     "class": "Primary 5",
     "term": 1,
@@ -4058,16 +4518,6 @@
     "topic": "Seasonal changes and their effects on living things",
     "level": "Primary 5 · First Term · Week 6",
     "file": "lessons/p5-t1-w6-basic-science.html"
-  },
-  {
-    "id": "p5-t1-w6-creative-arts",
-    "class": "Primary 5",
-    "term": 1,
-    "week": 6,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Crafting simple models related to seasons",
-    "level": "Primary 5 · First Term · Week 6",
-    "file": "lessons/p5-t1-w6-creative-arts.html"
   },
   {
     "id": "p5-t1-w6-crs",
@@ -4080,6 +4530,16 @@
     "file": "lessons/p5-t1-w6-crs.html"
   },
   {
+    "id": "p5-t1-w6-creative-arts",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 6,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Crafting simple models related to seasons",
+    "level": "Primary 5 · First Term · Week 6",
+    "file": "lessons/p5-t1-w6-creative-arts.html"
+  },
+  {
     "id": "p5-t1-w6-english",
     "class": "Primary 5",
     "term": 1,
@@ -4088,6 +4548,16 @@
     "topic": "Reading comprehension and writing short essays",
     "level": "Primary 5 · First Term · Week 6",
     "file": "lessons/p5-t1-w6-english.html"
+  },
+  {
+    "id": "p5-t1-w6-french",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 6,
+    "subject": "French",
+    "topic": "Introduction to simple verbs (“être,” “avoir”) and sentence formation",
+    "level": "Primary 5 · First Term · Week 6",
+    "file": "lessons/p5-t1-w6-french.html"
   },
   {
     "id": "p5-t1-w6-mathematics",
@@ -4120,6 +4590,16 @@
     "file": "lessons/p5-t1-w6-phe.html"
   },
   {
+    "id": "p5-t1-w6-pre-vocational",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 6,
+    "subject": "Pre-Vocational Studies",
+    "topic": "Introduction to basic household skills",
+    "level": "Primary 5 · First Term · Week 6",
+    "file": "lessons/p5-t1-w6-pre-vocational.html"
+  },
+  {
     "id": "p5-t1-w6-social-studies",
     "class": "Primary 5",
     "term": 1,
@@ -4140,6 +4620,16 @@
     "file": "lessons/p5-t1-w6-yoruba.html"
   },
   {
+    "id": "p5-t1-w7-digital-literacy",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 7,
+    "subject": "Basic Digital Literacy",
+    "topic": "Introduction to presentation tools; slides basics",
+    "level": "Primary 5 · First Term · Week 7",
+    "file": "lessons/p5-t1-w7-digital-literacy.html"
+  },
+  {
     "id": "p5-t1-w7-basic-science",
     "class": "Primary 5",
     "term": 1,
@@ -4148,16 +4638,6 @@
     "topic": "Waste management; reduce, reuse, recycle",
     "level": "Primary 5 · First Term · Week 7",
     "file": "lessons/p5-t1-w7-basic-science.html"
-  },
-  {
-    "id": "p5-t1-w7-creative-arts",
-    "class": "Primary 5",
-    "term": 1,
-    "week": 7,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Performing simple skits or plays",
-    "level": "Primary 5 · First Term · Week 7",
-    "file": "lessons/p5-t1-w7-creative-arts.html"
   },
   {
     "id": "p5-t1-w7-crs",
@@ -4170,6 +4650,16 @@
     "file": "lessons/p5-t1-w7-crs.html"
   },
   {
+    "id": "p5-t1-w7-creative-arts",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 7,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Performing simple skits or plays",
+    "level": "Primary 5 · First Term · Week 7",
+    "file": "lessons/p5-t1-w7-creative-arts.html"
+  },
+  {
     "id": "p5-t1-w7-english",
     "class": "Primary 5",
     "term": 1,
@@ -4178,6 +4668,16 @@
     "topic": "Writing paragraphs and letters; comprehension exercises",
     "level": "Primary 5 · First Term · Week 7",
     "file": "lessons/p5-t1-w7-english.html"
+  },
+  {
+    "id": "p5-t1-w7-french",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 7,
+    "subject": "French",
+    "topic": "Shopping phrases; “I want…,” “How much…?”",
+    "level": "Primary 5 · First Term · Week 7",
+    "file": "lessons/p5-t1-w7-french.html"
   },
   {
     "id": "p5-t1-w7-mathematics",
@@ -4210,6 +4710,16 @@
     "file": "lessons/p5-t1-w7-phe.html"
   },
   {
+    "id": "p5-t1-w7-pre-vocational",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 7,
+    "subject": "Pre-Vocational Studies",
+    "topic": "Making simple handcrafts using recycled materials",
+    "level": "Primary 5 · First Term · Week 7",
+    "file": "lessons/p5-t1-w7-pre-vocational.html"
+  },
+  {
     "id": "p5-t1-w7-social-studies",
     "class": "Primary 5",
     "term": 1,
@@ -4230,6 +4740,16 @@
     "file": "lessons/p5-t1-w7-yoruba.html"
   },
   {
+    "id": "p5-t1-w8-digital-literacy",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 8,
+    "subject": "Basic Digital Literacy",
+    "topic": "Safe internet usage; basic browsing",
+    "level": "Primary 5 · First Term · Week 8",
+    "file": "lessons/p5-t1-w8-digital-literacy.html"
+  },
+  {
     "id": "p5-t1-w8-basic-science",
     "class": "Primary 5",
     "term": 1,
@@ -4238,16 +4758,6 @@
     "topic": "Animal habitats and adaptations",
     "level": "Primary 5 · First Term · Week 8",
     "file": "lessons/p5-t1-w8-basic-science.html"
-  },
-  {
-    "id": "p5-t1-w8-creative-arts",
-    "class": "Primary 5",
-    "term": 1,
-    "week": 8,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Creating art from recycled materials",
-    "level": "Primary 5 · First Term · Week 8",
-    "file": "lessons/p5-t1-w8-creative-arts.html"
   },
   {
     "id": "p5-t1-w8-crs",
@@ -4260,6 +4770,16 @@
     "file": "lessons/p5-t1-w8-crs.html"
   },
   {
+    "id": "p5-t1-w8-creative-arts",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 8,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Creating art from recycled materials",
+    "level": "Primary 5 · First Term · Week 8",
+    "file": "lessons/p5-t1-w8-creative-arts.html"
+  },
+  {
     "id": "p5-t1-w8-english",
     "class": "Primary 5",
     "term": 1,
@@ -4268,6 +4788,16 @@
     "topic": "Reading comprehension and writing descriptive paragraphs",
     "level": "Primary 5 · First Term · Week 8",
     "file": "lessons/p5-t1-w8-english.html"
+  },
+  {
+    "id": "p5-t1-w8-french",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 8,
+    "subject": "French",
+    "topic": "Family members; constructing sentences and short dialogues",
+    "level": "Primary 5 · First Term · Week 8",
+    "file": "lessons/p5-t1-w8-french.html"
   },
   {
     "id": "p5-t1-w8-mathematics",
@@ -4300,6 +4830,16 @@
     "file": "lessons/p5-t1-w8-phe.html"
   },
   {
+    "id": "p5-t1-w8-pre-vocational",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 8,
+    "subject": "Pre-Vocational Studies",
+    "topic": "Simple practical projects using paper, clay, or fabric",
+    "level": "Primary 5 · First Term · Week 8",
+    "file": "lessons/p5-t1-w8-pre-vocational.html"
+  },
+  {
     "id": "p5-t1-w8-social-studies",
     "class": "Primary 5",
     "term": 1,
@@ -4320,6 +4860,16 @@
     "file": "lessons/p5-t1-w8-yoruba.html"
   },
   {
+    "id": "p5-t1-w9-digital-literacy",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 9,
+    "subject": "Basic Digital Literacy",
+    "topic": "Typing and formatting text in MS Word",
+    "level": "Primary 5 · First Term · Week 9",
+    "file": "lessons/p5-t1-w9-digital-literacy.html"
+  },
+  {
     "id": "p5-t1-w9-basic-science",
     "class": "Primary 5",
     "term": 1,
@@ -4328,16 +4878,6 @@
     "topic": "Transportation and its effect on the environment",
     "level": "Primary 5 · First Term · Week 9",
     "file": "lessons/p5-t1-w9-basic-science.html"
-  },
-  {
-    "id": "p5-t1-w9-creative-arts",
-    "class": "Primary 5",
-    "term": 1,
-    "week": 9,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Making models of vehicles or structures",
-    "level": "Primary 5 · First Term · Week 9",
-    "file": "lessons/p5-t1-w9-creative-arts.html"
   },
   {
     "id": "p5-t1-w9-crs",
@@ -4350,6 +4890,16 @@
     "file": "lessons/p5-t1-w9-crs.html"
   },
   {
+    "id": "p5-t1-w9-creative-arts",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 9,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Making models of vehicles or structures",
+    "level": "Primary 5 · First Term · Week 9",
+    "file": "lessons/p5-t1-w9-creative-arts.html"
+  },
+  {
     "id": "p5-t1-w9-english",
     "class": "Primary 5",
     "term": 1,
@@ -4358,6 +4908,16 @@
     "topic": "Writing letters and descriptive paragraphs",
     "level": "Primary 5 · First Term · Week 9",
     "file": "lessons/p5-t1-w9-english.html"
+  },
+  {
+    "id": "p5-t1-w9-french",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 9,
+    "subject": "French",
+    "topic": "Transportation vocabulary; simple sentences",
+    "level": "Primary 5 · First Term · Week 9",
+    "file": "lessons/p5-t1-w9-french.html"
   },
   {
     "id": "p5-t1-w9-mathematics",
@@ -4390,6 +4950,16 @@
     "file": "lessons/p5-t1-w9-phe.html"
   },
   {
+    "id": "p5-t1-w9-pre-vocational",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 9,
+    "subject": "Pre-Vocational Studies",
+    "topic": "Practical sewing, craft, or woodwork projects",
+    "level": "Primary 5 · First Term · Week 9",
+    "file": "lessons/p5-t1-w9-pre-vocational.html"
+  },
+  {
     "id": "p5-t1-w9-social-studies",
     "class": "Primary 5",
     "term": 1,
@@ -4410,6 +4980,16 @@
     "file": "lessons/p5-t1-w9-yoruba.html"
   },
   {
+    "id": "p5-t1-w10-digital-literacy",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 10,
+    "subject": "Basic Digital Literacy",
+    "topic": "Review of digital skills; practical assessment",
+    "level": "Primary 5 · First Term · Week 10",
+    "file": "lessons/p5-t1-w10-digital-literacy.html"
+  },
+  {
     "id": "p5-t1-w10-basic-science",
     "class": "Primary 5",
     "term": 1,
@@ -4418,16 +4998,6 @@
     "topic": "Review of topics; practical and written assessment",
     "level": "Primary 5 · First Term · Week 10",
     "file": "lessons/p5-t1-w10-basic-science.html"
-  },
-  {
-    "id": "p5-t1-w10-creative-arts",
-    "class": "Primary 5",
-    "term": 1,
-    "week": 10,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Review of music, art, and craft projects",
-    "level": "Primary 5 · First Term · Week 10",
-    "file": "lessons/p5-t1-w10-creative-arts.html"
   },
   {
     "id": "p5-t1-w10-crs",
@@ -4440,6 +5010,16 @@
     "file": "lessons/p5-t1-w10-crs.html"
   },
   {
+    "id": "p5-t1-w10-creative-arts",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 10,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Review of music, art, and craft projects",
+    "level": "Primary 5 · First Term · Week 10",
+    "file": "lessons/p5-t1-w10-creative-arts.html"
+  },
+  {
     "id": "p5-t1-w10-english",
     "class": "Primary 5",
     "term": 1,
@@ -4448,6 +5028,16 @@
     "topic": "Review of reading, writing, comprehension, and spelling",
     "level": "Primary 5 · First Term · Week 10",
     "file": "lessons/p5-t1-w10-english.html"
+  },
+  {
+    "id": "p5-t1-w10-french",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 10,
+    "subject": "French",
+    "topic": "Review of greetings, numbers, family, and simple phrases",
+    "level": "Primary 5 · First Term · Week 10",
+    "file": "lessons/p5-t1-w10-french.html"
   },
   {
     "id": "p5-t1-w10-mathematics",
@@ -4480,6 +5070,16 @@
     "file": "lessons/p5-t1-w10-phe.html"
   },
   {
+    "id": "p5-t1-w10-pre-vocational",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 10,
+    "subject": "Pre-Vocational Studies",
+    "topic": "Review of practical projects",
+    "level": "Primary 5 · First Term · Week 10",
+    "file": "lessons/p5-t1-w10-pre-vocational.html"
+  },
+  {
     "id": "p5-t1-w10-social-studies",
     "class": "Primary 5",
     "term": 1,
@@ -4500,6 +5100,16 @@
     "file": "lessons/p5-t1-w10-yoruba.html"
   },
   {
+    "id": "p6-t1-w1-digital-literacy",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 1,
+    "subject": "Basic Digital Literacy",
+    "topic": "Parts of a computer; safe turning on/off; introduction to software",
+    "level": "Primary 6 · First Term · Week 1",
+    "file": "lessons/p6-t1-w1-digital-literacy.html"
+  },
+  {
     "id": "p6-t1-w1-basic-science",
     "class": "Primary 6",
     "term": 1,
@@ -4508,16 +5118,6 @@
     "topic": "Classification of living and non-living things; simple experiments",
     "level": "Primary 6 · First Term · Week 1",
     "file": "lessons/p6-t1-w1-basic-science.html"
-  },
-  {
-    "id": "p6-t1-w1-creative-arts",
-    "class": "Primary 6",
-    "term": 1,
-    "week": 1,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Drawing, coloring, and pattern exercises",
-    "level": "Primary 6 · First Term · Week 1",
-    "file": "lessons/p6-t1-w1-creative-arts.html"
   },
   {
     "id": "p6-t1-w1-crs",
@@ -4530,6 +5130,16 @@
     "file": "lessons/p6-t1-w1-crs.html"
   },
   {
+    "id": "p6-t1-w1-creative-arts",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 1,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Drawing, coloring, and pattern exercises",
+    "level": "Primary 6 · First Term · Week 1",
+    "file": "lessons/p6-t1-w1-creative-arts.html"
+  },
+  {
     "id": "p6-t1-w1-english",
     "class": "Primary 6",
     "term": 1,
@@ -4538,6 +5148,16 @@
     "topic": "Review of letters, sounds, reading comprehension, and sentence construction",
     "level": "Primary 6 · First Term · Week 1",
     "file": "lessons/p6-t1-w1-english.html"
+  },
+  {
+    "id": "p6-t1-w1-french",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 1,
+    "subject": "French",
+    "topic": "Greetings, self-introduction, and basic conversation",
+    "level": "Primary 6 · First Term · Week 1",
+    "file": "lessons/p6-t1-w1-french.html"
   },
   {
     "id": "p6-t1-w1-mathematics",
@@ -4570,6 +5190,16 @@
     "file": "lessons/p6-t1-w1-phe.html"
   },
   {
+    "id": "p6-t1-w1-pre-vocational",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 1,
+    "subject": "Pre-Vocational Studies",
+    "topic": "Introduction to handcrafts; safe use of tools",
+    "level": "Primary 6 · First Term · Week 1",
+    "file": "lessons/p6-t1-w1-pre-vocational.html"
+  },
+  {
     "id": "p6-t1-w1-social-studies",
     "class": "Primary 6",
     "term": 1,
@@ -4590,6 +5220,16 @@
     "file": "lessons/p6-t1-w1-yoruba.html"
   },
   {
+    "id": "p6-t1-w2-digital-literacy",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 2,
+    "subject": "Basic Digital Literacy",
+    "topic": "Using keyboard and mouse; introduction to typing",
+    "level": "Primary 6 · First Term · Week 2",
+    "file": "lessons/p6-t1-w2-digital-literacy.html"
+  },
+  {
     "id": "p6-t1-w2-basic-science",
     "class": "Primary 6",
     "term": 1,
@@ -4598,16 +5238,6 @@
     "topic": "Plant parts and functions; importance of plants",
     "level": "Primary 6 · First Term · Week 2",
     "file": "lessons/p6-t1-w2-basic-science.html"
-  },
-  {
-    "id": "p6-t1-w2-creative-arts",
-    "class": "Primary 6",
-    "term": 1,
-    "week": 2,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Drawing, coloring, and pattern-making exercises",
-    "level": "Primary 6 · First Term · Week 2",
-    "file": "lessons/p6-t1-w2-creative-arts.html"
   },
   {
     "id": "p6-t1-w2-crs",
@@ -4620,6 +5250,16 @@
     "file": "lessons/p6-t1-w2-crs.html"
   },
   {
+    "id": "p6-t1-w2-creative-arts",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 2,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Drawing, coloring, and pattern-making exercises",
+    "level": "Primary 6 · First Term · Week 2",
+    "file": "lessons/p6-t1-w2-creative-arts.html"
+  },
+  {
     "id": "p6-t1-w2-english",
     "class": "Primary 6",
     "term": 1,
@@ -4628,6 +5268,16 @@
     "topic": "Vocabulary building; comprehension; writing short paragraphs",
     "level": "Primary 6 · First Term · Week 2",
     "file": "lessons/p6-t1-w2-english.html"
+  },
+  {
+    "id": "p6-t1-w2-french",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 2,
+    "subject": "French",
+    "topic": "Numbers 1–100; pronunciation and simple usage",
+    "level": "Primary 6 · First Term · Week 2",
+    "file": "lessons/p6-t1-w2-french.html"
   },
   {
     "id": "p6-t1-w2-mathematics",
@@ -4660,6 +5310,16 @@
     "file": "lessons/p6-t1-w2-phe.html"
   },
   {
+    "id": "p6-t1-w2-pre-vocational",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 2,
+    "subject": "Pre-Vocational Studies",
+    "topic": "Weaving, stitching, and simple craft exercises",
+    "level": "Primary 6 · First Term · Week 2",
+    "file": "lessons/p6-t1-w2-pre-vocational.html"
+  },
+  {
     "id": "p6-t1-w2-social-studies",
     "class": "Primary 6",
     "term": 1,
@@ -4680,6 +5340,16 @@
     "file": "lessons/p6-t1-w2-yoruba.html"
   },
   {
+    "id": "p6-t1-w3-digital-literacy",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 3,
+    "subject": "Basic Digital Literacy",
+    "topic": "Opening, saving, and formatting documents in MS Word",
+    "level": "Primary 6 · First Term · Week 3",
+    "file": "lessons/p6-t1-w3-digital-literacy.html"
+  },
+  {
     "id": "p6-t1-w3-basic-science",
     "class": "Primary 6",
     "term": 1,
@@ -4688,16 +5358,6 @@
     "topic": "Uses of water and conservation; simple experiments",
     "level": "Primary 6 · First Term · Week 3",
     "file": "lessons/p6-t1-w3-basic-science.html"
-  },
-  {
-    "id": "p6-t1-w3-creative-arts",
-    "class": "Primary 6",
-    "term": 1,
-    "week": 3,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Introduction to music and rhythm; basic instruments",
-    "level": "Primary 6 · First Term · Week 3",
-    "file": "lessons/p6-t1-w3-creative-arts.html"
   },
   {
     "id": "p6-t1-w3-crs",
@@ -4710,6 +5370,16 @@
     "file": "lessons/p6-t1-w3-crs.html"
   },
   {
+    "id": "p6-t1-w3-creative-arts",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 3,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Introduction to music and rhythm; basic instruments",
+    "level": "Primary 6 · First Term · Week 3",
+    "file": "lessons/p6-t1-w3-creative-arts.html"
+  },
+  {
     "id": "p6-t1-w3-english",
     "class": "Primary 6",
     "term": 1,
@@ -4718,6 +5388,16 @@
     "topic": "Reading comprehension and writing short essays",
     "level": "Primary 6 · First Term · Week 3",
     "file": "lessons/p6-t1-w3-english.html"
+  },
+  {
+    "id": "p6-t1-w3-french",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 3,
+    "subject": "French",
+    "topic": "Simple conversational phrases; asking and answering questions",
+    "level": "Primary 6 · First Term · Week 3",
+    "file": "lessons/p6-t1-w3-french.html"
   },
   {
     "id": "p6-t1-w3-mathematics",
@@ -4750,6 +5430,16 @@
     "file": "lessons/p6-t1-w3-phe.html"
   },
   {
+    "id": "p6-t1-w3-pre-vocational",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 3,
+    "subject": "Pre-Vocational Studies",
+    "topic": "Hand tools introduction; safety practices",
+    "level": "Primary 6 · First Term · Week 3",
+    "file": "lessons/p6-t1-w3-pre-vocational.html"
+  },
+  {
     "id": "p6-t1-w3-social-studies",
     "class": "Primary 6",
     "term": 1,
@@ -4770,6 +5460,16 @@
     "file": "lessons/p6-t1-w3-yoruba.html"
   },
   {
+    "id": "p6-t1-w4-digital-literacy",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 4,
+    "subject": "Basic Digital Literacy",
+    "topic": "Using MS Word for typing, formatting, and simple editing",
+    "level": "Primary 6 · First Term · Week 4",
+    "file": "lessons/p6-t1-w4-digital-literacy.html"
+  },
+  {
     "id": "p6-t1-w4-basic-science",
     "class": "Primary 6",
     "term": 1,
@@ -4778,16 +5478,6 @@
     "topic": "Human body systems and their functions",
     "level": "Primary 6 · First Term · Week 4",
     "file": "lessons/p6-t1-w4-basic-science.html"
-  },
-  {
-    "id": "p6-t1-w4-creative-arts",
-    "class": "Primary 6",
-    "term": 1,
-    "week": 4,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Dance and movement; expressive activities",
-    "level": "Primary 6 · First Term · Week 4",
-    "file": "lessons/p6-t1-w4-creative-arts.html"
   },
   {
     "id": "p6-t1-w4-crs",
@@ -4800,6 +5490,16 @@
     "file": "lessons/p6-t1-w4-crs.html"
   },
   {
+    "id": "p6-t1-w4-creative-arts",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 4,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Dance and movement; expressive activities",
+    "level": "Primary 6 · First Term · Week 4",
+    "file": "lessons/p6-t1-w4-creative-arts.html"
+  },
+  {
     "id": "p6-t1-w4-english",
     "class": "Primary 6",
     "term": 1,
@@ -4808,6 +5508,16 @@
     "topic": "Writing descriptive paragraphs; comprehension exercises",
     "level": "Primary 6 · First Term · Week 4",
     "file": "lessons/p6-t1-w4-english.html"
+  },
+  {
+    "id": "p6-t1-w4-french",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 4,
+    "subject": "French",
+    "topic": "Days of the week; forming sentences and short dialogues",
+    "level": "Primary 6 · First Term · Week 4",
+    "file": "lessons/p6-t1-w4-french.html"
   },
   {
     "id": "p6-t1-w4-mathematics",
@@ -4840,6 +5550,16 @@
     "file": "lessons/p6-t1-w4-phe.html"
   },
   {
+    "id": "p6-t1-w4-pre-vocational",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 4,
+    "subject": "Pre-Vocational Studies",
+    "topic": "Sewing and basic craft skills",
+    "level": "Primary 6 · First Term · Week 4",
+    "file": "lessons/p6-t1-w4-pre-vocational.html"
+  },
+  {
     "id": "p6-t1-w4-social-studies",
     "class": "Primary 6",
     "term": 1,
@@ -4860,6 +5580,16 @@
     "file": "lessons/p6-t1-w4-yoruba.html"
   },
   {
+    "id": "p6-t1-w5-digital-literacy",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 5,
+    "subject": "Basic Digital Literacy",
+    "topic": "Drawing shapes using MS Paint; introduction to graphics",
+    "level": "Primary 6 · First Term · Week 5",
+    "file": "lessons/p6-t1-w5-digital-literacy.html"
+  },
+  {
     "id": "p6-t1-w5-basic-science",
     "class": "Primary 6",
     "term": 1,
@@ -4868,16 +5598,6 @@
     "topic": "Weather, seasons, and environmental effects",
     "level": "Primary 6 · First Term · Week 5",
     "file": "lessons/p6-t1-w5-basic-science.html"
-  },
-  {
-    "id": "p6-t1-w5-creative-arts",
-    "class": "Primary 6",
-    "term": 1,
-    "week": 5,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Creating patterns, designs, and simple artwork",
-    "level": "Primary 6 · First Term · Week 5",
-    "file": "lessons/p6-t1-w5-creative-arts.html"
   },
   {
     "id": "p6-t1-w5-crs",
@@ -4890,6 +5610,16 @@
     "file": "lessons/p6-t1-w5-crs.html"
   },
   {
+    "id": "p6-t1-w5-creative-arts",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 5,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Creating patterns, designs, and simple artwork",
+    "level": "Primary 6 · First Term · Week 5",
+    "file": "lessons/p6-t1-w5-creative-arts.html"
+  },
+  {
     "id": "p6-t1-w5-english",
     "class": "Primary 6",
     "term": 1,
@@ -4898,6 +5628,16 @@
     "topic": "Writing paragraphs using descriptive words; comprehension exercises",
     "level": "Primary 6 · First Term · Week 5",
     "file": "lessons/p6-t1-w5-english.html"
+  },
+  {
+    "id": "p6-t1-w5-french",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 5,
+    "subject": "French",
+    "topic": "Colors, shapes, and vocabulary exercises",
+    "level": "Primary 6 · First Term · Week 5",
+    "file": "lessons/p6-t1-w5-french.html"
   },
   {
     "id": "p6-t1-w5-mathematics",
@@ -4930,6 +5670,16 @@
     "file": "lessons/p6-t1-w5-phe.html"
   },
   {
+    "id": "p6-t1-w5-pre-vocational",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 5,
+    "subject": "Pre-Vocational Studies",
+    "topic": "Making simple products using paper, cardboard, and clay",
+    "level": "Primary 6 · First Term · Week 5",
+    "file": "lessons/p6-t1-w5-pre-vocational.html"
+  },
+  {
     "id": "p6-t1-w5-social-studies",
     "class": "Primary 6",
     "term": 1,
@@ -4950,6 +5700,16 @@
     "file": "lessons/p6-t1-w5-yoruba.html"
   },
   {
+    "id": "p6-t1-w6-digital-literacy",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 6,
+    "subject": "Basic Digital Literacy",
+    "topic": "File management; creating, saving, and opening files",
+    "level": "Primary 6 · First Term · Week 6",
+    "file": "lessons/p6-t1-w6-digital-literacy.html"
+  },
+  {
     "id": "p6-t1-w6-basic-science",
     "class": "Primary 6",
     "term": 1,
@@ -4958,16 +5718,6 @@
     "topic": "Seasonal changes and their effects on living things",
     "level": "Primary 6 · First Term · Week 6",
     "file": "lessons/p6-t1-w6-basic-science.html"
-  },
-  {
-    "id": "p6-t1-w6-creative-arts",
-    "class": "Primary 6",
-    "term": 1,
-    "week": 6,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Crafting seasonal models and art projects",
-    "level": "Primary 6 · First Term · Week 6",
-    "file": "lessons/p6-t1-w6-creative-arts.html"
   },
   {
     "id": "p6-t1-w6-crs",
@@ -4980,6 +5730,16 @@
     "file": "lessons/p6-t1-w6-crs.html"
   },
   {
+    "id": "p6-t1-w6-creative-arts",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 6,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Crafting seasonal models and art projects",
+    "level": "Primary 6 · First Term · Week 6",
+    "file": "lessons/p6-t1-w6-creative-arts.html"
+  },
+  {
     "id": "p6-t1-w6-english",
     "class": "Primary 6",
     "term": 1,
@@ -4988,6 +5748,16 @@
     "topic": "Reading comprehension and writing short essays",
     "level": "Primary 6 · First Term · Week 6",
     "file": "lessons/p6-t1-w6-english.html"
+  },
+  {
+    "id": "p6-t1-w6-french",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 6,
+    "subject": "French",
+    "topic": "Introduction to simple verbs (“être,” “avoir”) and constructing sentences",
+    "level": "Primary 6 · First Term · Week 6",
+    "file": "lessons/p6-t1-w6-french.html"
   },
   {
     "id": "p6-t1-w6-mathematics",
@@ -5020,6 +5790,16 @@
     "file": "lessons/p6-t1-w6-phe.html"
   },
   {
+    "id": "p6-t1-w6-pre-vocational",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 6,
+    "subject": "Pre-Vocational Studies",
+    "topic": "Introduction to basic household skills",
+    "level": "Primary 6 · First Term · Week 6",
+    "file": "lessons/p6-t1-w6-pre-vocational.html"
+  },
+  {
     "id": "p6-t1-w6-social-studies",
     "class": "Primary 6",
     "term": 1,
@@ -5040,6 +5820,16 @@
     "file": "lessons/p6-t1-w6-yoruba.html"
   },
   {
+    "id": "p6-t1-w7-digital-literacy",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 7,
+    "subject": "Basic Digital Literacy",
+    "topic": "Introduction to presentation tools; making simple slides",
+    "level": "Primary 6 · First Term · Week 7",
+    "file": "lessons/p6-t1-w7-digital-literacy.html"
+  },
+  {
     "id": "p6-t1-w7-basic-science",
     "class": "Primary 6",
     "term": 1,
@@ -5048,16 +5838,6 @@
     "topic": "Waste management; reduce, reuse, recycle",
     "level": "Primary 6 · First Term · Week 7",
     "file": "lessons/p6-t1-w7-basic-science.html"
-  },
-  {
-    "id": "p6-t1-w7-creative-arts",
-    "class": "Primary 6",
-    "term": 1,
-    "week": 7,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Performing simple skits and plays",
-    "level": "Primary 6 · First Term · Week 7",
-    "file": "lessons/p6-t1-w7-creative-arts.html"
   },
   {
     "id": "p6-t1-w7-crs",
@@ -5070,6 +5850,16 @@
     "file": "lessons/p6-t1-w7-crs.html"
   },
   {
+    "id": "p6-t1-w7-creative-arts",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 7,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Performing simple skits and plays",
+    "level": "Primary 6 · First Term · Week 7",
+    "file": "lessons/p6-t1-w7-creative-arts.html"
+  },
+  {
     "id": "p6-t1-w7-english",
     "class": "Primary 6",
     "term": 1,
@@ -5078,6 +5868,16 @@
     "topic": "Writing letters and paragraphs; comprehension exercises",
     "level": "Primary 6 · First Term · Week 7",
     "file": "lessons/p6-t1-w7-english.html"
+  },
+  {
+    "id": "p6-t1-w7-french",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 7,
+    "subject": "French",
+    "topic": "Shopping phrases; “I want…,” “How much…?”",
+    "level": "Primary 6 · First Term · Week 7",
+    "file": "lessons/p6-t1-w7-french.html"
   },
   {
     "id": "p6-t1-w7-mathematics",
@@ -5110,6 +5910,16 @@
     "file": "lessons/p6-t1-w7-phe.html"
   },
   {
+    "id": "p6-t1-w7-pre-vocational",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 7,
+    "subject": "Pre-Vocational Studies",
+    "topic": "Making simple crafts from recycled materials",
+    "level": "Primary 6 · First Term · Week 7",
+    "file": "lessons/p6-t1-w7-pre-vocational.html"
+  },
+  {
     "id": "p6-t1-w7-social-studies",
     "class": "Primary 6",
     "term": 1,
@@ -5130,6 +5940,16 @@
     "file": "lessons/p6-t1-w7-yoruba.html"
   },
   {
+    "id": "p6-t1-w8-digital-literacy",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 8,
+    "subject": "Basic Digital Literacy",
+    "topic": "Safe internet usage; basic browsing",
+    "level": "Primary 6 · First Term · Week 8",
+    "file": "lessons/p6-t1-w8-digital-literacy.html"
+  },
+  {
     "id": "p6-t1-w8-basic-science",
     "class": "Primary 6",
     "term": 1,
@@ -5138,16 +5958,6 @@
     "topic": "Animal habitats and adaptations",
     "level": "Primary 6 · First Term · Week 8",
     "file": "lessons/p6-t1-w8-basic-science.html"
-  },
-  {
-    "id": "p6-t1-w8-creative-arts",
-    "class": "Primary 6",
-    "term": 1,
-    "week": 8,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Creating art from recycled materials",
-    "level": "Primary 6 · First Term · Week 8",
-    "file": "lessons/p6-t1-w8-creative-arts.html"
   },
   {
     "id": "p6-t1-w8-crs",
@@ -5160,6 +5970,16 @@
     "file": "lessons/p6-t1-w8-crs.html"
   },
   {
+    "id": "p6-t1-w8-creative-arts",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 8,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Creating art from recycled materials",
+    "level": "Primary 6 · First Term · Week 8",
+    "file": "lessons/p6-t1-w8-creative-arts.html"
+  },
+  {
     "id": "p6-t1-w8-english",
     "class": "Primary 6",
     "term": 1,
@@ -5168,6 +5988,16 @@
     "topic": "Writing descriptive paragraphs; reading comprehension",
     "level": "Primary 6 · First Term · Week 8",
     "file": "lessons/p6-t1-w8-english.html"
+  },
+  {
+    "id": "p6-t1-w8-french",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 8,
+    "subject": "French",
+    "topic": "Family members; constructing sentences and dialogues",
+    "level": "Primary 6 · First Term · Week 8",
+    "file": "lessons/p6-t1-w8-french.html"
   },
   {
     "id": "p6-t1-w8-mathematics",
@@ -5200,6 +6030,16 @@
     "file": "lessons/p6-t1-w8-phe.html"
   },
   {
+    "id": "p6-t1-w8-pre-vocational",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 8,
+    "subject": "Pre-Vocational Studies",
+    "topic": "Simple practical projects with paper, clay, or fabric",
+    "level": "Primary 6 · First Term · Week 8",
+    "file": "lessons/p6-t1-w8-pre-vocational.html"
+  },
+  {
     "id": "p6-t1-w8-social-studies",
     "class": "Primary 6",
     "term": 1,
@@ -5220,6 +6060,16 @@
     "file": "lessons/p6-t1-w8-yoruba.html"
   },
   {
+    "id": "p6-t1-w9-digital-literacy",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 9,
+    "subject": "Basic Digital Literacy",
+    "topic": "Typing and formatting text in MS Word",
+    "level": "Primary 6 · First Term · Week 9",
+    "file": "lessons/p6-t1-w9-digital-literacy.html"
+  },
+  {
     "id": "p6-t1-w9-basic-science",
     "class": "Primary 6",
     "term": 1,
@@ -5228,16 +6078,6 @@
     "topic": "Transportation and its environmental impact",
     "level": "Primary 6 · First Term · Week 9",
     "file": "lessons/p6-t1-w9-basic-science.html"
-  },
-  {
-    "id": "p6-t1-w9-creative-arts",
-    "class": "Primary 6",
-    "term": 1,
-    "week": 9,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Making models of vehicles or structures",
-    "level": "Primary 6 · First Term · Week 9",
-    "file": "lessons/p6-t1-w9-creative-arts.html"
   },
   {
     "id": "p6-t1-w9-crs",
@@ -5250,6 +6090,16 @@
     "file": "lessons/p6-t1-w9-crs.html"
   },
   {
+    "id": "p6-t1-w9-creative-arts",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 9,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Making models of vehicles or structures",
+    "level": "Primary 6 · First Term · Week 9",
+    "file": "lessons/p6-t1-w9-creative-arts.html"
+  },
+  {
     "id": "p6-t1-w9-english",
     "class": "Primary 6",
     "term": 1,
@@ -5258,6 +6108,16 @@
     "topic": "Writing letters, paragraphs, and descriptive essays",
     "level": "Primary 6 · First Term · Week 9",
     "file": "lessons/p6-t1-w9-english.html"
+  },
+  {
+    "id": "p6-t1-w9-french",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 9,
+    "subject": "French",
+    "topic": "Transportation vocabulary; forming sentences",
+    "level": "Primary 6 · First Term · Week 9",
+    "file": "lessons/p6-t1-w9-french.html"
   },
   {
     "id": "p6-t1-w9-mathematics",
@@ -5290,6 +6150,16 @@
     "file": "lessons/p6-t1-w9-phe.html"
   },
   {
+    "id": "p6-t1-w9-pre-vocational",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 9,
+    "subject": "Pre-Vocational Studies",
+    "topic": "Sewing, craft, or woodwork projects",
+    "level": "Primary 6 · First Term · Week 9",
+    "file": "lessons/p6-t1-w9-pre-vocational.html"
+  },
+  {
     "id": "p6-t1-w9-social-studies",
     "class": "Primary 6",
     "term": 1,
@@ -5310,6 +6180,16 @@
     "file": "lessons/p6-t1-w9-yoruba.html"
   },
   {
+    "id": "p6-t1-w10-digital-literacy",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 10,
+    "subject": "Basic Digital Literacy",
+    "topic": "Review of digital skills; practical assessment",
+    "level": "Primary 6 · First Term · Week 10",
+    "file": "lessons/p6-t1-w10-digital-literacy.html"
+  },
+  {
     "id": "p6-t1-w10-basic-science",
     "class": "Primary 6",
     "term": 1,
@@ -5318,16 +6198,6 @@
     "topic": "Review of topics; practical and written assessment",
     "level": "Primary 6 · First Term · Week 10",
     "file": "lessons/p6-t1-w10-basic-science.html"
-  },
-  {
-    "id": "p6-t1-w10-creative-arts",
-    "class": "Primary 6",
-    "term": 1,
-    "week": 10,
-    "subject": "Cultural and Creative Arts",
-    "topic": "Review of music, art, and craft activities",
-    "level": "Primary 6 · First Term · Week 10",
-    "file": "lessons/p6-t1-w10-creative-arts.html"
   },
   {
     "id": "p6-t1-w10-crs",
@@ -5340,6 +6210,16 @@
     "file": "lessons/p6-t1-w10-crs.html"
   },
   {
+    "id": "p6-t1-w10-creative-arts",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 10,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Review of music, art, and craft activities",
+    "level": "Primary 6 · First Term · Week 10",
+    "file": "lessons/p6-t1-w10-creative-arts.html"
+  },
+  {
     "id": "p6-t1-w10-english",
     "class": "Primary 6",
     "term": 1,
@@ -5348,6 +6228,16 @@
     "topic": "Review of reading, writing, comprehension, and spelling",
     "level": "Primary 6 · First Term · Week 10",
     "file": "lessons/p6-t1-w10-english.html"
+  },
+  {
+    "id": "p6-t1-w10-french",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 10,
+    "subject": "French",
+    "topic": "Review of greetings, numbers, family, and conversational phrases",
+    "level": "Primary 6 · First Term · Week 10",
+    "file": "lessons/p6-t1-w10-french.html"
   },
   {
     "id": "p6-t1-w10-mathematics",
@@ -5378,6 +6268,16 @@
     "topic": "Review of hygiene, exercise, and safety practices",
     "level": "Primary 6 · First Term · Week 10",
     "file": "lessons/p6-t1-w10-phe.html"
+  },
+  {
+    "id": "p6-t1-w10-pre-vocational",
+    "class": "Primary 6",
+    "term": 1,
+    "week": 10,
+    "subject": "Pre-Vocational Studies",
+    "topic": "Review of practical projects",
+    "level": "Primary 6 · First Term · Week 10",
+    "file": "lessons/p6-t1-w10-pre-vocational.html"
   },
   {
     "id": "p6-t1-w10-social-studies",
