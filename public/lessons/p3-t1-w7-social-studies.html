@@ -1,0 +1,876 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="topic-key" content="p3-t1-w7-social-studies" />
+    <title>Social and Citizenship Studies: Understanding rights and responsibilities</title>
+    <style>
+      :root {
+        --ink: #1f2937;
+        --soft: #6b7280;
+        --line: #d1d5db;
+        --bg: #f3f4f6;
+        --board: #ffffff;
+        --accent: #2563eb;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+      }
+      body {
+        background: var(--bg);
+        color: var(--ink);
+        font-family:
+          system-ui,
+          -apple-system,
+          "Segoe UI",
+          Roboto,
+          sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 12px 16px 16px;
+        gap: 10px;
+      }
+      header {
+        width: 100%;
+        max-width: 960px;
+        display: flex;
+        align-items: baseline;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      .chip {
+        background: var(--accent);
+        color: #fff;
+        font-size: 13px;
+        font-weight: 600;
+        padding: 3px 10px;
+        border-radius: 999px;
+      }
+      h1 {
+        font-size: 18px;
+        margin: 0;
+        font-weight: 600;
+      }
+      .wrap {
+        position: relative;
+        width: 100%;
+        max-width: 960px;
+      }
+      .board {
+        background: var(--board);
+        border: 6px solid #cbd5e1;
+        border-radius: 14px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+        overflow: hidden;
+        line-height: 0;
+      }
+      svg {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+      #overlay {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 14px;
+        background: rgba(255, 255, 255, 0.94);
+        border-radius: 14px;
+        text-align: center;
+        padding: 20px;
+      }
+      #overlay .sub {
+        font-size: 15px;
+        color: var(--soft);
+      }
+      #overlay h2 {
+        margin: 0;
+        font-size: 28px;
+      }
+      button {
+        font: inherit;
+        cursor: pointer;
+        border: 1px solid var(--line);
+        background: #fff;
+        color: var(--ink);
+        border-radius: 10px;
+        padding: 9px 16px;
+        font-weight: 600;
+      }
+      button:hover:not(:disabled) {
+        border-color: var(--accent);
+      }
+      button:disabled {
+        opacity: 0.4;
+        cursor: default;
+      }
+      button:focus-visible {
+        outline: 3px solid #93c5fd;
+        outline-offset: 2px;
+      }
+      #start {
+        background: var(--accent);
+        color: #fff;
+        border-color: var(--accent);
+        font-size: 20px;
+        padding: 14px 30px;
+      }
+      #caption {
+        width: 100%;
+        max-width: 960px;
+        min-height: 2.6em;
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 10px 14px;
+        font-size: 19px;
+        text-align: center;
+      }
+      .controls {
+        width: 100%;
+        max-width: 960px;
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+      }
+      #play {
+        background: var(--accent);
+        color: #fff;
+        border-color: var(--accent);
+        min-width: 110px;
+      }
+      #speak.on {
+        background: #dcfce7;
+        border-color: #16a34a;
+      }
+      #dots {
+        display: flex;
+        gap: 6px;
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+        max-width: 960px;
+      }
+      .dot {
+        --fill: 0%;
+        width: 34px;
+        height: 10px;
+        padding: 0;
+        border-radius: 999px;
+        border: 0;
+        background: linear-gradient(90deg, var(--accent) var(--fill), #d1d5db var(--fill));
+      }
+      .dot.on {
+        outline: 2px solid var(--accent);
+        outline-offset: 2px;
+      }
+      @media (max-width: 520px) {
+        #caption {
+          font-size: 16px;
+        }
+        h1 {
+          font-size: 16px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <span class="chip">Social and Citizenship Studies</span>
+      <h1>Understanding rights and responsibilities</h1>
+    </header>
+    <div class="wrap">
+      <div class="board">
+        <svg
+          id="stage"
+          viewBox="0 0 800 450"
+          role="img"
+          aria-label="Whiteboard animation: Understanding rights and responsibilities"
+        ></svg>
+      </div>
+      <div id="overlay">
+        <span class="chip">Social and Citizenship Studies</span>
+        <h2>Understanding rights and responsibilities</h2>
+        <div class="sub">Primary 3 · First Term · Week 7</div>
+        <button id="start">▶ Start lesson</button>
+      </div>
+    </div>
+    <div id="caption" aria-live="polite"></div>
+    <div id="dots"></div>
+    <div class="controls">
+      <button id="prev">◀ Back</button>
+      <button id="play">▶ Play</button>
+      <button id="next">Next ▶</button>
+      <button id="speak">🔇 Read aloud</button>
+    </div>
+    <script>
+      (function () {
+        var NS = "http://www.w3.org/2000/svg";
+        var C = {
+          ink: "#1f2937",
+          red: "#e11d48",
+          blue: "#2563eb",
+          green: "#16a34a",
+          orange: "#f97316",
+          purple: "#7c3aed",
+          yellow: "#facc15",
+          brown: "#92400e",
+          sky: "#38bdf8",
+          pink: "#ec4899",
+          grey: "#6b7280",
+          skin: "#a0623a",
+        };
+        var FONT =
+          '"Segoe Print","Bradley Hand","Marker Felt","Chalkboard SE","Comic Sans MS","Comic Neue",cursive,sans-serif';
+
+        // ---------- element descriptors ----------
+        function T(text, x, y, o) {
+          o = o || {};
+          return {
+            k: "t",
+            text: text,
+            x: x,
+            y: y,
+            size: o.size || 40,
+            color: o.color || C.ink,
+            anchor: o.anchor || "middle",
+            w: !!o.w,
+            dur: o.dur,
+            delay: o.delay || 0,
+          };
+        }
+        function G(markup, x, y, o) {
+          o = o || {};
+          return {
+            k: "g",
+            markup: markup,
+            x: x,
+            y: y,
+            s: o.s || 1,
+            rot: o.rot || 0,
+            w: !!o.w,
+            dur: o.dur || 1.1,
+            delay: o.delay || 0,
+          };
+        }
+        function Wait(s) {
+          return { k: "wait", dur: s };
+        }
+
+        // ---------- drawing library (markup strings, origin = centre) ----------
+        function starPts(r) {
+          var p = [];
+          for (var i = 0; i < 10; i++) {
+            var a = -Math.PI / 2 + (i * Math.PI) / 5,
+              rr = i % 2 ? r * 0.45 : r;
+            p.push((Math.cos(a) * rr).toFixed(1) + "," + (Math.sin(a) * rr).toFixed(1));
+          }
+          return p.join(" ");
+        }
+        var D = {
+          apple: function () {
+            return (
+              '<path d="M0 -26 C-42 -50 -62 0 -36 36 C-20 56 -10 46 0 46 C10 46 20 56 36 36 C62 0 42 -50 0 -26Z" fill="#ef4444"/>' +
+              '<path d="M0 -26 Q0 -46 10 -56"/><path d="M6 -42 Q26 -58 38 -44 Q22 -32 6 -42Z" fill="#22c55e"/>'
+            );
+          },
+          ball: function () {
+            return '<circle r="40" fill="#f97316"/><path d="M-40 0 Q0 -22 40 0"/><path d="M-40 0 Q0 22 40 0"/><path d="M0 -40 Q-22 0 0 40"/>';
+          },
+          cat: function () {
+            return (
+              '<polygon points="-32,-18 -38,-58 -8,-34" fill="#fbbf24"/><polygon points="32,-18 38,-58 8,-34" fill="#fbbf24"/>' +
+              '<circle r="38" fill="#fbbf24"/><circle cx="-14" cy="-6" r="4" fill="#1f2937"/><circle cx="14" cy="-6" r="4" fill="#1f2937"/>' +
+              '<polygon points="-5,8 5,8 0,15" fill="#ec4899"/><path d="M0 15 Q-6 24 -12 20"/><path d="M0 15 Q6 24 12 20"/>' +
+              '<line x1="-42" y1="6" x2="-24" y2="10" stroke-width="2"/><line x1="-42" y1="18" x2="-24" y2="16" stroke-width="2"/>' +
+              '<line x1="42" y1="6" x2="24" y2="10" stroke-width="2"/><line x1="42" y1="18" x2="24" y2="16" stroke-width="2"/>'
+            );
+          },
+          dog: function () {
+            return (
+              '<ellipse cx="-40" cy="-2" rx="13" ry="28" fill="#92400e" transform="rotate(14 -40 -2)"/>' +
+              '<ellipse cx="40" cy="-2" rx="13" ry="28" fill="#92400e" transform="rotate(-14 40 -2)"/>' +
+              '<ellipse cx="0" cy="0" rx="36" ry="34" fill="#d6a066"/><ellipse cx="0" cy="14" rx="18" ry="14" fill="#fde68a"/>' +
+              '<circle cx="-13" cy="-8" r="4" fill="#1f2937"/><circle cx="13" cy="-8" r="4" fill="#1f2937"/>' +
+              '<ellipse cx="0" cy="8" rx="7" ry="5" fill="#1f2937"/><path d="M0 13 Q0 24 -9 24"/><path d="M0 13 Q0 24 9 24"/>'
+            );
+          },
+          egg: function () {
+            return (
+              '<path d="M0 -44 C-32 -44 -40 10 -32 30 C-24 48 24 48 32 30 C40 10 32 -44 0 -44Z" fill="#fef3c7"/>' +
+              '<path d="M-18 -20 Q-24 0 -20 14" stroke-width="2"/>'
+            );
+          },
+          sun: function (r) {
+            r = r || 30;
+            var s = '<circle r="' + r + '" fill="#facc15"/>';
+            for (var i = 0; i < 8; i++) {
+              var a = (i * Math.PI) / 4,
+                c = Math.cos(a),
+                n = Math.sin(a);
+              s +=
+                '<line x1="' +
+                (c * (r + 8)).toFixed(1) +
+                '" y1="' +
+                (n * (r + 8)).toFixed(1) +
+                '" x2="' +
+                (c * (r + 24)).toFixed(1) +
+                '" y2="' +
+                (n * (r + 24)).toFixed(1) +
+                '" stroke="#f59e0b"/>';
+            }
+            return s;
+          },
+          moon: function () {
+            return '<path d="M10 -38 A40 40 0 1 0 10 38 A44 44 0 0 1 10 -38Z" fill="#fde68a"/>';
+          },
+          star: function (r, fill) {
+            return (
+              '<polygon points="' + starPts(r || 24) + '" fill="' + (fill || "#facc15") + '"/>'
+            );
+          },
+          heart: function () {
+            return '<path d="M0 36 C-60 -4 -34 -48 0 -20 C34 -48 60 -4 0 36Z" fill="#f43f5e"/>';
+          },
+          cloud: function () {
+            return '<path d="M-50 20 Q-70 20 -64 0 Q-60 -14 -42 -10 Q-38 -34 -10 -30 Q10 -46 30 -26 Q56 -28 56 -4 Q72 4 62 20Z" fill="#e0f2fe"/>';
+          },
+          tree: function () {
+            return (
+              '<rect x="-12" y="0" width="24" height="60" fill="#92400e"/><circle cx="0" cy="-20" r="42" fill="#22c55e"/>' +
+              '<circle cx="-30" cy="0" r="26" fill="#16a34a"/><circle cx="30" cy="0" r="26" fill="#16a34a"/>'
+            );
+          },
+          stone: function () {
+            return '<path d="M-50 24 Q-56 -4 -26 -22 Q0 -34 28 -20 Q54 -4 50 24Z" fill="#9ca3af"/><path d="M-14 -4 Q0 -10 12 -2" stroke-width="2"/>';
+          },
+          table: function () {
+            return '<rect x="-52" y="-20" width="104" height="14" rx="3" fill="#b45309"/><line x1="-40" y1="-6" x2="-44" y2="40"/><line x1="40" y1="-6" x2="44" y2="40"/>';
+          },
+          person: function (o) {
+            o = o || {};
+            var c = o.color || "#2563eb",
+              sk = o.skin || "#a0623a",
+              s = "";
+            s += '<circle cx="0" cy="-82" r="16" fill="' + sk + '"/>';
+            if (o.hair !== false)
+              s +=
+                '<path d="M-16 -86 Q-14 -102 0 -102 Q14 -102 16 -86 Q0 -92 -16 -86Z" fill="#111827"/>';
+            if (o.dress) s += '<polygon points="-24,0 -9,-64 9,-64 24,0" fill="' + c + '"/>';
+            else
+              s +=
+                '<rect x="-12" y="-64" width="24" height="42" rx="6" fill="' +
+                c +
+                '"/><line x1="-6" y1="-22" x2="-8" y2="0"/><line x1="6" y1="-22" x2="8" y2="0"/>';
+            if (o.up)
+              s +=
+                '<line x1="-12" y1="-58" x2="-32" y2="-86"/><line x1="12" y1="-58" x2="32" y2="-86"/>';
+            else
+              s +=
+                '<line x1="-12" y1="-58" x2="-30" y2="-34"/><line x1="12" y1="-58" x2="30" y2="-34"/>';
+            if (o.stick) s += '<line x1="34" y1="-38" x2="34" y2="0"/>';
+            s +=
+              '<circle cx="-5" cy="-84" r="2" fill="#1f2937"/><circle cx="5" cy="-84" r="2" fill="#1f2937"/><path d="M-6 -76 Q0 -70 6 -76" stroke-width="2"/>';
+            return s;
+          },
+          bubble: function (h) {
+            h = h || 130;
+            var i = h - 40;
+            return (
+              '<path d="M-' +
+              h +
+              " -40 Q-" +
+              h +
+              " -80 -" +
+              i +
+              " -80 H" +
+              i +
+              " Q" +
+              h +
+              " -80 " +
+              h +
+              " -40 Q" +
+              h +
+              " 0 " +
+              i +
+              " 0 H-30 L-62 26 L-58 0 Q-" +
+              h +
+              " 0 -" +
+              h +
+              ' -40Z" fill="#ffffff"/>'
+            );
+          },
+          drop: function () {
+            return '<path d="M0 -16 Q14 6 0 14 Q-14 6 0 -16Z" fill="#38bdf8"/>';
+          },
+          hand: function () {
+            return (
+              '<rect x="-30" y="-6" width="60" height="50" rx="16" fill="#e0b48a"/>' +
+              '<rect x="-30" y="-50" width="12" height="50" rx="6" fill="#e0b48a"/><rect x="-14" y="-60" width="12" height="60" rx="6" fill="#e0b48a"/>' +
+              '<rect x="2" y="-60" width="12" height="60" rx="6" fill="#e0b48a"/><rect x="18" y="-50" width="12" height="50" rx="6" fill="#e0b48a"/>' +
+              '<rect x="-48" y="-8" width="12" height="40" rx="6" fill="#e0b48a" transform="rotate(35 -42 20)"/>'
+            );
+          },
+          tooth: function () {
+            return '<path d="M-34 -30 Q-12 -48 0 -30 Q12 -48 34 -30 Q44 0 22 12 Q18 52 6 52 Q0 22 -6 52 Q-18 52 -22 12 Q-44 0 -34 -30Z" fill="#ffffff"/>';
+          },
+          brush: function () {
+            return (
+              '<rect x="-80" y="-7" width="100" height="14" rx="7" fill="#38bdf8"/><rect x="20" y="-15" width="50" height="14" rx="3" fill="#ffffff"/>' +
+              '<line x1="28" y1="-15" x2="28" y2="-26" stroke-width="3"/><line x1="40" y1="-15" x2="40" y2="-26" stroke-width="3"/>' +
+              '<line x1="52" y1="-15" x2="52" y2="-26" stroke-width="3"/><line x1="64" y1="-15" x2="64" y2="-26" stroke-width="3"/>'
+            );
+          },
+          shower: function () {
+            var s =
+              '<path d="M-36 -20 Q0 -64 36 -20Z" fill="#9ca3af"/><line x1="0" y1="-48" x2="0" y2="-70"/>';
+            for (var i = -2; i <= 2; i++)
+              s +=
+                '<line x1="' +
+                i * 14 +
+                '" y1="-10" x2="' +
+                i * 18 +
+                '" y2="30" stroke="#38bdf8" stroke-width="3"/>';
+            return s;
+          },
+          shirt: function () {
+            return (
+              '<polygon points="-32,-42 -10,-50 10,-50 32,-42 54,-16 38,-2 30,-12 30,42 -30,42 -30,-12 -38,-2 -54,-16" fill="#60a5fa"/>' +
+              '<path d="M-10 -50 Q0 -36 10 -50"/>'
+            );
+          },
+          bubbles: function () {
+            return '<circle cx="0" cy="0" r="12" stroke="#38bdf8" stroke-width="3"/><circle cx="26" cy="-18" r="8" stroke="#38bdf8" stroke-width="3"/><circle cx="-24" cy="-22" r="6" stroke="#38bdf8" stroke-width="3"/>';
+          },
+          pot: function () {
+            return (
+              '<path d="M-50 -10 H50 Q56 50 28 54 H-28 Q-56 50 -50 -10Z" fill="#b91c1c"/><ellipse cx="0" cy="-10" rx="50" ry="12" fill="#fb923c"/>' +
+              '<line x1="-56" y1="6" x2="-70" y2="6"/><line x1="56" y1="6" x2="70" y2="6"/>' +
+              '<path d="M-18 -36 Q-26 -50 -18 -62" stroke="#9ca3af" stroke-width="3"/><path d="M6 -36 Q-2 -50 6 -62" stroke="#9ca3af" stroke-width="3"/><path d="M28 -36 Q20 -50 28 -62" stroke="#9ca3af" stroke-width="3"/>'
+            );
+          },
+          drum: function () {
+            return (
+              '<path d="M-42 -44 H42 L12 0 L42 44 H-42 L-12 0Z" fill="#b45309"/><line x1="-34" y1="-30" x2="-14" y2="-18" stroke-width="2"/>' +
+              '<line x1="34" y1="-30" x2="14" y2="-18" stroke-width="2"/><line x1="-34" y1="30" x2="-14" y2="18" stroke-width="2"/><line x1="34" y1="30" x2="14" y2="18" stroke-width="2"/>' +
+              '<path d="M52 -40 Q74 -10 60 20" stroke="#92400e"/><circle cx="60" cy="22" r="6" fill="#92400e"/>'
+            );
+          },
+          fish: function () {
+            return '<ellipse cx="0" cy="0" rx="40" ry="24" fill="#38bdf8"/><polygon points="36,0 64,-22 64,22" fill="#0ea5e9"/><circle cx="-22" cy="-5" r="4" fill="#1f2937"/><path d="M-6 -12 Q4 0 -6 12" stroke-width="2"/>';
+          },
+          bird: function () {
+            return (
+              '<ellipse cx="0" cy="0" rx="30" ry="20" fill="#f97316"/><circle cx="-26" cy="-14" r="13" fill="#f97316"/><polygon points="-38,-14 -52,-10 -38,-6" fill="#facc15"/>' +
+              '<circle cx="-28" cy="-16" r="2.5" fill="#1f2937"/><path d="M-6 -4 Q6 -26 22 -10 Q8 -4 -6 -4Z" fill="#fb923c"/><polygon points="28,0 54,-6 54,8" fill="#ea580c"/>'
+            );
+          },
+          flag: function () {
+            return '<rect x="-90" y="-60" width="60" height="120" fill="#16a34a"/><rect x="-30" y="-60" width="60" height="120" fill="#ffffff"/><rect x="30" y="-60" width="60" height="120" fill="#16a34a"/>';
+          },
+          window: function () {
+            return '<rect x="-34" y="-34" width="68" height="68" fill="#bae6fd"/><line x1="0" y1="-34" x2="0" y2="34"/><line x1="-34" y1="0" x2="34" y2="0"/>';
+          },
+          hat: function () {
+            return '<polygon points="0,-50 -32,40 32,40" fill="#ec4899"/><circle cx="0" cy="-54" r="9" fill="#facc15"/><path d="M-20 10 L20 10 M-26 26 L26 26" stroke="#facc15" stroke-width="3"/>';
+          },
+          door: function () {
+            return '<rect x="-30" y="-50" width="60" height="100" fill="#b45309"/><circle cx="16" cy="2" r="5" fill="#facc15"/>';
+          },
+          spark: function (r) {
+            return D.star(r || 14, "#facc15");
+          },
+        };
+
+        // ---------- engine ----------
+        function ease(p) {
+          return p < 0 ? 0 : p > 1 ? 1 : p * p * (3 - 2 * p);
+        }
+        function clamp(p) {
+          return p < 0 ? 0 : p > 1 ? 1 : p;
+        }
+        function el(tag, attrs, parent) {
+          var n = document.createElementNS(NS, tag);
+          for (var k in attrs) n.setAttribute(k, attrs[k]);
+          if (parent) parent.appendChild(n);
+          return n;
+        }
+
+        function init(lesson) {
+          var svg = document.getElementById("stage");
+          var capEl = document.getElementById("caption");
+          var playBtn = document.getElementById("play");
+          var prevBtn = document.getElementById("prev");
+          var nextBtn = document.getElementById("next");
+          var dotsEl = document.getElementById("dots");
+          var speakBtn = document.getElementById("speak");
+          var overlay = document.getElementById("overlay");
+          var startBtn = document.getElementById("start");
+
+          var scenes = lesson.scenes,
+            si = 0,
+            t = 0,
+            sd = 1,
+            playing = false,
+            ended = false;
+          var speechOn = false,
+            items = [],
+            last = 0,
+            uid = 0;
+          var canSpeak = "speechSynthesis" in window;
+          if (!canSpeak) speakBtn.style.display = "none";
+
+          dotsEl.innerHTML = "";
+          scenes.forEach(function (s, i) {
+            var d = document.createElement("button");
+            d.className = "dot";
+            d.setAttribute("aria-label", "Scene " + (i + 1));
+            d.onclick = function () {
+              ended = false;
+              loadScene(i);
+            };
+            dotsEl.appendChild(d);
+          });
+
+          function build(scene) {
+            while (svg.firstChild) svg.removeChild(svg.firstChild);
+            items = [];
+            var list = [];
+            if (scene.title) {
+              list.push(T(scene.title, 400, 54, { size: 38, color: C.blue, dur: 0.9 }));
+              list.push(
+                G('<path d="M-190 0 Q-20 9 190 -3" stroke="#f97316" stroke-width="4"/>', 400, 70, {
+                  w: true,
+                  dur: 0.9,
+                  delay: 0.3,
+                })
+              );
+            }
+            list = list.concat(scene.els || []);
+            var cur = 0.2,
+              prevStart = 0.2;
+            list.forEach(function (e) {
+              if (e.k === "wait") {
+                cur += e.dur;
+                return;
+              }
+              var dur = e.dur || (e.k === "t" ? Math.max(0.6, e.text.length * 0.08) : 1.1);
+              var start = e.w ? prevStart + (e.delay || 0) : cur + 0.2;
+              prevStart = start;
+              cur = Math.max(cur, start + dur);
+              var node;
+              if (e.k === "t") {
+                var id = "c" + uid++;
+                var g = el("g", {}, svg);
+                var cp = el("clipPath", { id: id }, g);
+                var rect = el("rect", { x: 0, y: 0, width: 0, height: 0 }, cp);
+                var tx = el(
+                  "text",
+                  {
+                    x: e.x,
+                    y: e.y,
+                    "text-anchor": e.anchor,
+                    "font-size": e.size,
+                    fill: e.color,
+                    "font-family": FONT,
+                    "font-weight": "700",
+                    "clip-path": "url(#" + id + ")",
+                  },
+                  g
+                );
+                tx.textContent = e.text;
+                var bb = tx.getBBox();
+                rect.setAttribute("x", bb.x - 6);
+                rect.setAttribute("y", bb.y - 6);
+                rect.setAttribute("height", bb.height + 12);
+                node = { kind: "t", rect: rect, w: bb.width + 12, start: start, dur: dur };
+              } else {
+                var gg = el(
+                  "g",
+                  {
+                    transform:
+                      "translate(" + e.x + " " + e.y + ") rotate(" + e.rot + ") scale(" + e.s + ")",
+                    stroke: C.ink,
+                    "stroke-width": 4 / e.s,
+                    fill: "none",
+                    "stroke-linecap": "round",
+                    "stroke-linejoin": "round",
+                  },
+                  svg
+                );
+                gg.innerHTML = e.markup;
+                var shapes = Array.prototype.slice.call(
+                  gg.querySelectorAll("path,circle,ellipse,rect,line,polyline,polygon")
+                );
+                shapes.forEach(function (s) {
+                  s.setAttribute("pathLength", "1");
+                  s.setAttribute("stroke-dasharray", "1 2");
+                  s.setAttribute("stroke-dashoffset", "1");
+                  s.style.opacity = 0;
+                  var f = s.getAttribute("fill");
+                  if (!f) s.setAttribute("fill", "none");
+                  else if (f !== "none") {
+                    s.setAttribute("fill-opacity", "0");
+                  }
+                  s.__f = f && f !== "none";
+                });
+                node = { kind: "g", shapes: shapes, start: start, dur: dur };
+              }
+              items.push(node);
+            });
+            return cur + 2.2;
+          }
+
+          function update(time) {
+            items.forEach(function (n) {
+              var p = clamp((time - n.start) / n.dur);
+              if (n.kind === "t") {
+                n.rect.setAttribute("width", ease(p) * n.w);
+              } else {
+                var cnt = n.shapes.length;
+                n.shapes.forEach(function (s, i) {
+                  var a = cnt > 1 ? (i / cnt) * 0.6 : 0,
+                    len = cnt > 1 ? 0.4 : 1;
+                  var q = clamp((p - a) / len);
+                  s.style.opacity = q > 0 ? 1 : 0;
+                  s.setAttribute("stroke-dashoffset", (1 - q).toFixed(4));
+                  if (s.__f) s.setAttribute("fill-opacity", clamp((q - 0.7) / 0.3).toFixed(3));
+                });
+              }
+            });
+            var pct = Math.min(1, time / sd);
+            dotsEl.children[si].style.setProperty("--fill", (pct * 100).toFixed(0) + "%");
+          }
+
+          function speak(text) {
+            if (!canSpeak) return;
+            try {
+              window.speechSynthesis.cancel();
+            } catch (e) {}
+            if (!speechOn || !text) return;
+            var u = new SpeechSynthesisUtterance(text);
+            u.rate = 0.85;
+            u.pitch = 1.1;
+            window.speechSynthesis.speak(u);
+          }
+
+          function loadScene(i) {
+            si = i;
+            t = 0;
+            var s = scenes[i];
+            var d = build(s);
+            var say = s.say || s.cap || "";
+            sd = speechOn ? Math.max(d, say.split(/\s+/).length * 0.45 + 1.5) : d;
+            capEl.textContent = s.cap || "";
+            Array.prototype.forEach.call(dotsEl.children, function (b, k) {
+              b.className = "dot" + (k < i ? " done" : k === i ? " on" : "");
+              if (k !== i) b.style.setProperty("--fill", k < i ? "100%" : "0%");
+            });
+            prevBtn.disabled = i === 0;
+            nextBtn.disabled = i === scenes.length - 1;
+            update(0);
+            if (playing) speak(say);
+            else if (canSpeak) {
+              try {
+                window.speechSynthesis.cancel();
+              } catch (e) {}
+            }
+          }
+
+          function setPlaying(v) {
+            playing = v;
+            playBtn.textContent = ended ? "↻ Replay" : v ? "⏸ Pause" : "▶ Play";
+            if (v) speak(scenes[si].say || scenes[si].cap);
+            else if (canSpeak) {
+              try {
+                window.speechSynthesis.cancel();
+              } catch (e) {}
+            }
+          }
+
+          function frame(ts) {
+            var dt = Math.min(0.05, (ts - last) / 1000);
+            last = ts;
+            if (playing) {
+              t += dt;
+              if (t >= sd) {
+                if (si < scenes.length - 1) {
+                  loadScene(si + 1);
+                } else {
+                  t = sd;
+                  update(t);
+                  ended = true;
+                  setPlaying(false);
+                }
+              } else update(t);
+            }
+            requestAnimationFrame(frame);
+          }
+
+          playBtn.onclick = function () {
+            if (ended) {
+              ended = false;
+              loadScene(0);
+              setPlaying(true);
+            } else setPlaying(!playing);
+          };
+          prevBtn.onclick = function () {
+            ended = false;
+            loadScene(Math.max(0, si - 1));
+            setPlaying(playing);
+          };
+          nextBtn.onclick = function () {
+            ended = false;
+            loadScene(Math.min(scenes.length - 1, si + 1));
+            setPlaying(playing);
+          };
+          speakBtn.onclick = function () {
+            speechOn = !speechOn;
+            speakBtn.textContent = speechOn ? "🔊 Reading aloud" : "🔇 Read aloud";
+            speakBtn.classList.toggle("on", speechOn);
+            loadScene(si);
+            if (playing) speak(scenes[si].say || scenes[si].cap);
+          };
+          startBtn.onclick = function () {
+            overlay.style.display = "none";
+            ended = false;
+            loadScene(0);
+            setPlaying(true);
+          };
+          document.addEventListener("keydown", function (e) {
+            if (e.code === "Space") {
+              e.preventDefault();
+              playBtn.click();
+            } else if (e.code === "ArrowRight") nextBtn.click();
+            else if (e.code === "ArrowLeft") prevBtn.click();
+          });
+
+          loadScene(0);
+          requestAnimationFrame(function (ts) {
+            last = ts;
+            requestAnimationFrame(frame);
+          });
+
+          window.WB = {
+            show: function (i, time) {
+              overlay.style.display = "none";
+              playing = false;
+              loadScene(i);
+              update(time);
+            },
+            count: scenes.length,
+          };
+        }
+
+        window.T = T;
+        window.G = G;
+        window.Wait = Wait;
+        window.C = C;
+        window.D = D;
+        window.WBInit = init;
+      })();
+    </script>
+    <script>
+      //META {"id": "p3-t1-w7-social-studies", "class": "Primary 3", "term": 1, "week": 7, "subject": "Social and Citizenship Studies", "topic": "Understanding rights and responsibilities", "level": "Primary 3 · First Term · Week 7"}
+      function scale() {
+        return (
+          '<line x1="0" y1="-90" x2="0" y2="90"/><path d="M-50 90 H50"/><line x1="-160" y1="-90" x2="160" y2="-90"/>' +
+          '<line x1="-160" y1="-90" x2="-200" y2="-10"/><line x1="-160" y1="-90" x2="-120" y2="-10"/><path d="M-210 -10 H-110 Q-160 30 -210 -10Z" fill="#bfdbfe"/>' +
+          '<line x1="160" y1="-90" x2="120" y2="-10"/><line x1="160" y1="-90" x2="200" y2="-10"/><path d="M110 -10 H210 Q160 30 110 -10Z" fill="#bbf7d0"/>'
+        );
+      }
+      function pair(r, resp, y, col) {
+        return [
+          T(r, 200, y, { size: 30, color: col, dur: 1.2 }),
+          G('<path d="M0 0 H50 M38 -10 L50 0 L38 10"/>', 375, y - 10, { dur: 0.7 }),
+          T(resp, 440, y, { size: 28, color: C.ink, anchor: "start", dur: 1.6 }),
+        ];
+      }
+      var LESSON = {
+        scenes: [
+          {
+            title: "",
+            cap: "Every child has rights and every child has responsibilities. Let us learn what they are!",
+            say: "Every child has rights and every child has responsibilities. Let us learn what they are.",
+            els: [
+              T("Rights and Responsibilities", 400, 210, { size: 58, color: C.blue, dur: 2.2 }),
+              G(scale(), 400, 330, { s: 0.45, dur: 1.4 }),
+            ],
+          },
+          {
+            title: "My rights",
+            cap: "Rights are things every child should have and be able to do.",
+            say: "Rights are things every child should have and be able to do.",
+            els: [
+              T("✔ a name and a home", 400, 150, { size: 40, color: C.blue, dur: 1.4 }),
+              T("✔ food and clean water", 400, 215, { size: 40, color: C.green, dur: 1.5 }),
+              T("✔ to go to school", 400, 280, { size: 40, color: C.purple, dur: 1.2 }),
+              T("✔ to play and rest", 400, 345, { size: 40, color: C.orange, dur: 1.2 }),
+              T("✔ to be safe", 400, 410, { size: 40, color: C.red, dur: 1 }),
+            ],
+          },
+          {
+            title: "My responsibilities",
+            cap: "Responsibilities are the good things we must do.",
+            say: "Responsibilities are the good things we must do.",
+            els: [
+              T("✔ obey school and home rules", 400, 150, { size: 38, color: C.blue, dur: 1.8 }),
+              T("✔ respect others", 400, 215, { size: 38, color: C.green, dur: 1.2 }),
+              T("✔ do my homework", 400, 280, { size: 38, color: C.purple, dur: 1.2 }),
+              T("✔ keep my place clean", 400, 345, { size: 38, color: C.orange, dur: 1.4 }),
+              T("✔ help at home", 400, 410, { size: 38, color: C.red, dur: 1 }),
+            ],
+          },
+          {
+            title: "Rights and responsibilities",
+            cap: "Each right comes with a responsibility.",
+            say: "Each right comes with a responsibility.",
+            els: [
+              T("Right", 200, 130, { size: 40, color: C.grey, dur: 0.6 }),
+              T("Responsibility", 590, 130, { size: 40, color: C.grey, dur: 1 }),
+            ].concat(
+              pair("Right to learn", "Listen and do homework", 210, C.blue),
+              pair("Right to play", "Share and take turns", 290, C.green),
+              pair("Right to be safe", "Obey the rules", 370, C.red)
+            ),
+          },
+          {
+            title: "They go together",
+            cap: "Rights and responsibilities go together, like the two sides of a scale.",
+            say: "Rights and responsibilities go together, like the two sides of a scale.",
+            els: [
+              G(scale(), 400, 220, { s: 1.2, dur: 2 }),
+              T("Rights", 190, 400, { size: 38, color: C.blue, dur: 0.8 }),
+              T("Responsibilities", 610, 400, { size: 38, color: C.green, dur: 1.4 }),
+            ],
+          },
+          {
+            title: "Remember",
+            cap: "I have rights. I also have responsibilities. I respect the rights of others too!",
+            say: "I have rights. I also have responsibilities. I respect the rights of others too.",
+            els: [
+              G(D.person({ color: "#2563eb" }), 240, 330, { s: 1.6, dur: 1.2 }),
+              G(D.person({ color: "#ec4899", dress: true }), 400, 330, { s: 1.6, dur: 1.2 }),
+              G(D.person({ color: "#16a34a" }), 560, 330, { s: 1.3, dur: 1.2 }),
+              T("Respect everyone's rights!", 400, 420, { size: 44, color: C.green, dur: 1.8 }),
+            ],
+          },
+        ],
+      };
+
+      WBInit(LESSON);
+    </script>
+  </body>
+</html>

@@ -792,7 +792,11 @@
             say: "Today we make simple models that show the seasons.",
             els: [
               T("Seasonal Models", 400, 190, { size: 72, color: C.orange, dur: 1.8 }),
-              T("Craft something from the seasons", 400, 300, { size: 34, color: C.grey, dur: 1.4 }),
+              T("Craft something from the seasons", 400, 300, {
+                size: 34,
+                color: C.grey,
+                dur: 1.4,
+              }),
               G(D.sun(24), 120, 110, { s: 1, dur: 0.6 }),
               G(D.cloud(), 690, 110, { s: 1, dur: 0.6 }),
               Wait(0.8),
@@ -851,7 +855,11 @@
             els: [
               G(D.star(34), 400, 95, { s: 1.2, dur: 1.0 }),
               T("Show your model", 400, 235, { size: 58, color: C.red, dur: 1.4 }),
-              T("Tell us about the season you made", 400, 325, { size: 38, color: C.grey, dur: 0.9 }),
+              T("Tell us about the season you made", 400, 325, {
+                size: 38,
+                color: C.grey,
+                dur: 0.9,
+              }),
               Wait(0.8),
             ],
           },

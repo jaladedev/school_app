@@ -848,7 +848,11 @@
             say: "Try these. Three pencils at fifty naira each cost one hundred and fifty naira. You pay five hundred for a three hundred and fifty naira book, so your change is one hundred and fifty. And two hundred plus one hundred and fifty plus one hundred is four hundred and fifty naira.",
             els: [
               T("3 pencils at ₦50 each = ?", 400, 160, { size: 36, color: C.ink, dur: 1.5 }),
-              T("You pay ₦500 for a ₦350 book. Change?", 400, 226, { size: 36, color: C.ink, dur: 2.22 }),
+              T("You pay ₦500 for a ₦350 book. Change?", 400, 226, {
+                size: 36,
+                color: C.ink,
+                dur: 2.22,
+              }),
               T("₦200 + ₦150 + ₦100 = ?", 400, 292, { size: 36, color: C.ink, dur: 1.32 }),
               Wait(0.8),
             ],
