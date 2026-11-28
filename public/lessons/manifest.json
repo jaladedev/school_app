@@ -3598,5 +3598,905 @@
     "topic": "Review of vocabulary, phrases, and proverbs",
     "level": "Primary 4 · First Term · Week 10",
     "file": "lessons/p4-t1-w10-yoruba.html"
+  },
+  {
+    "id": "p5-t1-w1-basic-science",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 1,
+    "subject": "Basic Science",
+    "topic": "Living and non-living things; introduction to simple classification",
+    "level": "Primary 5 · First Term · Week 1",
+    "file": "lessons/p5-t1-w1-basic-science.html"
+  },
+  {
+    "id": "p5-t1-w1-creative-arts",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 1,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Drawing, coloring, and pattern exercises",
+    "level": "Primary 5 · First Term · Week 1",
+    "file": "lessons/p5-t1-w1-creative-arts.html"
+  },
+  {
+    "id": "p5-t1-w1-crs",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 1,
+    "subject": "Christian Religious Studies",
+    "topic": "God's creation and stewardship; understanding creation story",
+    "level": "Primary 5 · First Term · Week 1",
+    "file": "lessons/p5-t1-w1-crs.html"
+  },
+  {
+    "id": "p5-t1-w1-english",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 1,
+    "subject": "English Studies",
+    "topic": "Review of letters and sounds; reading comprehension; writing simple sentences",
+    "level": "Primary 5 · First Term · Week 1",
+    "file": "lessons/p5-t1-w1-english.html"
+  },
+  {
+    "id": "p5-t1-w1-mathematics",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 1,
+    "subject": "Mathematics",
+    "topic": "Place value of numbers up to 100,000; reading and writing large numbers",
+    "level": "Primary 5 · First Term · Week 1",
+    "file": "lessons/p5-t1-w1-mathematics.html"
+  },
+  {
+    "id": "p5-t1-w1-nigerian-history",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 1,
+    "subject": "Nigerian History",
+    "topic": "Overview of Nigerian history and states",
+    "level": "Primary 5 · First Term · Week 1",
+    "file": "lessons/p5-t1-w1-nigerian-history.html"
+  },
+  {
+    "id": "p5-t1-w1-phe",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 1,
+    "subject": "Physical and Health Education",
+    "topic": "Personal hygiene and daily exercise routines",
+    "level": "Primary 5 · First Term · Week 1",
+    "file": "lessons/p5-t1-w1-phe.html"
+  },
+  {
+    "id": "p5-t1-w1-social-studies",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 1,
+    "subject": "Social and Citizenship Studies",
+    "topic": "Rights, responsibilities, and community roles",
+    "level": "Primary 5 · First Term · Week 1",
+    "file": "lessons/p5-t1-w1-social-studies.html"
+  },
+  {
+    "id": "p5-t1-w1-yoruba",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 1,
+    "subject": "Yoruba",
+    "topic": "Greetings and conversational expressions; short dialogues",
+    "level": "Primary 5 · First Term · Week 1",
+    "file": "lessons/p5-t1-w1-yoruba.html"
+  },
+  {
+    "id": "p5-t1-w2-basic-science",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 2,
+    "subject": "Basic Science",
+    "topic": "Parts and functions of plants; photosynthesis introduction",
+    "level": "Primary 5 · First Term · Week 2",
+    "file": "lessons/p5-t1-w2-basic-science.html"
+  },
+  {
+    "id": "p5-t1-w2-creative-arts",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 2,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Simple drawing, coloring, and pattern making",
+    "level": "Primary 5 · First Term · Week 2",
+    "file": "lessons/p5-t1-w2-creative-arts.html"
+  },
+  {
+    "id": "p5-t1-w2-crs",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 2,
+    "subject": "Christian Religious Studies",
+    "topic": "Adam and Eve; lessons on obedience",
+    "level": "Primary 5 · First Term · Week 2",
+    "file": "lessons/p5-t1-w2-crs.html"
+  },
+  {
+    "id": "p5-t1-w2-english",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 2,
+    "subject": "English Studies",
+    "topic": "Vocabulary building and reading comprehension; writing short paragraphs",
+    "level": "Primary 5 · First Term · Week 2",
+    "file": "lessons/p5-t1-w2-english.html"
+  },
+  {
+    "id": "p5-t1-w2-mathematics",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 2,
+    "subject": "Mathematics",
+    "topic": "Addition and subtraction of numbers up to 100,000; simple word problems",
+    "level": "Primary 5 · First Term · Week 2",
+    "file": "lessons/p5-t1-w2-mathematics.html"
+  },
+  {
+    "id": "p5-t1-w2-nigerian-history",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 2,
+    "subject": "Nigerian History",
+    "topic": "Nigerian cultural practices and festivals",
+    "level": "Primary 5 · First Term · Week 2",
+    "file": "lessons/p5-t1-w2-nigerian-history.html"
+  },
+  {
+    "id": "p5-t1-w2-phe",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 2,
+    "subject": "Physical and Health Education",
+    "topic": "Importance of hand washing and hygiene",
+    "level": "Primary 5 · First Term · Week 2",
+    "file": "lessons/p5-t1-w2-phe.html"
+  },
+  {
+    "id": "p5-t1-w2-social-studies",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 2,
+    "subject": "Social and Citizenship Studies",
+    "topic": "Roles of community helpers",
+    "level": "Primary 5 · First Term · Week 2",
+    "file": "lessons/p5-t1-w2-social-studies.html"
+  },
+  {
+    "id": "p5-t1-w2-yoruba",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 2,
+    "subject": "Yoruba",
+    "topic": "Numbers 1–100; forming simple sentences with numbers",
+    "level": "Primary 5 · First Term · Week 2",
+    "file": "lessons/p5-t1-w2-yoruba.html"
+  },
+  {
+    "id": "p5-t1-w3-basic-science",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 3,
+    "subject": "Basic Science",
+    "topic": "Uses of water and conservation; simple experiments",
+    "level": "Primary 5 · First Term · Week 3",
+    "file": "lessons/p5-t1-w3-basic-science.html"
+  },
+  {
+    "id": "p5-t1-w3-creative-arts",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 3,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Introduction to music and rhythm exercises",
+    "level": "Primary 5 · First Term · Week 3",
+    "file": "lessons/p5-t1-w3-creative-arts.html"
+  },
+  {
+    "id": "p5-t1-w3-crs",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 3,
+    "subject": "Christian Religious Studies",
+    "topic": "Noah's Ark; God's covenant and promise",
+    "level": "Primary 5 · First Term · Week 3",
+    "file": "lessons/p5-t1-w3-crs.html"
+  },
+  {
+    "id": "p5-t1-w3-english",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 3,
+    "subject": "English Studies",
+    "topic": "Reading comprehension and writing short paragraphs",
+    "level": "Primary 5 · First Term · Week 3",
+    "file": "lessons/p5-t1-w3-english.html"
+  },
+  {
+    "id": "p5-t1-w3-mathematics",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 3,
+    "subject": "Mathematics",
+    "topic": "Addition with regrouping; solving word problems",
+    "level": "Primary 5 · First Term · Week 3",
+    "file": "lessons/p5-t1-w3-mathematics.html"
+  },
+  {
+    "id": "p5-t1-w3-nigerian-history",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 3,
+    "subject": "Nigerian History",
+    "topic": "Early Nigerian kingdoms and leadership",
+    "level": "Primary 5 · First Term · Week 3",
+    "file": "lessons/p5-t1-w3-nigerian-history.html"
+  },
+  {
+    "id": "p5-t1-w3-phe",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 3,
+    "subject": "Physical and Health Education",
+    "topic": "Exercises for fitness and flexibility",
+    "level": "Primary 5 · First Term · Week 3",
+    "file": "lessons/p5-t1-w3-phe.html"
+  },
+  {
+    "id": "p5-t1-w3-social-studies",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 3,
+    "subject": "Social and Citizenship Studies",
+    "topic": "Importance of rules and regulations in society",
+    "level": "Primary 5 · First Term · Week 3",
+    "file": "lessons/p5-t1-w3-social-studies.html"
+  },
+  {
+    "id": "p5-t1-w3-yoruba",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 3,
+    "subject": "Yoruba",
+    "topic": "Days of the week; forming simple sentences",
+    "level": "Primary 5 · First Term · Week 3",
+    "file": "lessons/p5-t1-w3-yoruba.html"
+  },
+  {
+    "id": "p5-t1-w4-basic-science",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 4,
+    "subject": "Basic Science",
+    "topic": "Human body parts and functions",
+    "level": "Primary 5 · First Term · Week 4",
+    "file": "lessons/p5-t1-w4-basic-science.html"
+  },
+  {
+    "id": "p5-t1-w4-creative-arts",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 4,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Basic dance and movement",
+    "level": "Primary 5 · First Term · Week 4",
+    "file": "lessons/p5-t1-w4-creative-arts.html"
+  },
+  {
+    "id": "p5-t1-w4-crs",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 4,
+    "subject": "Christian Religious Studies",
+    "topic": "Abraham's faith; obedience to God",
+    "level": "Primary 5 · First Term · Week 4",
+    "file": "lessons/p5-t1-w4-crs.html"
+  },
+  {
+    "id": "p5-t1-w4-english",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 4,
+    "subject": "English Studies",
+    "topic": "Constructing simple paragraphs; comprehension exercises",
+    "level": "Primary 5 · First Term · Week 4",
+    "file": "lessons/p5-t1-w4-english.html"
+  },
+  {
+    "id": "p5-t1-w4-mathematics",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 4,
+    "subject": "Mathematics",
+    "topic": "Subtraction with regrouping; word problems",
+    "level": "Primary 5 · First Term · Week 4",
+    "file": "lessons/p5-t1-w4-mathematics.html"
+  },
+  {
+    "id": "p5-t1-w4-nigerian-history",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 4,
+    "subject": "Nigerian History",
+    "topic": "Nigerian music and traditional instruments",
+    "level": "Primary 5 · First Term · Week 4",
+    "file": "lessons/p5-t1-w4-nigerian-history.html"
+  },
+  {
+    "id": "p5-t1-w4-phe",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 4,
+    "subject": "Physical and Health Education",
+    "topic": "Importance of sleep and rest",
+    "level": "Primary 5 · First Term · Week 4",
+    "file": "lessons/p5-t1-w4-phe.html"
+  },
+  {
+    "id": "p5-t1-w4-social-studies",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 4,
+    "subject": "Social and Citizenship Studies",
+    "topic": "Good manners at home and school",
+    "level": "Primary 5 · First Term · Week 4",
+    "file": "lessons/p5-t1-w4-social-studies.html"
+  },
+  {
+    "id": "p5-t1-w4-yoruba",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 4,
+    "subject": "Yoruba",
+    "topic": "Months of the year; usage in sentences",
+    "level": "Primary 5 · First Term · Week 4",
+    "file": "lessons/p5-t1-w4-yoruba.html"
+  },
+  {
+    "id": "p5-t1-w5-basic-science",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 5,
+    "subject": "Basic Science",
+    "topic": "Weather, seasons, and environmental impact",
+    "level": "Primary 5 · First Term · Week 5",
+    "file": "lessons/p5-t1-w5-basic-science.html"
+  },
+  {
+    "id": "p5-t1-w5-creative-arts",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 5,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Creating patterns and designs",
+    "level": "Primary 5 · First Term · Week 5",
+    "file": "lessons/p5-t1-w5-creative-arts.html"
+  },
+  {
+    "id": "p5-t1-w5-crs",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 5,
+    "subject": "Christian Religious Studies",
+    "topic": "Moses and the Ten Commandments",
+    "level": "Primary 5 · First Term · Week 5",
+    "file": "lessons/p5-t1-w5-crs.html"
+  },
+  {
+    "id": "p5-t1-w5-english",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 5,
+    "subject": "English Studies",
+    "topic": "Writing paragraphs using descriptive words",
+    "level": "Primary 5 · First Term · Week 5",
+    "file": "lessons/p5-t1-w5-english.html"
+  },
+  {
+    "id": "p5-t1-w5-mathematics",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 5,
+    "subject": "Mathematics",
+    "topic": "Multiplication tables 1–12; solving word problems",
+    "level": "Primary 5 · First Term · Week 5",
+    "file": "lessons/p5-t1-w5-mathematics.html"
+  },
+  {
+    "id": "p5-t1-w5-nigerian-history",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 5,
+    "subject": "Nigerian History",
+    "topic": "Nigerian festivals and cultural significance",
+    "level": "Primary 5 · First Term · Week 5",
+    "file": "lessons/p5-t1-w5-nigerian-history.html"
+  },
+  {
+    "id": "p5-t1-w5-phe",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 5,
+    "subject": "Physical and Health Education",
+    "topic": "Balanced diet and nutrition",
+    "level": "Primary 5 · First Term · Week 5",
+    "file": "lessons/p5-t1-w5-phe.html"
+  },
+  {
+    "id": "p5-t1-w5-social-studies",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 5,
+    "subject": "Social and Citizenship Studies",
+    "topic": "Community roles and responsibilities",
+    "level": "Primary 5 · First Term · Week 5",
+    "file": "lessons/p5-t1-w5-social-studies.html"
+  },
+  {
+    "id": "p5-t1-w5-yoruba",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 5,
+    "subject": "Yoruba",
+    "topic": "Proverbs and sayings; using them in sentences",
+    "level": "Primary 5 · First Term · Week 5",
+    "file": "lessons/p5-t1-w5-yoruba.html"
+  },
+  {
+    "id": "p5-t1-w6-basic-science",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 6,
+    "subject": "Basic Science",
+    "topic": "Seasonal changes and their effects on living things",
+    "level": "Primary 5 · First Term · Week 6",
+    "file": "lessons/p5-t1-w6-basic-science.html"
+  },
+  {
+    "id": "p5-t1-w6-creative-arts",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 6,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Crafting simple models related to seasons",
+    "level": "Primary 5 · First Term · Week 6",
+    "file": "lessons/p5-t1-w6-creative-arts.html"
+  },
+  {
+    "id": "p5-t1-w6-crs",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 6,
+    "subject": "Christian Religious Studies",
+    "topic": "Birth of Jesus Christ; significance and lessons",
+    "level": "Primary 5 · First Term · Week 6",
+    "file": "lessons/p5-t1-w6-crs.html"
+  },
+  {
+    "id": "p5-t1-w6-english",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 6,
+    "subject": "English Studies",
+    "topic": "Reading comprehension and writing short essays",
+    "level": "Primary 5 · First Term · Week 6",
+    "file": "lessons/p5-t1-w6-english.html"
+  },
+  {
+    "id": "p5-t1-w6-mathematics",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 6,
+    "subject": "Mathematics",
+    "topic": "Division with remainder; word problems",
+    "level": "Primary 5 · First Term · Week 6",
+    "file": "lessons/p5-t1-w6-mathematics.html"
+  },
+  {
+    "id": "p5-t1-w6-nigerian-history",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 6,
+    "subject": "Nigerian History",
+    "topic": "Historical landmarks in Nigeria",
+    "level": "Primary 5 · First Term · Week 6",
+    "file": "lessons/p5-t1-w6-nigerian-history.html"
+  },
+  {
+    "id": "p5-t1-w6-phe",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 6,
+    "subject": "Physical and Health Education",
+    "topic": "Safety rules at school and home",
+    "level": "Primary 5 · First Term · Week 6",
+    "file": "lessons/p5-t1-w6-phe.html"
+  },
+  {
+    "id": "p5-t1-w6-social-studies",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 6,
+    "subject": "Social and Citizenship Studies",
+    "topic": "Environmental care and cleanliness",
+    "level": "Primary 5 · First Term · Week 6",
+    "file": "lessons/p5-t1-w6-social-studies.html"
+  },
+  {
+    "id": "p5-t1-w6-yoruba",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 6,
+    "subject": "Yoruba",
+    "topic": "Yoruba idioms and expressions; usage in conversation",
+    "level": "Primary 5 · First Term · Week 6",
+    "file": "lessons/p5-t1-w6-yoruba.html"
+  },
+  {
+    "id": "p5-t1-w7-basic-science",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 7,
+    "subject": "Basic Science",
+    "topic": "Waste management; reduce, reuse, recycle",
+    "level": "Primary 5 · First Term · Week 7",
+    "file": "lessons/p5-t1-w7-basic-science.html"
+  },
+  {
+    "id": "p5-t1-w7-creative-arts",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 7,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Performing simple skits or plays",
+    "level": "Primary 5 · First Term · Week 7",
+    "file": "lessons/p5-t1-w7-creative-arts.html"
+  },
+  {
+    "id": "p5-t1-w7-crs",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 7,
+    "subject": "Christian Religious Studies",
+    "topic": "The Good Samaritan; helping others",
+    "level": "Primary 5 · First Term · Week 7",
+    "file": "lessons/p5-t1-w7-crs.html"
+  },
+  {
+    "id": "p5-t1-w7-english",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 7,
+    "subject": "English Studies",
+    "topic": "Writing paragraphs and letters; comprehension exercises",
+    "level": "Primary 5 · First Term · Week 7",
+    "file": "lessons/p5-t1-w7-english.html"
+  },
+  {
+    "id": "p5-t1-w7-mathematics",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 7,
+    "subject": "Mathematics",
+    "topic": "Understanding fractions (1/2, 1/4, 1/3); simple exercises",
+    "level": "Primary 5 · First Term · Week 7",
+    "file": "lessons/p5-t1-w7-mathematics.html"
+  },
+  {
+    "id": "p5-t1-w7-nigerian-history",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 7,
+    "subject": "Nigerian History",
+    "topic": "Nigerian heroes and heroines",
+    "level": "Primary 5 · First Term · Week 7",
+    "file": "lessons/p5-t1-w7-nigerian-history.html"
+  },
+  {
+    "id": "p5-t1-w7-phe",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 7,
+    "subject": "Physical and Health Education",
+    "topic": "Importance of personal hygiene and sanitation",
+    "level": "Primary 5 · First Term · Week 7",
+    "file": "lessons/p5-t1-w7-phe.html"
+  },
+  {
+    "id": "p5-t1-w7-social-studies",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 7,
+    "subject": "Social and Citizenship Studies",
+    "topic": "Rights and responsibilities of citizens",
+    "level": "Primary 5 · First Term · Week 7",
+    "file": "lessons/p5-t1-w7-social-studies.html"
+  },
+  {
+    "id": "p5-t1-w7-yoruba",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 7,
+    "subject": "Yoruba",
+    "topic": "Conversational phrases for marketplaces and shopping",
+    "level": "Primary 5 · First Term · Week 7",
+    "file": "lessons/p5-t1-w7-yoruba.html"
+  },
+  {
+    "id": "p5-t1-w8-basic-science",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 8,
+    "subject": "Basic Science",
+    "topic": "Animal habitats and adaptations",
+    "level": "Primary 5 · First Term · Week 8",
+    "file": "lessons/p5-t1-w8-basic-science.html"
+  },
+  {
+    "id": "p5-t1-w8-creative-arts",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 8,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Creating art from recycled materials",
+    "level": "Primary 5 · First Term · Week 8",
+    "file": "lessons/p5-t1-w8-creative-arts.html"
+  },
+  {
+    "id": "p5-t1-w8-crs",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 8,
+    "subject": "Christian Religious Studies",
+    "topic": "Jesus heals the sick; lessons on compassion",
+    "level": "Primary 5 · First Term · Week 8",
+    "file": "lessons/p5-t1-w8-crs.html"
+  },
+  {
+    "id": "p5-t1-w8-english",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 8,
+    "subject": "English Studies",
+    "topic": "Reading comprehension and writing descriptive paragraphs",
+    "level": "Primary 5 · First Term · Week 8",
+    "file": "lessons/p5-t1-w8-english.html"
+  },
+  {
+    "id": "p5-t1-w8-mathematics",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 8,
+    "subject": "Mathematics",
+    "topic": "Understanding decimals (tenths, hundredths); simple addition and subtraction",
+    "level": "Primary 5 · First Term · Week 8",
+    "file": "lessons/p5-t1-w8-mathematics.html"
+  },
+  {
+    "id": "p5-t1-w8-nigerian-history",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 8,
+    "subject": "Nigerian History",
+    "topic": "Traditional Nigerian architecture",
+    "level": "Primary 5 · First Term · Week 8",
+    "file": "lessons/p5-t1-w8-nigerian-history.html"
+  },
+  {
+    "id": "p5-t1-w8-phe",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 8,
+    "subject": "Physical and Health Education",
+    "topic": "Teamwork and cooperation",
+    "level": "Primary 5 · First Term · Week 8",
+    "file": "lessons/p5-t1-w8-phe.html"
+  },
+  {
+    "id": "p5-t1-w8-social-studies",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 8,
+    "subject": "Social and Citizenship Studies",
+    "topic": "Respecting others and conflict resolution",
+    "level": "Primary 5 · First Term · Week 8",
+    "file": "lessons/p5-t1-w8-social-studies.html"
+  },
+  {
+    "id": "p5-t1-w8-yoruba",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 8,
+    "subject": "Yoruba",
+    "topic": "Family members and relationships; sentence practice",
+    "level": "Primary 5 · First Term · Week 8",
+    "file": "lessons/p5-t1-w8-yoruba.html"
+  },
+  {
+    "id": "p5-t1-w9-basic-science",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 9,
+    "subject": "Basic Science",
+    "topic": "Transportation and its effect on the environment",
+    "level": "Primary 5 · First Term · Week 9",
+    "file": "lessons/p5-t1-w9-basic-science.html"
+  },
+  {
+    "id": "p5-t1-w9-creative-arts",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 9,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Making models of vehicles or structures",
+    "level": "Primary 5 · First Term · Week 9",
+    "file": "lessons/p5-t1-w9-creative-arts.html"
+  },
+  {
+    "id": "p5-t1-w9-crs",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 9,
+    "subject": "Christian Religious Studies",
+    "topic": "The parable of the lost sheep; moral lessons",
+    "level": "Primary 5 · First Term · Week 9",
+    "file": "lessons/p5-t1-w9-crs.html"
+  },
+  {
+    "id": "p5-t1-w9-english",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 9,
+    "subject": "English Studies",
+    "topic": "Writing letters and descriptive paragraphs",
+    "level": "Primary 5 · First Term · Week 9",
+    "file": "lessons/p5-t1-w9-english.html"
+  },
+  {
+    "id": "p5-t1-w9-mathematics",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 9,
+    "subject": "Mathematics",
+    "topic": "Measuring length, weight, and capacity; solving word problems",
+    "level": "Primary 5 · First Term · Week 9",
+    "file": "lessons/p5-t1-w9-mathematics.html"
+  },
+  {
+    "id": "p5-t1-w9-nigerian-history",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 9,
+    "subject": "Nigerian History",
+    "topic": "Development of transportation in Nigeria",
+    "level": "Primary 5 · First Term · Week 9",
+    "file": "lessons/p5-t1-w9-nigerian-history.html"
+  },
+  {
+    "id": "p5-t1-w9-phe",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 9,
+    "subject": "Physical and Health Education",
+    "topic": "Road and pedestrian safety",
+    "level": "Primary 5 · First Term · Week 9",
+    "file": "lessons/p5-t1-w9-phe.html"
+  },
+  {
+    "id": "p5-t1-w9-social-studies",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 9,
+    "subject": "Social and Citizenship Studies",
+    "topic": "Community development projects",
+    "level": "Primary 5 · First Term · Week 9",
+    "file": "lessons/p5-t1-w9-social-studies.html"
+  },
+  {
+    "id": "p5-t1-w9-yoruba",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 9,
+    "subject": "Yoruba",
+    "topic": "Vocabulary related to transportation and travel",
+    "level": "Primary 5 · First Term · Week 9",
+    "file": "lessons/p5-t1-w9-yoruba.html"
+  },
+  {
+    "id": "p5-t1-w10-basic-science",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 10,
+    "subject": "Basic Science",
+    "topic": "Review of topics; practical and written assessment",
+    "level": "Primary 5 · First Term · Week 10",
+    "file": "lessons/p5-t1-w10-basic-science.html"
+  },
+  {
+    "id": "p5-t1-w10-creative-arts",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 10,
+    "subject": "Cultural and Creative Arts",
+    "topic": "Review of music, art, and craft projects",
+    "level": "Primary 5 · First Term · Week 10",
+    "file": "lessons/p5-t1-w10-creative-arts.html"
+  },
+  {
+    "id": "p5-t1-w10-crs",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 10,
+    "subject": "Christian Religious Studies",
+    "topic": "Review of Bible stories and teachings",
+    "level": "Primary 5 · First Term · Week 10",
+    "file": "lessons/p5-t1-w10-crs.html"
+  },
+  {
+    "id": "p5-t1-w10-english",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 10,
+    "subject": "English Studies",
+    "topic": "Review of reading, writing, comprehension, and spelling",
+    "level": "Primary 5 · First Term · Week 10",
+    "file": "lessons/p5-t1-w10-english.html"
+  },
+  {
+    "id": "p5-t1-w10-mathematics",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 10,
+    "subject": "Mathematics",
+    "topic": "Revision of topics covered; assessment exercises",
+    "level": "Primary 5 · First Term · Week 10",
+    "file": "lessons/p5-t1-w10-mathematics.html"
+  },
+  {
+    "id": "p5-t1-w10-nigerian-history",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 10,
+    "subject": "Nigerian History",
+    "topic": "Review of historical topics",
+    "level": "Primary 5 · First Term · Week 10",
+    "file": "lessons/p5-t1-w10-nigerian-history.html"
+  },
+  {
+    "id": "p5-t1-w10-phe",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 10,
+    "subject": "Physical and Health Education",
+    "topic": "Review of hygiene and safety practices",
+    "level": "Primary 5 · First Term · Week 10",
+    "file": "lessons/p5-t1-w10-phe.html"
+  },
+  {
+    "id": "p5-t1-w10-social-studies",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 10,
+    "subject": "Social and Citizenship Studies",
+    "topic": "Review of civic responsibilities",
+    "level": "Primary 5 · First Term · Week 10",
+    "file": "lessons/p5-t1-w10-social-studies.html"
+  },
+  {
+    "id": "p5-t1-w10-yoruba",
+    "class": "Primary 5",
+    "term": 1,
+    "week": 10,
+    "subject": "Yoruba",
+    "topic": "Review of vocabulary, phrases, and proverbs",
+    "level": "Primary 5 · First Term · Week 10",
+    "file": "lessons/p5-t1-w10-yoruba.html"
   }
 ]
