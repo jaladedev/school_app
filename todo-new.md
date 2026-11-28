@@ -49,7 +49,7 @@
 - [ ] Add the three missing subjects (Basic Digital Literacy, Pre-Vocational Studies, French) for Primary 1, 2 and 4.
 - [x] Primary 3, First Term, Weeks 1–10 (90 lessons).
 - [x] Primary 5, First Term, Weeks 1–10 (90 lessons, 9 subjects each), manifest and picker updated.
-- [x] `public/index.html` now lists every class (Primary 1–5), built from `manifest.json`; it had dropped Primary 1, 2 and 4.
-- [ ] Have a Yoruba speaker check the Yoruba text in the Primary 5 lessons (numbers, days, months, proverbs, idioms, market phrases, family and transport words).
-- [ ] Primary 6: not started (the PDF covers it).
+- [x] `public/index.html` now lists every class (Primary 1–6), built from `manifest.json`; it had dropped Primary 1, 2 and 4.
+- [ ] Have a Yoruba speaker check the Yoruba text in the Primary 5 and 6 lessons (numbers, days, months, proverbs, idioms, market phrases, family and transport words). Primary 6 adds the numbers 200 to 1000.
+- [x] Primary 6, First Term, Weeks 1–10 (90 lessons, 9 subjects each).
 - [ ] Add the three missing subjects for Primary 3, 5 and 6 as well.

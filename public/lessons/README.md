@@ -9,8 +9,9 @@ Animated lessons, one per subject per week, from the NERDC scheme of work.
 | Primary 3 | 1–10  | 90      |
 | Primary 4 | 1–10  | 90      |
 | Primary 5 | 1–10  | 90      |
+| Primary 6 | 1–10  | 90      |
 
-Each week has 9 subjects: English, Mathematics, Yoruba, Basic Science, PHE, CRS, Nigerian History, Social and Citizenship Studies, and Cultural and Creative Arts. Basic Digital Literacy, Pre-Vocational Studies and French are not covered yet. Primary 6 is not covered yet.
+Each week has 9 subjects: English, Mathematics, Yoruba, Basic Science, PHE, CRS, Nigerian History, Social and Citizenship Studies, and Cultural and Creative Arts. Basic Digital Literacy, Pre-Vocational Studies and French are not covered yet.
 
 ## Use
 
