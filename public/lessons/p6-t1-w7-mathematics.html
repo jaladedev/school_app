@@ -185,7 +185,18 @@
         }
       }
     </style>
-  </head>
+  <style id="wb-fs-css">
+html.wb-fs body{position:fixed;inset:0;height:100vh;padding:6px 10px 8px;gap:6px;overflow:hidden;z-index:9999}
+html.wb-fs header{display:none}
+html.wb-fs .wrap{max-width:none;flex:1;min-height:0;display:flex}
+html.wb-fs .board{flex:1;min-height:0;display:flex;border-width:3px}
+html.wb-fs svg{width:100%;height:100%}
+html.wb-fs #caption{max-width:none;font-size:clamp(18px,3.2vh,34px);min-height:0;padding:6px 14px}
+html.wb-fs #dots,html.wb-fs .controls{max-width:none}
+html.wb-fs #overlay h2{font-size:clamp(28px,6vh,60px)}
+html.wb-fs #overlay .sub{font-size:clamp(15px,2.6vh,24px)}
+</style>
+</head>
   <body>
     <header>
       <span class="chip">Mathematics</span>
@@ -214,6 +225,7 @@
       <button id="play">▶ Play</button>
       <button id="next">Next ▶</button>
       <button id="speak">🔇 Read aloud</button>
+      <button id="fs" title="Fullscreen (F)">⛶ Fullscreen</button>
     </div>
     <script>
       (function () {
@@ -905,5 +917,15 @@
 
       WBInit(LESSON);
     </script>
-  </body>
+  <script id="wb-fs-js">
+(function(){var b=document.getElementById("fs"),d=document.documentElement;if(!b)return;
+function on(){return d.classList.contains("wb-fs")}
+function set(v){d.classList.toggle("wb-fs",v);b.textContent=v?"\u2922 Exit fullscreen":"\u26F6 Fullscreen"}
+function toggle(){var v=!on();set(v);try{if(v){var p=d.requestFullscreen&&d.requestFullscreen();if(p&&p.catch)p.catch(function(){})}else if(document.fullscreenElement){document.exitFullscreen()}}catch(e){}}
+b.onclick=toggle;
+document.addEventListener("fullscreenchange",function(){if(!document.fullscreenElement&&on())set(false)});
+document.addEventListener("keydown",function(e){if(e.ctrlKey||e.metaKey||e.altKey)return;if(e.code==="KeyF")toggle();else if(e.code==="Escape"&&on()&&!document.fullscreenElement)set(false)});
+})();
+</script>
+</body>
 </html>
