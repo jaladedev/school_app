@@ -1,34 +1,2648 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Whiteboard Lessons</title>
-<style>
-:root{--ink:#1f2937;--soft:#6b7280;--line:#d1d5db;--bg:#f3f4f6;--accent:#2563eb}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:24px 16px}
-main{max-width:960px;margin:0 auto}
-h1{margin:0 0 4px;font-size:26px} h2{font-size:18px;margin:26px 0 10px} p{color:var(--soft);margin:0 0 16px}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
-.tabs button{font:inherit;font-weight:600;cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:10px;padding:8px 16px}
-.tabs button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
-.card{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;color:inherit;text-decoration:none}
-.card:hover{border-color:var(--accent)}
-.chip{align-self:flex-start;background:var(--accent);color:#fff;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px}
-a.back{color:var(--accent);text-decoration:none;font-size:14px}
-</style></head><body><main>
-<a class="back" href="/">&larr; Home</a>
-<h1>Whiteboard Lessons</h1><p>Animated lessons for every topic. Pick a class, then open any lesson.</p>
-<div class="tabs" id="tabs"></div><div id="list"></div>
-<script>
-var L=[{"c": 1, "w": 1, "s": "Basic Science", "t": "Living and non-living things", "f": "p1-t1-w1-basic-science.html"}, {"c": 1, "w": 1, "s": "Cultural and Creative Arts", "t": "Introduction to drawing shapes", "f": "p1-t1-w1-creative-arts.html"}, {"c": 1, "w": 1, "s": "Christian Religious Studies", "t": "Creation story; God as the Creator", "f": "p1-t1-w1-crs.html"}, {"c": 1, "w": 1, "s": "English Studies", "t": "Letters A–E: recognition and pronunciation", "f": "p1-t1-w1-english.html"}, {"c": 1, "w": 1, "s": "Mathematics", "t": "Counting objects 1–5; number recognition", "f": "p1-t1-w1-mathematics.html"}, {"c": 1, "w": 1, "s": "Nigerian History", "t": "Introduction to Nigerian culture and traditions", "f": "p1-t1-w1-nigerian-history.html"}, {"c": 1, "w": 1, "s": "Physical and Health Education", "t": "Basic hygiene practices", "f": "p1-t1-w1-phe.html"}, {"c": 1, "w": 1, "s": "Social and Citizenship Studies", "t": "Understanding self and family roles", "f": "p1-t1-w1-social-studies.html"}, {"c": 1, "w": 1, "s": "Yoruba", "t": "Greetings and self-introduction phrases", "f": "p1-t1-w1-yoruba.html"}, {"c": 1, "w": 10, "s": "Basic Science", "t": "Revision of topics; assessment", "f": "p1-t1-w10-basic-science.html"}, {"c": 1, "w": 10, "s": "Cultural and Creative Arts", "t": "Review of art and craft activities", "f": "p1-t1-w10-creative-arts.html"}, {"c": 1, "w": 10, "s": "Christian Religious Studies", "t": "Review of Bible stories", "f": "p1-t1-w10-crs.html"}, {"c": 1, "w": 10, "s": "English Studies", "t": "Review of letters A–Z, reading and writing", "f": "p1-t1-w10-english.html"}, {"c": 1, "w": 10, "s": "Mathematics", "t": "Revision of maths topics and assessment", "f": "p1-t1-w10-mathematics.html"}, {"c": 1, "w": 10, "s": "Nigerian History", "t": "Review of historical topics", "f": "p1-t1-w10-nigerian-history.html"}, {"c": 1, "w": 10, "s": "Physical and Health Education", "t": "Review of health practices", "f": "p1-t1-w10-phe.html"}, {"c": 1, "w": 10, "s": "Social and Citizenship Studies", "t": "Review of civic responsibilities", "f": "p1-t1-w10-social-studies.html"}, {"c": 1, "w": 10, "s": "Yoruba", "t": "Review of Yoruba vocabulary and phrases", "f": "p1-t1-w10-yoruba.html"}, {"c": 1, "w": 2, "s": "Basic Science", "t": "Parts of a plant", "f": "p1-t1-w2-basic-science.html"}, {"c": 1, "w": 2, "s": "Cultural and Creative Arts", "t": "Colouring and identifying shapes", "f": "p1-t1-w2-creative-arts.html"}, {"c": 1, "w": 2, "s": "Christian Religious Studies", "t": "Adam and Eve; the first humans", "f": "p1-t1-w2-crs.html"}, {"c": 1, "w": 2, "s": "English Studies", "t": "Letters F–J: recognition and pronunciation", "f": "p1-t1-w2-english.html"}, {"c": 1, "w": 2, "s": "Mathematics", "t": "Counting objects 6–10; number recognition", "f": "p1-t1-w2-mathematics.html"}, {"c": 1, "w": 2, "s": "Nigerian History", "t": "Traditional Nigerian attire", "f": "p1-t1-w2-nigerian-history.html"}, {"c": 1, "w": 2, "s": "Physical and Health Education", "t": "Importance of hand washing", "f": "p1-t1-w2-phe.html"}, {"c": 1, "w": 2, "s": "Social and Citizenship Studies", "t": "Roles of community helpers", "f": "p1-t1-w2-social-studies.html"}, {"c": 1, "w": 2, "s": "Yoruba", "t": "Numbers 1–10 in Yoruba", "f": "p1-t1-w2-yoruba.html"}, {"c": 1, "w": 3, "s": "Basic Science", "t": "Uses of water", "f": "p1-t1-w3-basic-science.html"}, {"c": 1, "w": 3, "s": "Cultural and Creative Arts", "t": "Introduction to music and rhythm", "f": "p1-t1-w3-creative-arts.html"}, {"c": 1, "w": 3, "s": "Christian Religious Studies", "t": "Noah's Ark; God's promise", "f": "p1-t1-w3-crs.html"}, {"c": 1, "w": 3, "s": "English Studies", "t": "Letters K–O: recognition and pronunciation", "f": "p1-t1-w3-english.html"}, {"c": 1, "w": 3, "s": "Mathematics", "t": "Simple addition using objects", "f": "p1-t1-w3-mathematics.html"}, {"c": 1, "w": 3, "s": "Nigerian History", "t": "Traditional Nigerian food", "f": "p1-t1-w3-nigerian-history.html"}, {"c": 1, "w": 3, "s": "Physical and Health Education", "t": "Importance of exercise", "f": "p1-t1-w3-phe.html"}, {"c": 1, "w": 3, "s": "Social and Citizenship Studies", "t": "Understanding rules and regulations", "f": "p1-t1-w3-social-studies.html"}, {"c": 1, "w": 3, "s": "Yoruba", "t": "Days of the week in Yoruba", "f": "p1-t1-w3-yoruba.html"}, {"c": 1, "w": 4, "s": "Basic Science", "t": "Parts of the human body", "f": "p1-t1-w4-basic-science.html"}, {"c": 1, "w": 4, "s": "Cultural and Creative Arts", "t": "Introduction to dance and movement", "f": "p1-t1-w4-creative-arts.html"}, {"c": 1, "w": 4, "s": "Christian Religious Studies", "t": "Abraham's faith and obedience", "f": "p1-t1-w4-crs.html"}, {"c": 1, "w": 4, "s": "English Studies", "t": "Letters P–T: recognition and pronunciation", "f": "p1-t1-w4-english.html"}, {"c": 1, "w": 4, "s": "Mathematics", "t": "Simple subtraction using objects", "f": "p1-t1-w4-mathematics.html"}, {"c": 1, "w": 4, "s": "Nigerian History", "t": "Traditional Nigerian music", "f": "p1-t1-w4-nigerian-history.html"}, {"c": 1, "w": 4, "s": "Physical and Health Education", "t": "Importance of sleep", "f": "p1-t1-w4-phe.html"}, {"c": 1, "w": 4, "s": "Social and Citizenship Studies", "t": "Understanding good manners", "f": "p1-t1-w4-social-studies.html"}, {"c": 1, "w": 4, "s": "Yoruba", "t": "Months of the year in Yoruba", "f": "p1-t1-w4-yoruba.html"}, {"c": 1, "w": 5, "s": "Basic Science", "t": "Different types of weather", "f": "p1-t1-w5-basic-science.html"}, {"c": 1, "w": 5, "s": "Cultural and Creative Arts", "t": "Creating patterns with colours", "f": "p1-t1-w5-creative-arts.html"}, {"c": 1, "w": 5, "s": "Christian Religious Studies", "t": "Moses and the Ten Commandments", "f": "p1-t1-w5-crs.html"}, {"c": 1, "w": 5, "s": "English Studies", "t": "Letters U–Z: recognition and pronunciation", "f": "p1-t1-w5-english.html"}, {"c": 1, "w": 5, "s": "Mathematics", "t": "Identifying and drawing shapes", "f": "p1-t1-w5-mathematics.html"}, {"c": 1, "w": 5, "s": "Nigerian History", "t": "Traditional Nigerian festivals", "f": "p1-t1-w5-nigerian-history.html"}, {"c": 1, "w": 5, "s": "Physical and Health Education", "t": "Importance of nutrition", "f": "p1-t1-w5-phe.html"}, {"c": 1, "w": 5, "s": "Social and Citizenship Studies", "t": "Understanding community roles", "f": "p1-t1-w5-social-studies.html"}, {"c": 1, "w": 5, "s": "Yoruba", "t": "Common phrases and expressions", "f": "p1-t1-w5-yoruba.html"}, {"c": 1, "w": 6, "s": "Basic Science", "t": "Seasons and changes in weather", "f": "p1-t1-w6-basic-science.html"}, {"c": 1, "w": 6, "s": "Cultural and Creative Arts", "t": "Making simple crafts", "f": "p1-t1-w6-creative-arts.html"}, {"c": 1, "w": 6, "s": "Christian Religious Studies", "t": "Birth of Jesus Christ", "f": "p1-t1-w6-crs.html"}, {"c": 1, "w": 6, "s": "English Studies", "t": "Constructing simple sentences", "f": "p1-t1-w6-english.html"}, {"c": 1, "w": 6, "s": "Mathematics", "t": "Understanding time (hours and minutes)", "f": "p1-t1-w6-mathematics.html"}, {"c": 1, "w": 6, "s": "Nigerian History", "t": "Historical landmarks in Nigeria", "f": "p1-t1-w6-nigerian-history.html"}, {"c": 1, "w": 6, "s": "Physical and Health Education", "t": "Safety rules at home and school", "f": "p1-t1-w6-phe.html"}, {"c": 1, "w": 6, "s": "Social and Citizenship Studies", "t": "Importance of cleanliness", "f": "p1-t1-w6-social-studies.html"}, {"c": 1, "w": 6, "s": "Yoruba", "t": "Yoruba proverbs and meanings", "f": "p1-t1-w6-yoruba.html"}, {"c": 1, "w": 7, "s": "Basic Science", "t": "Recycling and waste management", "f": "p1-t1-w7-basic-science.html"}, {"c": 1, "w": 7, "s": "Cultural and Creative Arts", "t": "Performing simple plays", "f": "p1-t1-w7-creative-arts.html"}, {"c": 1, "w": 7, "s": "Christian Religious Studies", "t": "The Good Samaritan", "f": "p1-t1-w7-crs.html"}, {"c": 1, "w": 7, "s": "English Studies", "t": "Writing short paragraphs", "f": "p1-t1-w7-english.html"}, {"c": 1, "w": 7, "s": "Mathematics", "t": "Identifying coins and notes; simple transactions", "f": "p1-t1-w7-mathematics.html"}, {"c": 1, "w": 7, "s": "Nigerian History", "t": "Nigerian heroes and heroines", "f": "p1-t1-w7-nigerian-history.html"}, {"c": 1, "w": 7, "s": "Physical and Health Education", "t": "Importance of personal hygiene", "f": "p1-t1-w7-phe.html"}, {"c": 1, "w": 7, "s": "Social and Citizenship Studies", "t": "Understanding rights and responsibilities", "f": "p1-t1-w7-social-studies.html"}, {"c": 1, "w": 7, "s": "Yoruba", "t": "Yoruba songs and their meanings", "f": "p1-t1-w7-yoruba.html"}, {"c": 1, "w": 8, "s": "Basic Science", "t": "Animal habitats", "f": "p1-t1-w8-basic-science.html"}, {"c": 1, "w": 8, "s": "Cultural and Creative Arts", "t": "Art from recycled materials", "f": "p1-t1-w8-creative-arts.html"}, {"c": 1, "w": 8, "s": "Christian Religious Studies", "t": "Jesus heals the sick", "f": "p1-t1-w8-crs.html"}, {"c": 1, "w": 8, "s": "English Studies", "t": "Reading comprehension exercises", "f": "p1-t1-w8-english.html"}, {"c": 1, "w": 8, "s": "Mathematics", "t": "Simple word problems", "f": "p1-t1-w8-mathematics.html"}, {"c": 1, "w": 8, "s": "Nigerian History", "t": "Traditional Nigerian architecture", "f": "p1-t1-w8-nigerian-history.html"}, {"c": 1, "w": 8, "s": "Physical and Health Education", "t": "Teamwork and cooperation", "f": "p1-t1-w8-phe.html"}, {"c": 1, "w": 8, "s": "Social and Citizenship Studies", "t": "Respecting others", "f": "p1-t1-w8-social-studies.html"}, {"c": 1, "w": 8, "s": "Yoruba", "t": "Family members in Yoruba", "f": "p1-t1-w8-yoruba.html"}, {"c": 1, "w": 9, "s": "Basic Science", "t": "Transportation and its impact on the environment", "f": "p1-t1-w9-basic-science.html"}, {"c": 1, "w": 9, "s": "Cultural and Creative Arts", "t": "Making models of vehicles", "f": "p1-t1-w9-creative-arts.html"}, {"c": 1, "w": 9, "s": "Christian Religious Studies", "t": "Parable of the lost sheep", "f": "p1-t1-w9-crs.html"}, {"c": 1, "w": 9, "s": "English Studies", "t": "Writing a letter to a friend", "f": "p1-t1-w9-english.html"}, {"c": 1, "w": 9, "s": "Mathematics", "t": "Distance and direction", "f": "p1-t1-w9-mathematics.html"}, {"c": 1, "w": 9, "s": "Nigerian History", "t": "Development of transportation in Nigeria", "f": "p1-t1-w9-nigerian-history.html"}, {"c": 1, "w": 9, "s": "Physical and Health Education", "t": "Road safety rules", "f": "p1-t1-w9-phe.html"}, {"c": 1, "w": 9, "s": "Social and Citizenship Studies", "t": "Community development", "f": "p1-t1-w9-social-studies.html"}, {"c": 1, "w": 9, "s": "Yoruba", "t": "Modes of transportation in Yoruba", "f": "p1-t1-w9-yoruba.html"}, {"c": 2, "w": 1, "s": "Basic Science", "t": "Living and non-living things", "f": "p2-t1-w1-basic-science.html"}, {"c": 2, "w": 1, "s": "Cultural and Creative Arts", "t": "Introduction to drawing shapes", "f": "p2-t1-w1-creative-arts.html"}, {"c": 2, "w": 1, "s": "Christian Religious Studies", "t": "Creation story; God as the Creator", "f": "p2-t1-w1-crs.html"}, {"c": 2, "w": 1, "s": "English Studies", "t": "Letters A–E: recognition and pronunciation", "f": "p2-t1-w1-english.html"}, {"c": 2, "w": 1, "s": "Mathematics", "t": "Counting objects 1–10; number recognition", "f": "p2-t1-w1-mathematics.html"}, {"c": 2, "w": 1, "s": "Nigerian History", "t": "Introduction to Nigerian culture and traditions", "f": "p2-t1-w1-nigerian-history.html"}, {"c": 2, "w": 1, "s": "Physical and Health Education", "t": "Basic hygiene practices", "f": "p2-t1-w1-phe.html"}, {"c": 2, "w": 1, "s": "Social and Citizenship Studies", "t": "Understanding self and family roles", "f": "p2-t1-w1-social-studies.html"}, {"c": 2, "w": 1, "s": "Yoruba", "t": "Greetings and self-introduction phrases", "f": "p2-t1-w1-yoruba.html"}, {"c": 2, "w": 10, "s": "Basic Science", "t": "Revision of topics; assessment", "f": "p2-t1-w10-basic-science.html"}, {"c": 2, "w": 10, "s": "Cultural and Creative Arts", "t": "Review of art and craft activities", "f": "p2-t1-w10-creative-arts.html"}, {"c": 2, "w": 10, "s": "Christian Religious Studies", "t": "Review of Bible stories", "f": "p2-t1-w10-crs.html"}, {"c": 2, "w": 10, "s": "English Studies", "t": "Review of letters A–Z, reading and writing", "f": "p2-t1-w10-english.html"}, {"c": 2, "w": 10, "s": "Mathematics", "t": "Revision of maths topics and assessment", "f": "p2-t1-w10-mathematics.html"}, {"c": 2, "w": 10, "s": "Nigerian History", "t": "Review of historical topics", "f": "p2-t1-w10-nigerian-history.html"}, {"c": 2, "w": 10, "s": "Physical and Health Education", "t": "Review of health practices", "f": "p2-t1-w10-phe.html"}, {"c": 2, "w": 10, "s": "Social and Citizenship Studies", "t": "Review of civic responsibilities", "f": "p2-t1-w10-social-studies.html"}, {"c": 2, "w": 10, "s": "Yoruba", "t": "Review of Yoruba vocabulary and phrases", "f": "p2-t1-w10-yoruba.html"}, {"c": 2, "w": 2, "s": "Basic Science", "t": "Parts of a plant", "f": "p2-t1-w2-basic-science.html"}, {"c": 2, "w": 2, "s": "Cultural and Creative Arts", "t": "Colouring and identifying shapes", "f": "p2-t1-w2-creative-arts.html"}, {"c": 2, "w": 2, "s": "Christian Religious Studies", "t": "Adam and Eve; the first humans", "f": "p2-t1-w2-crs.html"}, {"c": 2, "w": 2, "s": "English Studies", "t": "Letters F–J: recognition and pronunciation", "f": "p2-t1-w2-english.html"}, {"c": 2, "w": 2, "s": "Mathematics", "t": "Counting objects 11–20; number recognition", "f": "p2-t1-w2-mathematics.html"}, {"c": 2, "w": 2, "s": "Nigerian History", "t": "Traditional Nigerian attire", "f": "p2-t1-w2-nigerian-history.html"}, {"c": 2, "w": 2, "s": "Physical and Health Education", "t": "Importance of hand washing", "f": "p2-t1-w2-phe.html"}, {"c": 2, "w": 2, "s": "Social and Citizenship Studies", "t": "Roles of community helpers", "f": "p2-t1-w2-social-studies.html"}, {"c": 2, "w": 2, "s": "Yoruba", "t": "Numbers 1–20 in Yoruba", "f": "p2-t1-w2-yoruba.html"}, {"c": 2, "w": 3, "s": "Basic Science", "t": "Uses of water", "f": "p2-t1-w3-basic-science.html"}, {"c": 2, "w": 3, "s": "Cultural and Creative Arts", "t": "Introduction to music and rhythm", "f": "p2-t1-w3-creative-arts.html"}, {"c": 2, "w": 3, "s": "Christian Religious Studies", "t": "Noah's Ark; God's promise", "f": "p2-t1-w3-crs.html"}, {"c": 2, "w": 3, "s": "English Studies", "t": "Letters K–O: recognition and pronunciation", "f": "p2-t1-w3-english.html"}, {"c": 2, "w": 3, "s": "Mathematics", "t": "Simple addition using objects", "f": "p2-t1-w3-mathematics.html"}, {"c": 2, "w": 3, "s": "Nigerian History", "t": "Traditional Nigerian food", "f": "p2-t1-w3-nigerian-history.html"}, {"c": 2, "w": 3, "s": "Physical and Health Education", "t": "Importance of exercise", "f": "p2-t1-w3-phe.html"}, {"c": 2, "w": 3, "s": "Social and Citizenship Studies", "t": "Understanding rules and regulations", "f": "p2-t1-w3-social-studies.html"}, {"c": 2, "w": 3, "s": "Yoruba", "t": "Days of the week in Yoruba", "f": "p2-t1-w3-yoruba.html"}, {"c": 2, "w": 4, "s": "Basic Science", "t": "Parts of the human body", "f": "p2-t1-w4-basic-science.html"}, {"c": 2, "w": 4, "s": "Cultural and Creative Arts", "t": "Introduction to dance and movement", "f": "p2-t1-w4-creative-arts.html"}, {"c": 2, "w": 4, "s": "Christian Religious Studies", "t": "Abraham's faith and obedience", "f": "p2-t1-w4-crs.html"}, {"c": 2, "w": 4, "s": "English Studies", "t": "Letters P–T: recognition and pronunciation", "f": "p2-t1-w4-english.html"}, {"c": 2, "w": 4, "s": "Mathematics", "t": "Simple subtraction using objects", "f": "p2-t1-w4-mathematics.html"}, {"c": 2, "w": 4, "s": "Nigerian History", "t": "Traditional Nigerian music", "f": "p2-t1-w4-nigerian-history.html"}, {"c": 2, "w": 4, "s": "Physical and Health Education", "t": "Importance of sleep", "f": "p2-t1-w4-phe.html"}, {"c": 2, "w": 4, "s": "Social and Citizenship Studies", "t": "Understanding good manners", "f": "p2-t1-w4-social-studies.html"}, {"c": 2, "w": 4, "s": "Yoruba", "t": "Months of the year in Yoruba", "f": "p2-t1-w4-yoruba.html"}, {"c": 2, "w": 5, "s": "Basic Science", "t": "Different types of weather", "f": "p2-t1-w5-basic-science.html"}, {"c": 2, "w": 5, "s": "Cultural and Creative Arts", "t": "Creating patterns with colours", "f": "p2-t1-w5-creative-arts.html"}, {"c": 2, "w": 5, "s": "Christian Religious Studies", "t": "Moses and the Ten Commandments", "f": "p2-t1-w5-crs.html"}, {"c": 2, "w": 5, "s": "English Studies", "t": "Letters U–Z: recognition and pronunciation", "f": "p2-t1-w5-english.html"}, {"c": 2, "w": 5, "s": "Mathematics", "t": "Identifying and drawing shapes", "f": "p2-t1-w5-mathematics.html"}, {"c": 2, "w": 5, "s": "Nigerian History", "t": "Traditional Nigerian festivals", "f": "p2-t1-w5-nigerian-history.html"}, {"c": 2, "w": 5, "s": "Physical and Health Education", "t": "Importance of nutrition", "f": "p2-t1-w5-phe.html"}, {"c": 2, "w": 5, "s": "Social and Citizenship Studies", "t": "Understanding community roles", "f": "p2-t1-w5-social-studies.html"}, {"c": 2, "w": 5, "s": "Yoruba", "t": "Common phrases and expressions", "f": "p2-t1-w5-yoruba.html"}, {"c": 2, "w": 6, "s": "Basic Science", "t": "Seasons and changes in weather", "f": "p2-t1-w6-basic-science.html"}, {"c": 2, "w": 6, "s": "Cultural and Creative Arts", "t": "Making simple crafts", "f": "p2-t1-w6-creative-arts.html"}, {"c": 2, "w": 6, "s": "Christian Religious Studies", "t": "Birth of Jesus Christ", "f": "p2-t1-w6-crs.html"}, {"c": 2, "w": 6, "s": "English Studies", "t": "Constructing simple sentences", "f": "p2-t1-w6-english.html"}, {"c": 2, "w": 6, "s": "Mathematics", "t": "Understanding time (hours and minutes)", "f": "p2-t1-w6-mathematics.html"}, {"c": 2, "w": 6, "s": "Nigerian History", "t": "Historical landmarks in Nigeria", "f": "p2-t1-w6-nigerian-history.html"}, {"c": 2, "w": 6, "s": "Physical and Health Education", "t": "Safety rules at home and school", "f": "p2-t1-w6-phe.html"}, {"c": 2, "w": 6, "s": "Social and Citizenship Studies", "t": "Respecting others", "f": "p2-t1-w6-social-studies.html"}, {"c": 2, "w": 6, "s": "Yoruba", "t": "Yoruba proverbs and meanings", "f": "p2-t1-w6-yoruba.html"}, {"c": 2, "w": 7, "s": "Basic Science", "t": "Recycling and waste management", "f": "p2-t1-w7-basic-science.html"}, {"c": 2, "w": 7, "s": "Cultural and Creative Arts", "t": "Performing simple plays", "f": "p2-t1-w7-creative-arts.html"}, {"c": 2, "w": 7, "s": "Christian Religious Studies", "t": "The Good Samaritan", "f": "p2-t1-w7-crs.html"}, {"c": 2, "w": 7, "s": "English Studies", "t": "Writing short paragraphs", "f": "p2-t1-w7-english.html"}, {"c": 2, "w": 7, "s": "Mathematics", "t": "Identifying coins and notes; simple transactions", "f": "p2-t1-w7-mathematics.html"}, {"c": 2, "w": 7, "s": "Nigerian History", "t": "Nigerian heroes and heroines", "f": "p2-t1-w7-nigerian-history.html"}, {"c": 2, "w": 7, "s": "Physical and Health Education", "t": "Importance of personal hygiene", "f": "p2-t1-w7-phe.html"}, {"c": 2, "w": 7, "s": "Social and Citizenship Studies", "t": "Understanding rights and responsibilities", "f": "p2-t1-w7-social-studies.html"}, {"c": 2, "w": 7, "s": "Yoruba", "t": "Yoruba songs and their meanings", "f": "p2-t1-w7-yoruba.html"}, {"c": 2, "w": 8, "s": "Basic Science", "t": "Animal habitats", "f": "p2-t1-w8-basic-science.html"}, {"c": 2, "w": 8, "s": "Cultural and Creative Arts", "t": "Art from recycled materials", "f": "p2-t1-w8-creative-arts.html"}, {"c": 2, "w": 8, "s": "Christian Religious Studies", "t": "Jesus heals the sick", "f": "p2-t1-w8-crs.html"}, {"c": 2, "w": 8, "s": "English Studies", "t": "Reading comprehension exercises", "f": "p2-t1-w8-english.html"}, {"c": 2, "w": 8, "s": "Mathematics", "t": "Simple word problems", "f": "p2-t1-w8-mathematics.html"}, {"c": 2, "w": 8, "s": "Nigerian History", "t": "Traditional Nigerian architecture", "f": "p2-t1-w8-nigerian-history.html"}, {"c": 2, "w": 8, "s": "Physical and Health Education", "t": "Teamwork and cooperation", "f": "p2-t1-w8-phe.html"}, {"c": 2, "w": 8, "s": "Social and Citizenship Studies", "t": "Respecting others", "f": "p2-t1-w8-social-studies.html"}, {"c": 2, "w": 8, "s": "Yoruba", "t": "Family members in Yoruba", "f": "p2-t1-w8-yoruba.html"}, {"c": 2, "w": 9, "s": "Basic Science", "t": "Transportation and its impact on the environment", "f": "p2-t1-w9-basic-science.html"}, {"c": 2, "w": 9, "s": "Cultural and Creative Arts", "t": "Making models of vehicles", "f": "p2-t1-w9-creative-arts.html"}, {"c": 2, "w": 9, "s": "Christian Religious Studies", "t": "Parable of the lost sheep", "f": "p2-t1-w9-crs.html"}, {"c": 2, "w": 9, "s": "English Studies", "t": "Writing a letter to a friend", "f": "p2-t1-w9-english.html"}, {"c": 2, "w": 9, "s": "Mathematics", "t": "Distance and direction", "f": "p2-t1-w9-mathematics.html"}, {"c": 2, "w": 9, "s": "Nigerian History", "t": "Development of transportation in Nigeria", "f": "p2-t1-w9-nigerian-history.html"}, {"c": 2, "w": 9, "s": "Physical and Health Education", "t": "Road safety rules", "f": "p2-t1-w9-phe.html"}, {"c": 2, "w": 9, "s": "Social and Citizenship Studies", "t": "Community development", "f": "p2-t1-w9-social-studies.html"}, {"c": 2, "w": 9, "s": "Yoruba", "t": "Modes of transportation in Yoruba", "f": "p2-t1-w9-yoruba.html"}, {"c": 3, "w": 1, "s": "Basic Science", "t": "Living and non-living things", "f": "p3-t1-w1-basic-science.html"}, {"c": 3, "w": 1, "s": "Cultural and Creative Arts", "t": "Introduction to drawing shapes", "f": "p3-t1-w1-creative-arts.html"}, {"c": 3, "w": 1, "s": "Christian Religious Studies", "t": "Creation story; God as the Creator", "f": "p3-t1-w1-crs.html"}, {"c": 3, "w": 1, "s": "English Studies", "t": "Letters A–E; recognition, pronunciation and forming simple words", "f": "p3-t1-w1-english.html"}, {"c": 3, "w": 1, "s": "Mathematics", "t": "Counting objects 1–50; number recognition and writing", "f": "p3-t1-w1-mathematics.html"}, {"c": 3, "w": 1, "s": "Nigerian History", "t": "Introduction to Nigerian culture and traditions", "f": "p3-t1-w1-nigerian-history.html"}, {"c": 3, "w": 1, "s": "Physical and Health Education", "t": "Basic hygiene practices", "f": "p3-t1-w1-phe.html"}, {"c": 3, "w": 1, "s": "Social and Citizenship Studies", "t": "Understanding self and family roles", "f": "p3-t1-w1-social-studies.html"}, {"c": 3, "w": 1, "s": "Yoruba", "t": "Greetings and self-introduction phrases", "f": "p3-t1-w1-yoruba.html"}, {"c": 3, "w": 10, "s": "Basic Science", "t": "Revision of topics; assessment", "f": "p3-t1-w10-basic-science.html"}, {"c": 3, "w": 10, "s": "Cultural and Creative Arts", "t": "Review of art and craft activities", "f": "p3-t1-w10-creative-arts.html"}, {"c": 3, "w": 10, "s": "Christian Religious Studies", "t": "Review of Bible stories", "f": "p3-t1-w10-crs.html"}, {"c": 3, "w": 10, "s": "English Studies", "t": "Review of letters A–Z, reading and writing", "f": "p3-t1-w10-english.html"}, {"c": 3, "w": 10, "s": "Mathematics", "t": "Revision of topics covered; assessment exercises", "f": "p3-t1-w10-mathematics.html"}, {"c": 3, "w": 10, "s": "Nigerian History", "t": "Review of historical topics", "f": "p3-t1-w10-nigerian-history.html"}, {"c": 3, "w": 10, "s": "Physical and Health Education", "t": "Review of health practices", "f": "p3-t1-w10-phe.html"}, {"c": 3, "w": 10, "s": "Social and Citizenship Studies", "t": "Review of civic responsibilities", "f": "p3-t1-w10-social-studies.html"}, {"c": 3, "w": 10, "s": "Yoruba", "t": "Review of Yoruba vocabulary and phrases", "f": "p3-t1-w10-yoruba.html"}, {"c": 3, "w": 2, "s": "Basic Science", "t": "Parts of a plant and their functions", "f": "p3-t1-w2-basic-science.html"}, {"c": 3, "w": 2, "s": "Cultural and Creative Arts", "t": "Colouring and identifying shapes", "f": "p3-t1-w2-creative-arts.html"}, {"c": 3, "w": 2, "s": "Christian Religious Studies", "t": "Adam and Eve; the first humans", "f": "p3-t1-w2-crs.html"}, {"c": 3, "w": 2, "s": "English Studies", "t": "Letters F–J; reading simple words and constructing simple sentences", "f": "p3-t1-w2-english.html"}, {"c": 3, "w": 2, "s": "Mathematics", "t": "Counting 51–100; understanding place value", "f": "p3-t1-w2-mathematics.html"}, {"c": 3, "w": 2, "s": "Nigerian History", "t": "Traditional Nigerian attire", "f": "p3-t1-w2-nigerian-history.html"}, {"c": 3, "w": 2, "s": "Physical and Health Education", "t": "Importance of hand washing", "f": "p3-t1-w2-phe.html"}, {"c": 3, "w": 2, "s": "Social and Citizenship Studies", "t": "Roles of community helpers", "f": "p3-t1-w2-social-studies.html"}, {"c": 3, "w": 2, "s": "Yoruba", "t": "Numbers 1–50 in Yoruba; simple counting exercises", "f": "p3-t1-w2-yoruba.html"}, {"c": 3, "w": 3, "s": "Basic Science", "t": "Uses of water", "f": "p3-t1-w3-basic-science.html"}, {"c": 3, "w": 3, "s": "Cultural and Creative Arts", "t": "Introduction to music and rhythm", "f": "p3-t1-w3-creative-arts.html"}, {"c": 3, "w": 3, "s": "Christian Religious Studies", "t": "Noah's Ark; God's promise", "f": "p3-t1-w3-crs.html"}, {"c": 3, "w": 3, "s": "English Studies", "t": "Letters K–O; reading short sentences and comprehension exercises", "f": "p3-t1-w3-english.html"}, {"c": 3, "w": 3, "s": "Mathematics", "t": "Addition of numbers 1–50 using objects and pictures", "f": "p3-t1-w3-mathematics.html"}, {"c": 3, "w": 3, "s": "Nigerian History", "t": "Traditional Nigerian food", "f": "p3-t1-w3-nigerian-history.html"}, {"c": 3, "w": 3, "s": "Physical and Health Education", "t": "Importance of exercise", "f": "p3-t1-w3-phe.html"}, {"c": 3, "w": 3, "s": "Social and Citizenship Studies", "t": "Understanding rules and regulations", "f": "p3-t1-w3-social-studies.html"}, {"c": 3, "w": 3, "s": "Yoruba", "t": "Days of the week in Yoruba", "f": "p3-t1-w3-yoruba.html"}, {"c": 3, "w": 4, "s": "Basic Science", "t": "Parts of the human body and their functions", "f": "p3-t1-w4-basic-science.html"}, {"c": 3, "w": 4, "s": "Cultural and Creative Arts", "t": "Introduction to dance and movement", "f": "p3-t1-w4-creative-arts.html"}, {"c": 3, "w": 4, "s": "Christian Religious Studies", "t": "Abraham's faith and obedience", "f": "p3-t1-w4-crs.html"}, {"c": 3, "w": 4, "s": "English Studies", "t": "Letters P–T; constructing simple sentences and reading comprehension", "f": "p3-t1-w4-english.html"}, {"c": 3, "w": 4, "s": "Mathematics", "t": "Subtraction of numbers 1–50; practical exercises using objects", "f": "p3-t1-w4-mathematics.html"}, {"c": 3, "w": 4, "s": "Nigerian History", "t": "Traditional Nigerian music", "f": "p3-t1-w4-nigerian-history.html"}, {"c": 3, "w": 4, "s": "Physical and Health Education", "t": "Importance of sleep", "f": "p3-t1-w4-phe.html"}, {"c": 3, "w": 4, "s": "Social and Citizenship Studies", "t": "Understanding good manners", "f": "p3-t1-w4-social-studies.html"}, {"c": 3, "w": 4, "s": "Yoruba", "t": "Months of the year in Yoruba", "f": "p3-t1-w4-yoruba.html"}, {"c": 3, "w": 5, "s": "Basic Science", "t": "Different types of weather", "f": "p3-t1-w5-basic-science.html"}, {"c": 3, "w": 5, "s": "Cultural and Creative Arts", "t": "Creating patterns with colours", "f": "p3-t1-w5-creative-arts.html"}, {"c": 3, "w": 5, "s": "Christian Religious Studies", "t": "Moses and the Ten Commandments", "f": "p3-t1-w5-crs.html"}, {"c": 3, "w": 5, "s": "English Studies", "t": "Letters U–Z; reading and writing simple sentences", "f": "p3-t1-w5-english.html"}, {"c": 3, "w": 5, "s": "Mathematics", "t": "Identifying and drawing 2D and 3D shapes; understanding patterns", "f": "p3-t1-w5-mathematics.html"}, {"c": 3, "w": 5, "s": "Nigerian History", "t": "Traditional Nigerian festivals", "f": "p3-t1-w5-nigerian-history.html"}, {"c": 3, "w": 5, "s": "Physical and Health Education", "t": "Importance of nutrition", "f": "p3-t1-w5-phe.html"}, {"c": 3, "w": 5, "s": "Social and Citizenship Studies", "t": "Understanding community roles", "f": "p3-t1-w5-social-studies.html"}, {"c": 3, "w": 5, "s": "Yoruba", "t": "Common phrases and expressions", "f": "p3-t1-w5-yoruba.html"}, {"c": 3, "w": 6, "s": "Basic Science", "t": "Seasons and changes in weather", "f": "p3-t1-w6-basic-science.html"}, {"c": 3, "w": 6, "s": "Cultural and Creative Arts", "t": "Making simple crafts related to seasons", "f": "p3-t1-w6-creative-arts.html"}, {"c": 3, "w": 6, "s": "Christian Religious Studies", "t": "Birth of Jesus Christ", "f": "p3-t1-w6-crs.html"}, {"c": 3, "w": 6, "s": "English Studies", "t": "Writing short paragraphs", "f": "p3-t1-w6-english.html"}, {"c": 3, "w": 6, "s": "Mathematics", "t": "Understanding time (hours, half-hours and quarter-hours)", "f": "p3-t1-w6-mathematics.html"}, {"c": 3, "w": 6, "s": "Nigerian History", "t": "Historical landmarks in Nigeria", "f": "p3-t1-w6-nigerian-history.html"}, {"c": 3, "w": 6, "s": "Physical and Health Education", "t": "Safety rules at home and school", "f": "p3-t1-w6-phe.html"}, {"c": 3, "w": 6, "s": "Social and Citizenship Studies", "t": "Importance of cleanliness", "f": "p3-t1-w6-social-studies.html"}, {"c": 3, "w": 6, "s": "Yoruba", "t": "Yoruba proverbs and meanings", "f": "p3-t1-w6-yoruba.html"}, {"c": 3, "w": 7, "s": "Basic Science", "t": "Recycling and waste management", "f": "p3-t1-w7-basic-science.html"}, {"c": 3, "w": 7, "s": "Cultural and Creative Arts", "t": "Performing simple plays", "f": "p3-t1-w7-creative-arts.html"}, {"c": 3, "w": 7, "s": "Christian Religious Studies", "t": "The Good Samaritan", "f": "p3-t1-w7-crs.html"}, {"c": 3, "w": 7, "s": "English Studies", "t": "Reading comprehension exercises", "f": "p3-t1-w7-english.html"}, {"c": 3, "w": 7, "s": "Mathematics", "t": "Identifying coins and notes; simple transactions", "f": "p3-t1-w7-mathematics.html"}, {"c": 3, "w": 7, "s": "Nigerian History", "t": "Nigerian heroes and heroines", "f": "p3-t1-w7-nigerian-history.html"}, {"c": 3, "w": 7, "s": "Physical and Health Education", "t": "Importance of personal hygiene", "f": "p3-t1-w7-phe.html"}, {"c": 3, "w": 7, "s": "Social and Citizenship Studies", "t": "Understanding rights and responsibilities", "f": "p3-t1-w7-social-studies.html"}, {"c": 3, "w": 7, "s": "Yoruba", "t": "Yoruba songs and their meanings", "f": "p3-t1-w7-yoruba.html"}, {"c": 3, "w": 8, "s": "Basic Science", "t": "Animal habitats", "f": "p3-t1-w8-basic-science.html"}, {"c": 3, "w": 8, "s": "Cultural and Creative Arts", "t": "Art from recycled materials", "f": "p3-t1-w8-creative-arts.html"}, {"c": 3, "w": 8, "s": "Christian Religious Studies", "t": "Jesus heals the sick", "f": "p3-t1-w8-crs.html"}, {"c": 3, "w": 8, "s": "English Studies", "t": "Writing a letter to a friend", "f": "p3-t1-w8-english.html"}, {"c": 3, "w": 8, "s": "Mathematics", "t": "Simple word problems", "f": "p3-t1-w8-mathematics.html"}, {"c": 3, "w": 8, "s": "Nigerian History", "t": "Traditional Nigerian architecture", "f": "p3-t1-w8-nigerian-history.html"}, {"c": 3, "w": 8, "s": "Physical and Health Education", "t": "Teamwork and cooperation", "f": "p3-t1-w8-phe.html"}, {"c": 3, "w": 8, "s": "Social and Citizenship Studies", "t": "Respecting others and resolving conflicts", "f": "p3-t1-w8-social-studies.html"}, {"c": 3, "w": 8, "s": "Yoruba", "t": "Family members in Yoruba", "f": "p3-t1-w8-yoruba.html"}, {"c": 3, "w": 9, "s": "Basic Science", "t": "Transportation and its impact on the environment", "f": "p3-t1-w9-basic-science.html"}, {"c": 3, "w": 9, "s": "Cultural and Creative Arts", "t": "Making models of vehicles", "f": "p3-t1-w9-creative-arts.html"}, {"c": 3, "w": 9, "s": "Christian Religious Studies", "t": "Parable of the lost sheep", "f": "p3-t1-w9-crs.html"}, {"c": 3, "w": 9, "s": "English Studies", "t": "Writing a letter to a friend", "f": "p3-t1-w9-english.html"}, {"c": 3, "w": 9, "s": "Mathematics", "t": "Understanding distance and direction; simple mapping", "f": "p3-t1-w9-mathematics.html"}, {"c": 3, "w": 9, "s": "Nigerian History", "t": "Development of transportation in Nigeria", "f": "p3-t1-w9-nigerian-history.html"}, {"c": 3, "w": 9, "s": "Physical and Health Education", "t": "Road safety rules", "f": "p3-t1-w9-phe.html"}, {"c": 3, "w": 9, "s": "Social and Citizenship Studies", "t": "Community development", "f": "p3-t1-w9-social-studies.html"}, {"c": 3, "w": 9, "s": "Yoruba", "t": "Modes of transportation in Yoruba", "f": "p3-t1-w9-yoruba.html"}, {"c": 4, "w": 1, "s": "Basic Science", "t": "Living and non-living things; simple experiments", "f": "p4-t1-w1-basic-science.html"}, {"c": 4, "w": 1, "s": "Cultural and Creative Arts", "t": "Drawing basic shapes and colouring", "f": "p4-t1-w1-creative-arts.html"}, {"c": 4, "w": 1, "s": "Christian Religious Studies", "t": "The creation story: God made the world", "f": "p4-t1-w1-crs.html"}, {"c": 4, "w": 1, "s": "English Studies", "t": "Letters, reading and simple sentences", "f": "p4-t1-w1-english.html"}, {"c": 4, "w": 1, "s": "Mathematics", "t": "Counting, number sequences and place value", "f": "p4-t1-w1-mathematics.html"}, {"c": 4, "w": 1, "s": "Nigerian History", "t": "Nigerian states and traditional governance", "f": "p4-t1-w1-nigerian-history.html"}, {"c": 4, "w": 1, "s": "Physical and Health Education", "t": "Personal hygiene and classroom exercises", "f": "p4-t1-w1-phe.html"}, {"c": 4, "w": 1, "s": "Social and Citizenship Studies", "t": "Understanding self, family and community", "f": "p4-t1-w1-social-studies.html"}, {"c": 4, "w": 1, "s": "Yoruba", "t": "Greetings, self-introduction and conversation", "f": "p4-t1-w1-yoruba.html"}, {"c": 4, "w": 10, "s": "Basic Science", "t": "Revision of topics; practical assessment", "f": "p4-t1-w10-basic-science.html"}, {"c": 4, "w": 10, "s": "Cultural and Creative Arts", "t": "Review of art, music, and craft activities", "f": "p4-t1-w10-creative-arts.html"}, {"c": 4, "w": 10, "s": "Christian Religious Studies", "t": "Review of Bible stories and teachings", "f": "p4-t1-w10-crs.html"}, {"c": 4, "w": 10, "s": "English Studies", "t": "Review letters A–Z, reading, comprehension, and writing exercises", "f": "p4-t1-w10-english.html"}, {"c": 4, "w": 10, "s": "Mathematics", "t": "Revision of topics covered; assessment exercises", "f": "p4-t1-w10-mathematics.html"}, {"c": 4, "w": 10, "s": "Nigerian History", "t": "Review of historical topics", "f": "p4-t1-w10-nigerian-history.html"}, {"c": 4, "w": 10, "s": "Physical and Health Education", "t": "Review of health and safety practices", "f": "p4-t1-w10-phe.html"}, {"c": 4, "w": 10, "s": "Social and Citizenship Studies", "t": "Review of civic responsibilities", "f": "p4-t1-w10-social-studies.html"}, {"c": 4, "w": 10, "s": "Yoruba", "t": "Review of vocabulary, phrases, and proverbs", "f": "p4-t1-w10-yoruba.html"}, {"c": 4, "w": 2, "s": "Basic Science", "t": "Plant parts and functions; types of plants", "f": "p4-t1-w2-basic-science.html"}, {"c": 4, "w": 2, "s": "Cultural and Creative Arts", "t": "Simple drawing and pattern-making", "f": "p4-t1-w2-creative-arts.html"}, {"c": 4, "w": 2, "s": "Christian Religious Studies", "t": "Adam and Eve; obedience and consequences", "f": "p4-t1-w2-crs.html"}, {"c": 4, "w": 2, "s": "English Studies", "t": "Reading comprehension and vocabulary building", "f": "p4-t1-w2-english.html"}, {"c": 4, "w": 2, "s": "Mathematics", "t": "Addition and subtraction within 1000", "f": "p4-t1-w2-mathematics.html"}, {"c": 4, "w": 2, "s": "Nigerian History", "t": "Nigerian cultural practices and festivals", "f": "p4-t1-w2-nigerian-history.html"}, {"c": 4, "w": 2, "s": "Physical and Health Education", "t": "Importance of exercise; stretching routines", "f": "p4-t1-w2-phe.html"}, {"c": 4, "w": 2, "s": "Social and Citizenship Studies", "t": "Roles of community helpers", "f": "p4-t1-w2-social-studies.html"}, {"c": 4, "w": 2, "s": "Yoruba", "t": "Numbers 1 to 100; counting exercises", "f": "p4-t1-w2-yoruba.html"}, {"c": 4, "w": 3, "s": "Basic Science", "t": "Uses of water in daily life; simple experiments", "f": "p4-t1-w3-basic-science.html"}, {"c": 4, "w": 3, "s": "Cultural and Creative Arts", "t": "Introduction to music and rhythm", "f": "p4-t1-w3-creative-arts.html"}, {"c": 4, "w": 3, "s": "Christian Religious Studies", "t": "Noah's Ark; God's covenant with man", "f": "p4-t1-w3-crs.html"}, {"c": 4, "w": 3, "s": "English Studies", "t": "Reading and writing short sentences; comprehension", "f": "p4-t1-w3-english.html"}, {"c": 4, "w": 3, "s": "Mathematics", "t": "Addition with regrouping; word problems", "f": "p4-t1-w3-mathematics.html"}, {"c": 4, "w": 3, "s": "Nigerian History", "t": "Early Nigerian kingdoms and leadership", "f": "p4-t1-w3-nigerian-history.html"}, {"c": 4, "w": 3, "s": "Physical and Health Education", "t": "Health routines and hygiene rules", "f": "p4-t1-w3-phe.html"}, {"c": 4, "w": 3, "s": "Social and Citizenship Studies", "t": "Importance of rules and laws in society", "f": "p4-t1-w3-social-studies.html"}, {"c": 4, "w": 3, "s": "Yoruba", "t": "Days of the week; forming simple sentences", "f": "p4-t1-w3-yoruba.html"}, {"c": 4, "w": 4, "s": "Basic Science", "t": "Human body parts and their functions", "f": "p4-t1-w4-basic-science.html"}, {"c": 4, "w": 4, "s": "Cultural and Creative Arts", "t": "Basic dance and movement exercises", "f": "p4-t1-w4-creative-arts.html"}, {"c": 4, "w": 4, "s": "Christian Religious Studies", "t": "Abraham's obedience; faith and trust in God", "f": "p4-t1-w4-crs.html"}, {"c": 4, "w": 4, "s": "English Studies", "t": "Reading and writing simple paragraphs; comprehension", "f": "p4-t1-w4-english.html"}, {"c": 4, "w": 4, "s": "Mathematics", "t": "Subtraction with regrouping; word problems", "f": "p4-t1-w4-mathematics.html"}, {"c": 4, "w": 4, "s": "Nigerian History", "t": "Nigerian music and dance traditions", "f": "p4-t1-w4-nigerian-history.html"}, {"c": 4, "w": 4, "s": "Physical and Health Education", "t": "Importance of sleep and rest", "f": "p4-t1-w4-phe.html"}, {"c": 4, "w": 4, "s": "Social and Citizenship Studies", "t": "Good manners and respect for others", "f": "p4-t1-w4-social-studies.html"}, {"c": 4, "w": 4, "s": "Yoruba", "t": "Months of the year; forming sentences with months", "f": "p4-t1-w4-yoruba.html"}, {"c": 4, "w": 5, "s": "Basic Science", "t": "Weather and seasons; impact on living things", "f": "p4-t1-w5-basic-science.html"}, {"c": 4, "w": 5, "s": "Cultural and Creative Arts", "t": "Making patterns and art designs", "f": "p4-t1-w5-creative-arts.html"}, {"c": 4, "w": 5, "s": "Christian Religious Studies", "t": "Moses and the Ten Commandments", "f": "p4-t1-w5-crs.html"}, {"c": 4, "w": 5, "s": "English Studies", "t": "Writing sentences using descriptive words", "f": "p4-t1-w5-english.html"}, {"c": 4, "w": 5, "s": "Mathematics", "t": "2D and 3D shapes; patterns and symmetry", "f": "p4-t1-w5-mathematics.html"}, {"c": 4, "w": 5, "s": "Nigerian History", "t": "Nigerian festivals and their cultural significance", "f": "p4-t1-w5-nigerian-history.html"}, {"c": 4, "w": 5, "s": "Physical and Health Education", "t": "Balanced diet and nutrition", "f": "p4-t1-w5-phe.html"}, {"c": 4, "w": 5, "s": "Social and Citizenship Studies", "t": "Community roles and responsibilities", "f": "p4-t1-w5-social-studies.html"}, {"c": 4, "w": 5, "s": "Yoruba", "t": "Proverbs and sayings; meanings and usage", "f": "p4-t1-w5-yoruba.html"}, {"c": 4, "w": 6, "s": "Basic Science", "t": "Seasons and changes in the environment", "f": "p4-t1-w6-basic-science.html"}, {"c": 4, "w": 6, "s": "Cultural and Creative Arts", "t": "Crafting simple seasonal models", "f": "p4-t1-w6-creative-arts.html"}, {"c": 4, "w": 6, "s": "Christian Religious Studies", "t": "Birth of Jesus Christ; significance of Christmas", "f": "p4-t1-w6-crs.html"}, {"c": 4, "w": 6, "s": "English Studies", "t": "Reading comprehension; writing short stories", "f": "p4-t1-w6-english.html"}, {"c": 4, "w": 6, "s": "Mathematics", "t": "Telling time; reading clocks and calendars", "f": "p4-t1-w6-mathematics.html"}, {"c": 4, "w": 6, "s": "Nigerian History", "t": "Historical landmarks in Nigeria", "f": "p4-t1-w6-nigerian-history.html"}, {"c": 4, "w": 6, "s": "Physical and Health Education", "t": "Safety rules at home and school", "f": "p4-t1-w6-phe.html"}, {"c": 4, "w": 6, "s": "Social and Citizenship Studies", "t": "Environmental cleanliness and care", "f": "p4-t1-w6-social-studies.html"}, {"c": 4, "w": 6, "s": "Yoruba", "t": "Yoruba idioms and their meaning", "f": "p4-t1-w6-yoruba.html"}, {"c": 4, "w": 7, "s": "Basic Science", "t": "Waste management and recycling", "f": "p4-t1-w7-basic-science.html"}, {"c": 4, "w": 7, "s": "Cultural and Creative Arts", "t": "Performing simple plays or skits", "f": "p4-t1-w7-creative-arts.html"}, {"c": 4, "w": 7, "s": "Christian Religious Studies", "t": "The Good Samaritan; helping others", "f": "p4-t1-w7-crs.html"}, {"c": 4, "w": 7, "s": "English Studies", "t": "Writing simple letters and paragraphs; comprehension", "f": "p4-t1-w7-english.html"}, {"c": 4, "w": 7, "s": "Mathematics", "t": "Counting money; simple buying and selling transactions", "f": "p4-t1-w7-mathematics.html"}, {"c": 4, "w": 7, "s": "Nigerian History", "t": "Nigerian heroes and heroines", "f": "p4-t1-w7-nigerian-history.html"}, {"c": 4, "w": 7, "s": "Physical and Health Education", "t": "Importance of personal hygiene and sanitation", "f": "p4-t1-w7-phe.html"}, {"c": 4, "w": 7, "s": "Social and Citizenship Studies", "t": "Rights and responsibilities of citizens", "f": "p4-t1-w7-social-studies.html"}, {"c": 4, "w": 7, "s": "Yoruba", "t": "Conversational phrases used in marketplaces", "f": "p4-t1-w7-yoruba.html"}, {"c": 4, "w": 8, "s": "Basic Science", "t": "Animal habitats and adaptation", "f": "p4-t1-w8-basic-science.html"}, {"c": 4, "w": 8, "s": "Cultural and Creative Arts", "t": "Creating art from recycled materials", "f": "p4-t1-w8-creative-arts.html"}, {"c": 4, "w": 8, "s": "Christian Religious Studies", "t": "Jesus heals the sick", "f": "p4-t1-w8-crs.html"}, {"c": 4, "w": 8, "s": "English Studies", "t": "Reading and writing paragraphs; comprehension", "f": "p4-t1-w8-english.html"}, {"c": 4, "w": 8, "s": "Mathematics", "t": "Simple word problems; addition and subtraction", "f": "p4-t1-w8-mathematics.html"}, {"c": 4, "w": 8, "s": "Nigerian History", "t": "Traditional Nigerian architecture and its cultural value", "f": "p4-t1-w8-nigerian-history.html"}, {"c": 4, "w": 8, "s": "Physical and Health Education", "t": "Teamwork and cooperation", "f": "p4-t1-w8-phe.html"}, {"c": 4, "w": 8, "s": "Social and Citizenship Studies", "t": "Respecting others and conflict resolution", "f": "p4-t1-w8-social-studies.html"}, {"c": 4, "w": 8, "s": "Yoruba", "t": "Family members and relationships; sentences", "f": "p4-t1-w8-yoruba.html"}, {"c": 4, "w": 9, "s": "Basic Science", "t": "Transportation and its impact on the environment", "f": "p4-t1-w9-basic-science.html"}, {"c": 4, "w": 9, "s": "Cultural and Creative Arts", "t": "Making models of vehicles or boats", "f": "p4-t1-w9-creative-arts.html"}, {"c": 4, "w": 9, "s": "Christian Religious Studies", "t": "The parable of the lost sheep", "f": "p4-t1-w9-crs.html"}, {"c": 4, "w": 9, "s": "English Studies", "t": "Writing letters to friends; descriptive writing", "f": "p4-t1-w9-english.html"}, {"c": 4, "w": 9, "s": "Mathematics", "t": "Understanding distance and direction; mapping exercises", "f": "p4-t1-w9-mathematics.html"}, {"c": 4, "w": 9, "s": "Nigerian History", "t": "Development of transportation in Nigeria", "f": "p4-t1-w9-nigerian-history.html"}, {"c": 4, "w": 9, "s": "Physical and Health Education", "t": "Road and pedestrian safety rules", "f": "p4-t1-w9-phe.html"}, {"c": 4, "w": 9, "s": "Social and Citizenship Studies", "t": "Community development activities", "f": "p4-t1-w9-social-studies.html"}, {"c": 4, "w": 9, "s": "Yoruba", "t": "Transportation vocabulary in Yoruba", "f": "p4-t1-w9-yoruba.html"}],cur=+(location.hash.slice(1))||1,esc=function(x){return x.replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})};
-function show(){
-  var cs=[...new Set(L.map(function(x){return x.c}))];
-  if(cs.indexOf(cur)<0)cur=cs[0];
-  document.getElementById('tabs').innerHTML=cs.map(function(c){return '<button aria-pressed="'+(c==cur)+'" data-c="'+c+'">Primary '+c+'</button>'}).join('');
-  var h='';
-  for(var w=1;w<=10;w++){var r=L.filter(function(x){return x.c==cur&&x.w==w});if(!r.length)continue;
-    h+='<h2>Week '+w+'</h2><div class="grid">'+r.map(function(x){return '<a class="card" href="'+x.f+'"><span class="chip">'+esc(x.s)+'</span><strong>'+esc(x.t)+'</strong></a>'}).join('')+'</div>'}
-  document.getElementById('list').innerHTML=h;
-}
-document.getElementById('tabs').onclick=function(e){var c=e.target.dataset&&e.target.dataset.c;if(c){cur=+c;location.hash=c;show()}};
-show();
-</script></main></body></html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Whiteboard Lessons</title>
+    <style>
+      :root {
+        --ink: #1f2937;
+        --soft: #6b7280;
+        --line: #d1d5db;
+        --bg: #f3f4f6;
+        --accent: #2563eb;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family:
+          system-ui,
+          -apple-system,
+          "Segoe UI",
+          Roboto,
+          sans-serif;
+        padding: 24px 16px;
+      }
+      main {
+        max-width: 960px;
+        margin: 0 auto;
+      }
+      h1 {
+        margin: 0 0 4px;
+        font-size: 26px;
+      }
+      h2 {
+        font-size: 18px;
+        margin: 26px 0 10px;
+      }
+      p {
+        color: var(--soft);
+        margin: 0 0 16px;
+      }
+      .tabs {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+        margin-bottom: 8px;
+      }
+      .tabs button {
+        font: inherit;
+        font-weight: 600;
+        cursor: pointer;
+        border: 1px solid var(--line);
+        background: #fff;
+        color: var(--ink);
+        border-radius: 10px;
+        padding: 8px 16px;
+      }
+      .tabs button[aria-pressed="true"] {
+        background: var(--accent);
+        border-color: var(--accent);
+        color: #fff;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        gap: 12px;
+      }
+      .card {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 14px;
+        color: inherit;
+        text-decoration: none;
+      }
+      .card:hover {
+        border-color: var(--accent);
+      }
+      .chip {
+        align-self: flex-start;
+        background: var(--accent);
+        color: #fff;
+        font-size: 12px;
+        font-weight: 600;
+        padding: 3px 10px;
+        border-radius: 999px;
+      }
+      a.back {
+        color: var(--accent);
+        text-decoration: none;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <a class="back" href="/">&larr; Home</a>
+      <h1>Whiteboard Lessons</h1>
+      <p>Animated lessons for every topic. Pick a class, then open any lesson.</p>
+      <div class="tabs" id="tabs"></div>
+      <div id="list"></div>
+      <script>
+        var L = [
+            {
+              c: 1,
+              w: 1,
+              s: "Basic Science",
+              t: "Living and non-living things",
+              f: "p1-t1-w1-basic-science.html",
+            },
+            {
+              c: 1,
+              w: 1,
+              s: "Cultural and Creative Arts",
+              t: "Introduction to drawing shapes",
+              f: "p1-t1-w1-creative-arts.html",
+            },
+            {
+              c: 1,
+              w: 1,
+              s: "Christian Religious Studies",
+              t: "Creation story; God as the Creator",
+              f: "p1-t1-w1-crs.html",
+            },
+            {
+              c: 1,
+              w: 1,
+              s: "English Studies",
+              t: "Letters A–E: recognition and pronunciation",
+              f: "p1-t1-w1-english.html",
+            },
+            {
+              c: 1,
+              w: 1,
+              s: "Mathematics",
+              t: "Counting objects 1–5; number recognition",
+              f: "p1-t1-w1-mathematics.html",
+            },
+            {
+              c: 1,
+              w: 1,
+              s: "Nigerian History",
+              t: "Introduction to Nigerian culture and traditions",
+              f: "p1-t1-w1-nigerian-history.html",
+            },
+            {
+              c: 1,
+              w: 1,
+              s: "Physical and Health Education",
+              t: "Basic hygiene practices",
+              f: "p1-t1-w1-phe.html",
+            },
+            {
+              c: 1,
+              w: 1,
+              s: "Social and Citizenship Studies",
+              t: "Understanding self and family roles",
+              f: "p1-t1-w1-social-studies.html",
+            },
+            {
+              c: 1,
+              w: 1,
+              s: "Yoruba",
+              t: "Greetings and self-introduction phrases",
+              f: "p1-t1-w1-yoruba.html",
+            },
+            {
+              c: 1,
+              w: 10,
+              s: "Basic Science",
+              t: "Revision of topics; assessment",
+              f: "p1-t1-w10-basic-science.html",
+            },
+            {
+              c: 1,
+              w: 10,
+              s: "Cultural and Creative Arts",
+              t: "Review of art and craft activities",
+              f: "p1-t1-w10-creative-arts.html",
+            },
+            {
+              c: 1,
+              w: 10,
+              s: "Christian Religious Studies",
+              t: "Review of Bible stories",
+              f: "p1-t1-w10-crs.html",
+            },
+            {
+              c: 1,
+              w: 10,
+              s: "English Studies",
+              t: "Review of letters A–Z, reading and writing",
+              f: "p1-t1-w10-english.html",
+            },
+            {
+              c: 1,
+              w: 10,
+              s: "Mathematics",
+              t: "Revision of maths topics and assessment",
+              f: "p1-t1-w10-mathematics.html",
+            },
+            {
+              c: 1,
+              w: 10,
+              s: "Nigerian History",
+              t: "Review of historical topics",
+              f: "p1-t1-w10-nigerian-history.html",
+            },
+            {
+              c: 1,
+              w: 10,
+              s: "Physical and Health Education",
+              t: "Review of health practices",
+              f: "p1-t1-w10-phe.html",
+            },
+            {
+              c: 1,
+              w: 10,
+              s: "Social and Citizenship Studies",
+              t: "Review of civic responsibilities",
+              f: "p1-t1-w10-social-studies.html",
+            },
+            {
+              c: 1,
+              w: 10,
+              s: "Yoruba",
+              t: "Review of Yoruba vocabulary and phrases",
+              f: "p1-t1-w10-yoruba.html",
+            },
+            {
+              c: 1,
+              w: 2,
+              s: "Basic Science",
+              t: "Parts of a plant",
+              f: "p1-t1-w2-basic-science.html",
+            },
+            {
+              c: 1,
+              w: 2,
+              s: "Cultural and Creative Arts",
+              t: "Colouring and identifying shapes",
+              f: "p1-t1-w2-creative-arts.html",
+            },
+            {
+              c: 1,
+              w: 2,
+              s: "Christian Religious Studies",
+              t: "Adam and Eve; the first humans",
+              f: "p1-t1-w2-crs.html",
+            },
+            {
+              c: 1,
+              w: 2,
+              s: "English Studies",
+              t: "Letters F–J: recognition and pronunciation",
+              f: "p1-t1-w2-english.html",
+            },
+            {
+              c: 1,
+              w: 2,
+              s: "Mathematics",
+              t: "Counting objects 6–10; number recognition",
+              f: "p1-t1-w2-mathematics.html",
+            },
+            {
+              c: 1,
+              w: 2,
+              s: "Nigerian History",
+              t: "Traditional Nigerian attire",
+              f: "p1-t1-w2-nigerian-history.html",
+            },
+            {
+              c: 1,
+              w: 2,
+              s: "Physical and Health Education",
+              t: "Importance of hand washing",
+              f: "p1-t1-w2-phe.html",
+            },
+            {
+              c: 1,
+              w: 2,
+              s: "Social and Citizenship Studies",
+              t: "Roles of community helpers",
+              f: "p1-t1-w2-social-studies.html",
+            },
+            { c: 1, w: 2, s: "Yoruba", t: "Numbers 1–10 in Yoruba", f: "p1-t1-w2-yoruba.html" },
+            {
+              c: 1,
+              w: 3,
+              s: "Basic Science",
+              t: "Uses of water",
+              f: "p1-t1-w3-basic-science.html",
+            },
+            {
+              c: 1,
+              w: 3,
+              s: "Cultural and Creative Arts",
+              t: "Introduction to music and rhythm",
+              f: "p1-t1-w3-creative-arts.html",
+            },
+            {
+              c: 1,
+              w: 3,
+              s: "Christian Religious Studies",
+              t: "Noah's Ark; God's promise",
+              f: "p1-t1-w3-crs.html",
+            },
+            {
+              c: 1,
+              w: 3,
+              s: "English Studies",
+              t: "Letters K–O: recognition and pronunciation",
+              f: "p1-t1-w3-english.html",
+            },
+            {
+              c: 1,
+              w: 3,
+              s: "Mathematics",
+              t: "Simple addition using objects",
+              f: "p1-t1-w3-mathematics.html",
+            },
+            {
+              c: 1,
+              w: 3,
+              s: "Nigerian History",
+              t: "Traditional Nigerian food",
+              f: "p1-t1-w3-nigerian-history.html",
+            },
+            {
+              c: 1,
+              w: 3,
+              s: "Physical and Health Education",
+              t: "Importance of exercise",
+              f: "p1-t1-w3-phe.html",
+            },
+            {
+              c: 1,
+              w: 3,
+              s: "Social and Citizenship Studies",
+              t: "Understanding rules and regulations",
+              f: "p1-t1-w3-social-studies.html",
+            },
+            { c: 1, w: 3, s: "Yoruba", t: "Days of the week in Yoruba", f: "p1-t1-w3-yoruba.html" },
+            {
+              c: 1,
+              w: 4,
+              s: "Basic Science",
+              t: "Parts of the human body",
+              f: "p1-t1-w4-basic-science.html",
+            },
+            {
+              c: 1,
+              w: 4,
+              s: "Cultural and Creative Arts",
+              t: "Introduction to dance and movement",
+              f: "p1-t1-w4-creative-arts.html",
+            },
+            {
+              c: 1,
+              w: 4,
+              s: "Christian Religious Studies",
+              t: "Abraham's faith and obedience",
+              f: "p1-t1-w4-crs.html",
+            },
+            {
+              c: 1,
+              w: 4,
+              s: "English Studies",
+              t: "Letters P–T: recognition and pronunciation",
+              f: "p1-t1-w4-english.html",
+            },
+            {
+              c: 1,
+              w: 4,
+              s: "Mathematics",
+              t: "Simple subtraction using objects",
+              f: "p1-t1-w4-mathematics.html",
+            },
+            {
+              c: 1,
+              w: 4,
+              s: "Nigerian History",
+              t: "Traditional Nigerian music",
+              f: "p1-t1-w4-nigerian-history.html",
+            },
+            {
+              c: 1,
+              w: 4,
+              s: "Physical and Health Education",
+              t: "Importance of sleep",
+              f: "p1-t1-w4-phe.html",
+            },
+            {
+              c: 1,
+              w: 4,
+              s: "Social and Citizenship Studies",
+              t: "Understanding good manners",
+              f: "p1-t1-w4-social-studies.html",
+            },
+            {
+              c: 1,
+              w: 4,
+              s: "Yoruba",
+              t: "Months of the year in Yoruba",
+              f: "p1-t1-w4-yoruba.html",
+            },
+            {
+              c: 1,
+              w: 5,
+              s: "Basic Science",
+              t: "Different types of weather",
+              f: "p1-t1-w5-basic-science.html",
+            },
+            {
+              c: 1,
+              w: 5,
+              s: "Cultural and Creative Arts",
+              t: "Creating patterns with colours",
+              f: "p1-t1-w5-creative-arts.html",
+            },
+            {
+              c: 1,
+              w: 5,
+              s: "Christian Religious Studies",
+              t: "Moses and the Ten Commandments",
+              f: "p1-t1-w5-crs.html",
+            },
+            {
+              c: 1,
+              w: 5,
+              s: "English Studies",
+              t: "Letters U–Z: recognition and pronunciation",
+              f: "p1-t1-w5-english.html",
+            },
+            {
+              c: 1,
+              w: 5,
+              s: "Mathematics",
+              t: "Identifying and drawing shapes",
+              f: "p1-t1-w5-mathematics.html",
+            },
+            {
+              c: 1,
+              w: 5,
+              s: "Nigerian History",
+              t: "Traditional Nigerian festivals",
+              f: "p1-t1-w5-nigerian-history.html",
+            },
+            {
+              c: 1,
+              w: 5,
+              s: "Physical and Health Education",
+              t: "Importance of nutrition",
+              f: "p1-t1-w5-phe.html",
+            },
+            {
+              c: 1,
+              w: 5,
+              s: "Social and Citizenship Studies",
+              t: "Understanding community roles",
+              f: "p1-t1-w5-social-studies.html",
+            },
+            {
+              c: 1,
+              w: 5,
+              s: "Yoruba",
+              t: "Common phrases and expressions",
+              f: "p1-t1-w5-yoruba.html",
+            },
+            {
+              c: 1,
+              w: 6,
+              s: "Basic Science",
+              t: "Seasons and changes in weather",
+              f: "p1-t1-w6-basic-science.html",
+            },
+            {
+              c: 1,
+              w: 6,
+              s: "Cultural and Creative Arts",
+              t: "Making simple crafts",
+              f: "p1-t1-w6-creative-arts.html",
+            },
+            {
+              c: 1,
+              w: 6,
+              s: "Christian Religious Studies",
+              t: "Birth of Jesus Christ",
+              f: "p1-t1-w6-crs.html",
+            },
+            {
+              c: 1,
+              w: 6,
+              s: "English Studies",
+              t: "Constructing simple sentences",
+              f: "p1-t1-w6-english.html",
+            },
+            {
+              c: 1,
+              w: 6,
+              s: "Mathematics",
+              t: "Understanding time (hours and minutes)",
+              f: "p1-t1-w6-mathematics.html",
+            },
+            {
+              c: 1,
+              w: 6,
+              s: "Nigerian History",
+              t: "Historical landmarks in Nigeria",
+              f: "p1-t1-w6-nigerian-history.html",
+            },
+            {
+              c: 1,
+              w: 6,
+              s: "Physical and Health Education",
+              t: "Safety rules at home and school",
+              f: "p1-t1-w6-phe.html",
+            },
+            {
+              c: 1,
+              w: 6,
+              s: "Social and Citizenship Studies",
+              t: "Importance of cleanliness",
+              f: "p1-t1-w6-social-studies.html",
+            },
+            {
+              c: 1,
+              w: 6,
+              s: "Yoruba",
+              t: "Yoruba proverbs and meanings",
+              f: "p1-t1-w6-yoruba.html",
+            },
+            {
+              c: 1,
+              w: 7,
+              s: "Basic Science",
+              t: "Recycling and waste management",
+              f: "p1-t1-w7-basic-science.html",
+            },
+            {
+              c: 1,
+              w: 7,
+              s: "Cultural and Creative Arts",
+              t: "Performing simple plays",
+              f: "p1-t1-w7-creative-arts.html",
+            },
+            {
+              c: 1,
+              w: 7,
+              s: "Christian Religious Studies",
+              t: "The Good Samaritan",
+              f: "p1-t1-w7-crs.html",
+            },
+            {
+              c: 1,
+              w: 7,
+              s: "English Studies",
+              t: "Writing short paragraphs",
+              f: "p1-t1-w7-english.html",
+            },
+            {
+              c: 1,
+              w: 7,
+              s: "Mathematics",
+              t: "Identifying coins and notes; simple transactions",
+              f: "p1-t1-w7-mathematics.html",
+            },
+            {
+              c: 1,
+              w: 7,
+              s: "Nigerian History",
+              t: "Nigerian heroes and heroines",
+              f: "p1-t1-w7-nigerian-history.html",
+            },
+            {
+              c: 1,
+              w: 7,
+              s: "Physical and Health Education",
+              t: "Importance of personal hygiene",
+              f: "p1-t1-w7-phe.html",
+            },
+            {
+              c: 1,
+              w: 7,
+              s: "Social and Citizenship Studies",
+              t: "Understanding rights and responsibilities",
+              f: "p1-t1-w7-social-studies.html",
+            },
+            {
+              c: 1,
+              w: 7,
+              s: "Yoruba",
+              t: "Yoruba songs and their meanings",
+              f: "p1-t1-w7-yoruba.html",
+            },
+            {
+              c: 1,
+              w: 8,
+              s: "Basic Science",
+              t: "Animal habitats",
+              f: "p1-t1-w8-basic-science.html",
+            },
+            {
+              c: 1,
+              w: 8,
+              s: "Cultural and Creative Arts",
+              t: "Art from recycled materials",
+              f: "p1-t1-w8-creative-arts.html",
+            },
+            {
+              c: 1,
+              w: 8,
+              s: "Christian Religious Studies",
+              t: "Jesus heals the sick",
+              f: "p1-t1-w8-crs.html",
+            },
+            {
+              c: 1,
+              w: 8,
+              s: "English Studies",
+              t: "Reading comprehension exercises",
+              f: "p1-t1-w8-english.html",
+            },
+            {
+              c: 1,
+              w: 8,
+              s: "Mathematics",
+              t: "Simple word problems",
+              f: "p1-t1-w8-mathematics.html",
+            },
+            {
+              c: 1,
+              w: 8,
+              s: "Nigerian History",
+              t: "Traditional Nigerian architecture",
+              f: "p1-t1-w8-nigerian-history.html",
+            },
+            {
+              c: 1,
+              w: 8,
+              s: "Physical and Health Education",
+              t: "Teamwork and cooperation",
+              f: "p1-t1-w8-phe.html",
+            },
+            {
+              c: 1,
+              w: 8,
+              s: "Social and Citizenship Studies",
+              t: "Respecting others",
+              f: "p1-t1-w8-social-studies.html",
+            },
+            { c: 1, w: 8, s: "Yoruba", t: "Family members in Yoruba", f: "p1-t1-w8-yoruba.html" },
+            {
+              c: 1,
+              w: 9,
+              s: "Basic Science",
+              t: "Transportation and its impact on the environment",
+              f: "p1-t1-w9-basic-science.html",
+            },
+            {
+              c: 1,
+              w: 9,
+              s: "Cultural and Creative Arts",
+              t: "Making models of vehicles",
+              f: "p1-t1-w9-creative-arts.html",
+            },
+            {
+              c: 1,
+              w: 9,
+              s: "Christian Religious Studies",
+              t: "Parable of the lost sheep",
+              f: "p1-t1-w9-crs.html",
+            },
+            {
+              c: 1,
+              w: 9,
+              s: "English Studies",
+              t: "Writing a letter to a friend",
+              f: "p1-t1-w9-english.html",
+            },
+            {
+              c: 1,
+              w: 9,
+              s: "Mathematics",
+              t: "Distance and direction",
+              f: "p1-t1-w9-mathematics.html",
+            },
+            {
+              c: 1,
+              w: 9,
+              s: "Nigerian History",
+              t: "Development of transportation in Nigeria",
+              f: "p1-t1-w9-nigerian-history.html",
+            },
+            {
+              c: 1,
+              w: 9,
+              s: "Physical and Health Education",
+              t: "Road safety rules",
+              f: "p1-t1-w9-phe.html",
+            },
+            {
+              c: 1,
+              w: 9,
+              s: "Social and Citizenship Studies",
+              t: "Community development",
+              f: "p1-t1-w9-social-studies.html",
+            },
+            {
+              c: 1,
+              w: 9,
+              s: "Yoruba",
+              t: "Modes of transportation in Yoruba",
+              f: "p1-t1-w9-yoruba.html",
+            },
+            {
+              c: 2,
+              w: 1,
+              s: "Basic Science",
+              t: "Living and non-living things",
+              f: "p2-t1-w1-basic-science.html",
+            },
+            {
+              c: 2,
+              w: 1,
+              s: "Cultural and Creative Arts",
+              t: "Introduction to drawing shapes",
+              f: "p2-t1-w1-creative-arts.html",
+            },
+            {
+              c: 2,
+              w: 1,
+              s: "Christian Religious Studies",
+              t: "Creation story; God as the Creator",
+              f: "p2-t1-w1-crs.html",
+            },
+            {
+              c: 2,
+              w: 1,
+              s: "English Studies",
+              t: "Letters A–E: recognition and pronunciation",
+              f: "p2-t1-w1-english.html",
+            },
+            {
+              c: 2,
+              w: 1,
+              s: "Mathematics",
+              t: "Counting objects 1–10; number recognition",
+              f: "p2-t1-w1-mathematics.html",
+            },
+            {
+              c: 2,
+              w: 1,
+              s: "Nigerian History",
+              t: "Introduction to Nigerian culture and traditions",
+              f: "p2-t1-w1-nigerian-history.html",
+            },
+            {
+              c: 2,
+              w: 1,
+              s: "Physical and Health Education",
+              t: "Basic hygiene practices",
+              f: "p2-t1-w1-phe.html",
+            },
+            {
+              c: 2,
+              w: 1,
+              s: "Social and Citizenship Studies",
+              t: "Understanding self and family roles",
+              f: "p2-t1-w1-social-studies.html",
+            },
+            {
+              c: 2,
+              w: 1,
+              s: "Yoruba",
+              t: "Greetings and self-introduction phrases",
+              f: "p2-t1-w1-yoruba.html",
+            },
+            {
+              c: 2,
+              w: 10,
+              s: "Basic Science",
+              t: "Revision of topics; assessment",
+              f: "p2-t1-w10-basic-science.html",
+            },
+            {
+              c: 2,
+              w: 10,
+              s: "Cultural and Creative Arts",
+              t: "Review of art and craft activities",
+              f: "p2-t1-w10-creative-arts.html",
+            },
+            {
+              c: 2,
+              w: 10,
+              s: "Christian Religious Studies",
+              t: "Review of Bible stories",
+              f: "p2-t1-w10-crs.html",
+            },
+            {
+              c: 2,
+              w: 10,
+              s: "English Studies",
+              t: "Review of letters A–Z, reading and writing",
+              f: "p2-t1-w10-english.html",
+            },
+            {
+              c: 2,
+              w: 10,
+              s: "Mathematics",
+              t: "Revision of maths topics and assessment",
+              f: "p2-t1-w10-mathematics.html",
+            },
+            {
+              c: 2,
+              w: 10,
+              s: "Nigerian History",
+              t: "Review of historical topics",
+              f: "p2-t1-w10-nigerian-history.html",
+            },
+            {
+              c: 2,
+              w: 10,
+              s: "Physical and Health Education",
+              t: "Review of health practices",
+              f: "p2-t1-w10-phe.html",
+            },
+            {
+              c: 2,
+              w: 10,
+              s: "Social and Citizenship Studies",
+              t: "Review of civic responsibilities",
+              f: "p2-t1-w10-social-studies.html",
+            },
+            {
+              c: 2,
+              w: 10,
+              s: "Yoruba",
+              t: "Review of Yoruba vocabulary and phrases",
+              f: "p2-t1-w10-yoruba.html",
+            },
+            {
+              c: 2,
+              w: 2,
+              s: "Basic Science",
+              t: "Parts of a plant",
+              f: "p2-t1-w2-basic-science.html",
+            },
+            {
+              c: 2,
+              w: 2,
+              s: "Cultural and Creative Arts",
+              t: "Colouring and identifying shapes",
+              f: "p2-t1-w2-creative-arts.html",
+            },
+            {
+              c: 2,
+              w: 2,
+              s: "Christian Religious Studies",
+              t: "Adam and Eve; the first humans",
+              f: "p2-t1-w2-crs.html",
+            },
+            {
+              c: 2,
+              w: 2,
+              s: "English Studies",
+              t: "Letters F–J: recognition and pronunciation",
+              f: "p2-t1-w2-english.html",
+            },
+            {
+              c: 2,
+              w: 2,
+              s: "Mathematics",
+              t: "Counting objects 11–20; number recognition",
+              f: "p2-t1-w2-mathematics.html",
+            },
+            {
+              c: 2,
+              w: 2,
+              s: "Nigerian History",
+              t: "Traditional Nigerian attire",
+              f: "p2-t1-w2-nigerian-history.html",
+            },
+            {
+              c: 2,
+              w: 2,
+              s: "Physical and Health Education",
+              t: "Importance of hand washing",
+              f: "p2-t1-w2-phe.html",
+            },
+            {
+              c: 2,
+              w: 2,
+              s: "Social and Citizenship Studies",
+              t: "Roles of community helpers",
+              f: "p2-t1-w2-social-studies.html",
+            },
+            { c: 2, w: 2, s: "Yoruba", t: "Numbers 1–20 in Yoruba", f: "p2-t1-w2-yoruba.html" },
+            {
+              c: 2,
+              w: 3,
+              s: "Basic Science",
+              t: "Uses of water",
+              f: "p2-t1-w3-basic-science.html",
+            },
+            {
+              c: 2,
+              w: 3,
+              s: "Cultural and Creative Arts",
+              t: "Introduction to music and rhythm",
+              f: "p2-t1-w3-creative-arts.html",
+            },
+            {
+              c: 2,
+              w: 3,
+              s: "Christian Religious Studies",
+              t: "Noah's Ark; God's promise",
+              f: "p2-t1-w3-crs.html",
+            },
+            {
+              c: 2,
+              w: 3,
+              s: "English Studies",
+              t: "Letters K–O: recognition and pronunciation",
+              f: "p2-t1-w3-english.html",
+            },
+            {
+              c: 2,
+              w: 3,
+              s: "Mathematics",
+              t: "Simple addition using objects",
+              f: "p2-t1-w3-mathematics.html",
+            },
+            {
+              c: 2,
+              w: 3,
+              s: "Nigerian History",
+              t: "Traditional Nigerian food",
+              f: "p2-t1-w3-nigerian-history.html",
+            },
+            {
+              c: 2,
+              w: 3,
+              s: "Physical and Health Education",
+              t: "Importance of exercise",
+              f: "p2-t1-w3-phe.html",
+            },
+            {
+              c: 2,
+              w: 3,
+              s: "Social and Citizenship Studies",
+              t: "Understanding rules and regulations",
+              f: "p2-t1-w3-social-studies.html",
+            },
+            { c: 2, w: 3, s: "Yoruba", t: "Days of the week in Yoruba", f: "p2-t1-w3-yoruba.html" },
+            {
+              c: 2,
+              w: 4,
+              s: "Basic Science",
+              t: "Parts of the human body",
+              f: "p2-t1-w4-basic-science.html",
+            },
+            {
+              c: 2,
+              w: 4,
+              s: "Cultural and Creative Arts",
+              t: "Introduction to dance and movement",
+              f: "p2-t1-w4-creative-arts.html",
+            },
+            {
+              c: 2,
+              w: 4,
+              s: "Christian Religious Studies",
+              t: "Abraham's faith and obedience",
+              f: "p2-t1-w4-crs.html",
+            },
+            {
+              c: 2,
+              w: 4,
+              s: "English Studies",
+              t: "Letters P–T: recognition and pronunciation",
+              f: "p2-t1-w4-english.html",
+            },
+            {
+              c: 2,
+              w: 4,
+              s: "Mathematics",
+              t: "Simple subtraction using objects",
+              f: "p2-t1-w4-mathematics.html",
+            },
+            {
+              c: 2,
+              w: 4,
+              s: "Nigerian History",
+              t: "Traditional Nigerian music",
+              f: "p2-t1-w4-nigerian-history.html",
+            },
+            {
+              c: 2,
+              w: 4,
+              s: "Physical and Health Education",
+              t: "Importance of sleep",
+              f: "p2-t1-w4-phe.html",
+            },
+            {
+              c: 2,
+              w: 4,
+              s: "Social and Citizenship Studies",
+              t: "Understanding good manners",
+              f: "p2-t1-w4-social-studies.html",
+            },
+            {
+              c: 2,
+              w: 4,
+              s: "Yoruba",
+              t: "Months of the year in Yoruba",
+              f: "p2-t1-w4-yoruba.html",
+            },
+            {
+              c: 2,
+              w: 5,
+              s: "Basic Science",
+              t: "Different types of weather",
+              f: "p2-t1-w5-basic-science.html",
+            },
+            {
+              c: 2,
+              w: 5,
+              s: "Cultural and Creative Arts",
+              t: "Creating patterns with colours",
+              f: "p2-t1-w5-creative-arts.html",
+            },
+            {
+              c: 2,
+              w: 5,
+              s: "Christian Religious Studies",
+              t: "Moses and the Ten Commandments",
+              f: "p2-t1-w5-crs.html",
+            },
+            {
+              c: 2,
+              w: 5,
+              s: "English Studies",
+              t: "Letters U–Z: recognition and pronunciation",
+              f: "p2-t1-w5-english.html",
+            },
+            {
+              c: 2,
+              w: 5,
+              s: "Mathematics",
+              t: "Identifying and drawing shapes",
+              f: "p2-t1-w5-mathematics.html",
+            },
+            {
+              c: 2,
+              w: 5,
+              s: "Nigerian History",
+              t: "Traditional Nigerian festivals",
+              f: "p2-t1-w5-nigerian-history.html",
+            },
+            {
+              c: 2,
+              w: 5,
+              s: "Physical and Health Education",
+              t: "Importance of nutrition",
+              f: "p2-t1-w5-phe.html",
+            },
+            {
+              c: 2,
+              w: 5,
+              s: "Social and Citizenship Studies",
+              t: "Understanding community roles",
+              f: "p2-t1-w5-social-studies.html",
+            },
+            {
+              c: 2,
+              w: 5,
+              s: "Yoruba",
+              t: "Common phrases and expressions",
+              f: "p2-t1-w5-yoruba.html",
+            },
+            {
+              c: 2,
+              w: 6,
+              s: "Basic Science",
+              t: "Seasons and changes in weather",
+              f: "p2-t1-w6-basic-science.html",
+            },
+            {
+              c: 2,
+              w: 6,
+              s: "Cultural and Creative Arts",
+              t: "Making simple crafts",
+              f: "p2-t1-w6-creative-arts.html",
+            },
+            {
+              c: 2,
+              w: 6,
+              s: "Christian Religious Studies",
+              t: "Birth of Jesus Christ",
+              f: "p2-t1-w6-crs.html",
+            },
+            {
+              c: 2,
+              w: 6,
+              s: "English Studies",
+              t: "Constructing simple sentences",
+              f: "p2-t1-w6-english.html",
+            },
+            {
+              c: 2,
+              w: 6,
+              s: "Mathematics",
+              t: "Understanding time (hours and minutes)",
+              f: "p2-t1-w6-mathematics.html",
+            },
+            {
+              c: 2,
+              w: 6,
+              s: "Nigerian History",
+              t: "Historical landmarks in Nigeria",
+              f: "p2-t1-w6-nigerian-history.html",
+            },
+            {
+              c: 2,
+              w: 6,
+              s: "Physical and Health Education",
+              t: "Safety rules at home and school",
+              f: "p2-t1-w6-phe.html",
+            },
+            {
+              c: 2,
+              w: 6,
+              s: "Social and Citizenship Studies",
+              t: "Respecting others",
+              f: "p2-t1-w6-social-studies.html",
+            },
+            {
+              c: 2,
+              w: 6,
+              s: "Yoruba",
+              t: "Yoruba proverbs and meanings",
+              f: "p2-t1-w6-yoruba.html",
+            },
+            {
+              c: 2,
+              w: 7,
+              s: "Basic Science",
+              t: "Recycling and waste management",
+              f: "p2-t1-w7-basic-science.html",
+            },
+            {
+              c: 2,
+              w: 7,
+              s: "Cultural and Creative Arts",
+              t: "Performing simple plays",
+              f: "p2-t1-w7-creative-arts.html",
+            },
+            {
+              c: 2,
+              w: 7,
+              s: "Christian Religious Studies",
+              t: "The Good Samaritan",
+              f: "p2-t1-w7-crs.html",
+            },
+            {
+              c: 2,
+              w: 7,
+              s: "English Studies",
+              t: "Writing short paragraphs",
+              f: "p2-t1-w7-english.html",
+            },
+            {
+              c: 2,
+              w: 7,
+              s: "Mathematics",
+              t: "Identifying coins and notes; simple transactions",
+              f: "p2-t1-w7-mathematics.html",
+            },
+            {
+              c: 2,
+              w: 7,
+              s: "Nigerian History",
+              t: "Nigerian heroes and heroines",
+              f: "p2-t1-w7-nigerian-history.html",
+            },
+            {
+              c: 2,
+              w: 7,
+              s: "Physical and Health Education",
+              t: "Importance of personal hygiene",
+              f: "p2-t1-w7-phe.html",
+            },
+            {
+              c: 2,
+              w: 7,
+              s: "Social and Citizenship Studies",
+              t: "Understanding rights and responsibilities",
+              f: "p2-t1-w7-social-studies.html",
+            },
+            {
+              c: 2,
+              w: 7,
+              s: "Yoruba",
+              t: "Yoruba songs and their meanings",
+              f: "p2-t1-w7-yoruba.html",
+            },
+            {
+              c: 2,
+              w: 8,
+              s: "Basic Science",
+              t: "Animal habitats",
+              f: "p2-t1-w8-basic-science.html",
+            },
+            {
+              c: 2,
+              w: 8,
+              s: "Cultural and Creative Arts",
+              t: "Art from recycled materials",
+              f: "p2-t1-w8-creative-arts.html",
+            },
+            {
+              c: 2,
+              w: 8,
+              s: "Christian Religious Studies",
+              t: "Jesus heals the sick",
+              f: "p2-t1-w8-crs.html",
+            },
+            {
+              c: 2,
+              w: 8,
+              s: "English Studies",
+              t: "Reading comprehension exercises",
+              f: "p2-t1-w8-english.html",
+            },
+            {
+              c: 2,
+              w: 8,
+              s: "Mathematics",
+              t: "Simple word problems",
+              f: "p2-t1-w8-mathematics.html",
+            },
+            {
+              c: 2,
+              w: 8,
+              s: "Nigerian History",
+              t: "Traditional Nigerian architecture",
+              f: "p2-t1-w8-nigerian-history.html",
+            },
+            {
+              c: 2,
+              w: 8,
+              s: "Physical and Health Education",
+              t: "Teamwork and cooperation",
+              f: "p2-t1-w8-phe.html",
+            },
+            {
+              c: 2,
+              w: 8,
+              s: "Social and Citizenship Studies",
+              t: "Respecting others",
+              f: "p2-t1-w8-social-studies.html",
+            },
+            { c: 2, w: 8, s: "Yoruba", t: "Family members in Yoruba", f: "p2-t1-w8-yoruba.html" },
+            {
+              c: 2,
+              w: 9,
+              s: "Basic Science",
+              t: "Transportation and its impact on the environment",
+              f: "p2-t1-w9-basic-science.html",
+            },
+            {
+              c: 2,
+              w: 9,
+              s: "Cultural and Creative Arts",
+              t: "Making models of vehicles",
+              f: "p2-t1-w9-creative-arts.html",
+            },
+            {
+              c: 2,
+              w: 9,
+              s: "Christian Religious Studies",
+              t: "Parable of the lost sheep",
+              f: "p2-t1-w9-crs.html",
+            },
+            {
+              c: 2,
+              w: 9,
+              s: "English Studies",
+              t: "Writing a letter to a friend",
+              f: "p2-t1-w9-english.html",
+            },
+            {
+              c: 2,
+              w: 9,
+              s: "Mathematics",
+              t: "Distance and direction",
+              f: "p2-t1-w9-mathematics.html",
+            },
+            {
+              c: 2,
+              w: 9,
+              s: "Nigerian History",
+              t: "Development of transportation in Nigeria",
+              f: "p2-t1-w9-nigerian-history.html",
+            },
+            {
+              c: 2,
+              w: 9,
+              s: "Physical and Health Education",
+              t: "Road safety rules",
+              f: "p2-t1-w9-phe.html",
+            },
+            {
+              c: 2,
+              w: 9,
+              s: "Social and Citizenship Studies",
+              t: "Community development",
+              f: "p2-t1-w9-social-studies.html",
+            },
+            {
+              c: 2,
+              w: 9,
+              s: "Yoruba",
+              t: "Modes of transportation in Yoruba",
+              f: "p2-t1-w9-yoruba.html",
+            },
+            {
+              c: 3,
+              w: 1,
+              s: "Basic Science",
+              t: "Living and non-living things",
+              f: "p3-t1-w1-basic-science.html",
+            },
+            {
+              c: 3,
+              w: 1,
+              s: "Cultural and Creative Arts",
+              t: "Introduction to drawing shapes",
+              f: "p3-t1-w1-creative-arts.html",
+            },
+            {
+              c: 3,
+              w: 1,
+              s: "Christian Religious Studies",
+              t: "Creation story; God as the Creator",
+              f: "p3-t1-w1-crs.html",
+            },
+            {
+              c: 3,
+              w: 1,
+              s: "English Studies",
+              t: "Letters A–E; recognition, pronunciation and forming simple words",
+              f: "p3-t1-w1-english.html",
+            },
+            {
+              c: 3,
+              w: 1,
+              s: "Mathematics",
+              t: "Counting objects 1–50; number recognition and writing",
+              f: "p3-t1-w1-mathematics.html",
+            },
+            {
+              c: 3,
+              w: 1,
+              s: "Nigerian History",
+              t: "Introduction to Nigerian culture and traditions",
+              f: "p3-t1-w1-nigerian-history.html",
+            },
+            {
+              c: 3,
+              w: 1,
+              s: "Physical and Health Education",
+              t: "Basic hygiene practices",
+              f: "p3-t1-w1-phe.html",
+            },
+            {
+              c: 3,
+              w: 1,
+              s: "Social and Citizenship Studies",
+              t: "Understanding self and family roles",
+              f: "p3-t1-w1-social-studies.html",
+            },
+            {
+              c: 3,
+              w: 1,
+              s: "Yoruba",
+              t: "Greetings and self-introduction phrases",
+              f: "p3-t1-w1-yoruba.html",
+            },
+            {
+              c: 3,
+              w: 10,
+              s: "Basic Science",
+              t: "Revision of topics; assessment",
+              f: "p3-t1-w10-basic-science.html",
+            },
+            {
+              c: 3,
+              w: 10,
+              s: "Cultural and Creative Arts",
+              t: "Review of art and craft activities",
+              f: "p3-t1-w10-creative-arts.html",
+            },
+            {
+              c: 3,
+              w: 10,
+              s: "Christian Religious Studies",
+              t: "Review of Bible stories",
+              f: "p3-t1-w10-crs.html",
+            },
+            {
+              c: 3,
+              w: 10,
+              s: "English Studies",
+              t: "Review of letters A–Z, reading and writing",
+              f: "p3-t1-w10-english.html",
+            },
+            {
+              c: 3,
+              w: 10,
+              s: "Mathematics",
+              t: "Revision of topics covered; assessment exercises",
+              f: "p3-t1-w10-mathematics.html",
+            },
+            {
+              c: 3,
+              w: 10,
+              s: "Nigerian History",
+              t: "Review of historical topics",
+              f: "p3-t1-w10-nigerian-history.html",
+            },
+            {
+              c: 3,
+              w: 10,
+              s: "Physical and Health Education",
+              t: "Review of health practices",
+              f: "p3-t1-w10-phe.html",
+            },
+            {
+              c: 3,
+              w: 10,
+              s: "Social and Citizenship Studies",
+              t: "Review of civic responsibilities",
+              f: "p3-t1-w10-social-studies.html",
+            },
+            {
+              c: 3,
+              w: 10,
+              s: "Yoruba",
+              t: "Review of Yoruba vocabulary and phrases",
+              f: "p3-t1-w10-yoruba.html",
+            },
+            {
+              c: 3,
+              w: 2,
+              s: "Basic Science",
+              t: "Parts of a plant and their functions",
+              f: "p3-t1-w2-basic-science.html",
+            },
+            {
+              c: 3,
+              w: 2,
+              s: "Cultural and Creative Arts",
+              t: "Colouring and identifying shapes",
+              f: "p3-t1-w2-creative-arts.html",
+            },
+            {
+              c: 3,
+              w: 2,
+              s: "Christian Religious Studies",
+              t: "Adam and Eve; the first humans",
+              f: "p3-t1-w2-crs.html",
+            },
+            {
+              c: 3,
+              w: 2,
+              s: "English Studies",
+              t: "Letters F–J; reading simple words and constructing simple sentences",
+              f: "p3-t1-w2-english.html",
+            },
+            {
+              c: 3,
+              w: 2,
+              s: "Mathematics",
+              t: "Counting 51–100; understanding place value",
+              f: "p3-t1-w2-mathematics.html",
+            },
+            {
+              c: 3,
+              w: 2,
+              s: "Nigerian History",
+              t: "Traditional Nigerian attire",
+              f: "p3-t1-w2-nigerian-history.html",
+            },
+            {
+              c: 3,
+              w: 2,
+              s: "Physical and Health Education",
+              t: "Importance of hand washing",
+              f: "p3-t1-w2-phe.html",
+            },
+            {
+              c: 3,
+              w: 2,
+              s: "Social and Citizenship Studies",
+              t: "Roles of community helpers",
+              f: "p3-t1-w2-social-studies.html",
+            },
+            {
+              c: 3,
+              w: 2,
+              s: "Yoruba",
+              t: "Numbers 1–50 in Yoruba; simple counting exercises",
+              f: "p3-t1-w2-yoruba.html",
+            },
+            {
+              c: 3,
+              w: 3,
+              s: "Basic Science",
+              t: "Uses of water",
+              f: "p3-t1-w3-basic-science.html",
+            },
+            {
+              c: 3,
+              w: 3,
+              s: "Cultural and Creative Arts",
+              t: "Introduction to music and rhythm",
+              f: "p3-t1-w3-creative-arts.html",
+            },
+            {
+              c: 3,
+              w: 3,
+              s: "Christian Religious Studies",
+              t: "Noah's Ark; God's promise",
+              f: "p3-t1-w3-crs.html",
+            },
+            {
+              c: 3,
+              w: 3,
+              s: "English Studies",
+              t: "Letters K–O; reading short sentences and comprehension exercises",
+              f: "p3-t1-w3-english.html",
+            },
+            {
+              c: 3,
+              w: 3,
+              s: "Mathematics",
+              t: "Addition of numbers 1–50 using objects and pictures",
+              f: "p3-t1-w3-mathematics.html",
+            },
+            {
+              c: 3,
+              w: 3,
+              s: "Nigerian History",
+              t: "Traditional Nigerian food",
+              f: "p3-t1-w3-nigerian-history.html",
+            },
+            {
+              c: 3,
+              w: 3,
+              s: "Physical and Health Education",
+              t: "Importance of exercise",
+              f: "p3-t1-w3-phe.html",
+            },
+            {
+              c: 3,
+              w: 3,
+              s: "Social and Citizenship Studies",
+              t: "Understanding rules and regulations",
+              f: "p3-t1-w3-social-studies.html",
+            },
+            { c: 3, w: 3, s: "Yoruba", t: "Days of the week in Yoruba", f: "p3-t1-w3-yoruba.html" },
+            {
+              c: 3,
+              w: 4,
+              s: "Basic Science",
+              t: "Parts of the human body and their functions",
+              f: "p3-t1-w4-basic-science.html",
+            },
+            {
+              c: 3,
+              w: 4,
+              s: "Cultural and Creative Arts",
+              t: "Introduction to dance and movement",
+              f: "p3-t1-w4-creative-arts.html",
+            },
+            {
+              c: 3,
+              w: 4,
+              s: "Christian Religious Studies",
+              t: "Abraham's faith and obedience",
+              f: "p3-t1-w4-crs.html",
+            },
+            {
+              c: 3,
+              w: 4,
+              s: "English Studies",
+              t: "Letters P–T; constructing simple sentences and reading comprehension",
+              f: "p3-t1-w4-english.html",
+            },
+            {
+              c: 3,
+              w: 4,
+              s: "Mathematics",
+              t: "Subtraction of numbers 1–50; practical exercises using objects",
+              f: "p3-t1-w4-mathematics.html",
+            },
+            {
+              c: 3,
+              w: 4,
+              s: "Nigerian History",
+              t: "Traditional Nigerian music",
+              f: "p3-t1-w4-nigerian-history.html",
+            },
+            {
+              c: 3,
+              w: 4,
+              s: "Physical and Health Education",
+              t: "Importance of sleep",
+              f: "p3-t1-w4-phe.html",
+            },
+            {
+              c: 3,
+              w: 4,
+              s: "Social and Citizenship Studies",
+              t: "Understanding good manners",
+              f: "p3-t1-w4-social-studies.html",
+            },
+            {
+              c: 3,
+              w: 4,
+              s: "Yoruba",
+              t: "Months of the year in Yoruba",
+              f: "p3-t1-w4-yoruba.html",
+            },
+            {
+              c: 3,
+              w: 5,
+              s: "Basic Science",
+              t: "Different types of weather",
+              f: "p3-t1-w5-basic-science.html",
+            },
+            {
+              c: 3,
+              w: 5,
+              s: "Cultural and Creative Arts",
+              t: "Creating patterns with colours",
+              f: "p3-t1-w5-creative-arts.html",
+            },
+            {
+              c: 3,
+              w: 5,
+              s: "Christian Religious Studies",
+              t: "Moses and the Ten Commandments",
+              f: "p3-t1-w5-crs.html",
+            },
+            {
+              c: 3,
+              w: 5,
+              s: "English Studies",
+              t: "Letters U–Z; reading and writing simple sentences",
+              f: "p3-t1-w5-english.html",
+            },
+            {
+              c: 3,
+              w: 5,
+              s: "Mathematics",
+              t: "Identifying and drawing 2D and 3D shapes; understanding patterns",
+              f: "p3-t1-w5-mathematics.html",
+            },
+            {
+              c: 3,
+              w: 5,
+              s: "Nigerian History",
+              t: "Traditional Nigerian festivals",
+              f: "p3-t1-w5-nigerian-history.html",
+            },
+            {
+              c: 3,
+              w: 5,
+              s: "Physical and Health Education",
+              t: "Importance of nutrition",
+              f: "p3-t1-w5-phe.html",
+            },
+            {
+              c: 3,
+              w: 5,
+              s: "Social and Citizenship Studies",
+              t: "Understanding community roles",
+              f: "p3-t1-w5-social-studies.html",
+            },
+            {
+              c: 3,
+              w: 5,
+              s: "Yoruba",
+              t: "Common phrases and expressions",
+              f: "p3-t1-w5-yoruba.html",
+            },
+            {
+              c: 3,
+              w: 6,
+              s: "Basic Science",
+              t: "Seasons and changes in weather",
+              f: "p3-t1-w6-basic-science.html",
+            },
+            {
+              c: 3,
+              w: 6,
+              s: "Cultural and Creative Arts",
+              t: "Making simple crafts related to seasons",
+              f: "p3-t1-w6-creative-arts.html",
+            },
+            {
+              c: 3,
+              w: 6,
+              s: "Christian Religious Studies",
+              t: "Birth of Jesus Christ",
+              f: "p3-t1-w6-crs.html",
+            },
+            {
+              c: 3,
+              w: 6,
+              s: "English Studies",
+              t: "Writing short paragraphs",
+              f: "p3-t1-w6-english.html",
+            },
+            {
+              c: 3,
+              w: 6,
+              s: "Mathematics",
+              t: "Understanding time (hours, half-hours and quarter-hours)",
+              f: "p3-t1-w6-mathematics.html",
+            },
+            {
+              c: 3,
+              w: 6,
+              s: "Nigerian History",
+              t: "Historical landmarks in Nigeria",
+              f: "p3-t1-w6-nigerian-history.html",
+            },
+            {
+              c: 3,
+              w: 6,
+              s: "Physical and Health Education",
+              t: "Safety rules at home and school",
+              f: "p3-t1-w6-phe.html",
+            },
+            {
+              c: 3,
+              w: 6,
+              s: "Social and Citizenship Studies",
+              t: "Importance of cleanliness",
+              f: "p3-t1-w6-social-studies.html",
+            },
+            {
+              c: 3,
+              w: 6,
+              s: "Yoruba",
+              t: "Yoruba proverbs and meanings",
+              f: "p3-t1-w6-yoruba.html",
+            },
+            {
+              c: 3,
+              w: 7,
+              s: "Basic Science",
+              t: "Recycling and waste management",
+              f: "p3-t1-w7-basic-science.html",
+            },
+            {
+              c: 3,
+              w: 7,
+              s: "Cultural and Creative Arts",
+              t: "Performing simple plays",
+              f: "p3-t1-w7-creative-arts.html",
+            },
+            {
+              c: 3,
+              w: 7,
+              s: "Christian Religious Studies",
+              t: "The Good Samaritan",
+              f: "p3-t1-w7-crs.html",
+            },
+            {
+              c: 3,
+              w: 7,
+              s: "English Studies",
+              t: "Reading comprehension exercises",
+              f: "p3-t1-w7-english.html",
+            },
+            {
+              c: 3,
+              w: 7,
+              s: "Mathematics",
+              t: "Identifying coins and notes; simple transactions",
+              f: "p3-t1-w7-mathematics.html",
+            },
+            {
+              c: 3,
+              w: 7,
+              s: "Nigerian History",
+              t: "Nigerian heroes and heroines",
+              f: "p3-t1-w7-nigerian-history.html",
+            },
+            {
+              c: 3,
+              w: 7,
+              s: "Physical and Health Education",
+              t: "Importance of personal hygiene",
+              f: "p3-t1-w7-phe.html",
+            },
+            {
+              c: 3,
+              w: 7,
+              s: "Social and Citizenship Studies",
+              t: "Understanding rights and responsibilities",
+              f: "p3-t1-w7-social-studies.html",
+            },
+            {
+              c: 3,
+              w: 7,
+              s: "Yoruba",
+              t: "Yoruba songs and their meanings",
+              f: "p3-t1-w7-yoruba.html",
+            },
+            {
+              c: 3,
+              w: 8,
+              s: "Basic Science",
+              t: "Animal habitats",
+              f: "p3-t1-w8-basic-science.html",
+            },
+            {
+              c: 3,
+              w: 8,
+              s: "Cultural and Creative Arts",
+              t: "Art from recycled materials",
+              f: "p3-t1-w8-creative-arts.html",
+            },
+            {
+              c: 3,
+              w: 8,
+              s: "Christian Religious Studies",
+              t: "Jesus heals the sick",
+              f: "p3-t1-w8-crs.html",
+            },
+            {
+              c: 3,
+              w: 8,
+              s: "English Studies",
+              t: "Writing a letter to a friend",
+              f: "p3-t1-w8-english.html",
+            },
+            {
+              c: 3,
+              w: 8,
+              s: "Mathematics",
+              t: "Simple word problems",
+              f: "p3-t1-w8-mathematics.html",
+            },
+            {
+              c: 3,
+              w: 8,
+              s: "Nigerian History",
+              t: "Traditional Nigerian architecture",
+              f: "p3-t1-w8-nigerian-history.html",
+            },
+            {
+              c: 3,
+              w: 8,
+              s: "Physical and Health Education",
+              t: "Teamwork and cooperation",
+              f: "p3-t1-w8-phe.html",
+            },
+            {
+              c: 3,
+              w: 8,
+              s: "Social and Citizenship Studies",
+              t: "Respecting others and resolving conflicts",
+              f: "p3-t1-w8-social-studies.html",
+            },
+            { c: 3, w: 8, s: "Yoruba", t: "Family members in Yoruba", f: "p3-t1-w8-yoruba.html" },
+            {
+              c: 3,
+              w: 9,
+              s: "Basic Science",
+              t: "Transportation and its impact on the environment",
+              f: "p3-t1-w9-basic-science.html",
+            },
+            {
+              c: 3,
+              w: 9,
+              s: "Cultural and Creative Arts",
+              t: "Making models of vehicles",
+              f: "p3-t1-w9-creative-arts.html",
+            },
+            {
+              c: 3,
+              w: 9,
+              s: "Christian Religious Studies",
+              t: "Parable of the lost sheep",
+              f: "p3-t1-w9-crs.html",
+            },
+            {
+              c: 3,
+              w: 9,
+              s: "English Studies",
+              t: "Writing a letter to a friend",
+              f: "p3-t1-w9-english.html",
+            },
+            {
+              c: 3,
+              w: 9,
+              s: "Mathematics",
+              t: "Understanding distance and direction; simple mapping",
+              f: "p3-t1-w9-mathematics.html",
+            },
+            {
+              c: 3,
+              w: 9,
+              s: "Nigerian History",
+              t: "Development of transportation in Nigeria",
+              f: "p3-t1-w9-nigerian-history.html",
+            },
+            {
+              c: 3,
+              w: 9,
+              s: "Physical and Health Education",
+              t: "Road safety rules",
+              f: "p3-t1-w9-phe.html",
+            },
+            {
+              c: 3,
+              w: 9,
+              s: "Social and Citizenship Studies",
+              t: "Community development",
+              f: "p3-t1-w9-social-studies.html",
+            },
+            {
+              c: 3,
+              w: 9,
+              s: "Yoruba",
+              t: "Modes of transportation in Yoruba",
+              f: "p3-t1-w9-yoruba.html",
+            },
+            {
+              c: 4,
+              w: 1,
+              s: "Basic Science",
+              t: "Living and non-living things; simple experiments",
+              f: "p4-t1-w1-basic-science.html",
+            },
+            {
+              c: 4,
+              w: 1,
+              s: "Cultural and Creative Arts",
+              t: "Drawing basic shapes and colouring",
+              f: "p4-t1-w1-creative-arts.html",
+            },
+            {
+              c: 4,
+              w: 1,
+              s: "Christian Religious Studies",
+              t: "The creation story: God made the world",
+              f: "p4-t1-w1-crs.html",
+            },
+            {
+              c: 4,
+              w: 1,
+              s: "English Studies",
+              t: "Letters, reading and simple sentences",
+              f: "p4-t1-w1-english.html",
+            },
+            {
+              c: 4,
+              w: 1,
+              s: "Mathematics",
+              t: "Counting, number sequences and place value",
+              f: "p4-t1-w1-mathematics.html",
+            },
+            {
+              c: 4,
+              w: 1,
+              s: "Nigerian History",
+              t: "Nigerian states and traditional governance",
+              f: "p4-t1-w1-nigerian-history.html",
+            },
+            {
+              c: 4,
+              w: 1,
+              s: "Physical and Health Education",
+              t: "Personal hygiene and classroom exercises",
+              f: "p4-t1-w1-phe.html",
+            },
+            {
+              c: 4,
+              w: 1,
+              s: "Social and Citizenship Studies",
+              t: "Understanding self, family and community",
+              f: "p4-t1-w1-social-studies.html",
+            },
+            {
+              c: 4,
+              w: 1,
+              s: "Yoruba",
+              t: "Greetings, self-introduction and conversation",
+              f: "p4-t1-w1-yoruba.html",
+            },
+            {
+              c: 4,
+              w: 10,
+              s: "Basic Science",
+              t: "Revision of topics; practical assessment",
+              f: "p4-t1-w10-basic-science.html",
+            },
+            {
+              c: 4,
+              w: 10,
+              s: "Cultural and Creative Arts",
+              t: "Review of art, music, and craft activities",
+              f: "p4-t1-w10-creative-arts.html",
+            },
+            {
+              c: 4,
+              w: 10,
+              s: "Christian Religious Studies",
+              t: "Review of Bible stories and teachings",
+              f: "p4-t1-w10-crs.html",
+            },
+            {
+              c: 4,
+              w: 10,
+              s: "English Studies",
+              t: "Review letters A–Z, reading, comprehension, and writing exercises",
+              f: "p4-t1-w10-english.html",
+            },
+            {
+              c: 4,
+              w: 10,
+              s: "Mathematics",
+              t: "Revision of topics covered; assessment exercises",
+              f: "p4-t1-w10-mathematics.html",
+            },
+            {
+              c: 4,
+              w: 10,
+              s: "Nigerian History",
+              t: "Review of historical topics",
+              f: "p4-t1-w10-nigerian-history.html",
+            },
+            {
+              c: 4,
+              w: 10,
+              s: "Physical and Health Education",
+              t: "Review of health and safety practices",
+              f: "p4-t1-w10-phe.html",
+            },
+            {
+              c: 4,
+              w: 10,
+              s: "Social and Citizenship Studies",
+              t: "Review of civic responsibilities",
+              f: "p4-t1-w10-social-studies.html",
+            },
+            {
+              c: 4,
+              w: 10,
+              s: "Yoruba",
+              t: "Review of vocabulary, phrases, and proverbs",
+              f: "p4-t1-w10-yoruba.html",
+            },
+            {
+              c: 4,
+              w: 2,
+              s: "Basic Science",
+              t: "Plant parts and functions; types of plants",
+              f: "p4-t1-w2-basic-science.html",
+            },
+            {
+              c: 4,
+              w: 2,
+              s: "Cultural and Creative Arts",
+              t: "Simple drawing and pattern-making",
+              f: "p4-t1-w2-creative-arts.html",
+            },
+            {
+              c: 4,
+              w: 2,
+              s: "Christian Religious Studies",
+              t: "Adam and Eve; obedience and consequences",
+              f: "p4-t1-w2-crs.html",
+            },
+            {
+              c: 4,
+              w: 2,
+              s: "English Studies",
+              t: "Reading comprehension and vocabulary building",
+              f: "p4-t1-w2-english.html",
+            },
+            {
+              c: 4,
+              w: 2,
+              s: "Mathematics",
+              t: "Addition and subtraction within 1000",
+              f: "p4-t1-w2-mathematics.html",
+            },
+            {
+              c: 4,
+              w: 2,
+              s: "Nigerian History",
+              t: "Nigerian cultural practices and festivals",
+              f: "p4-t1-w2-nigerian-history.html",
+            },
+            {
+              c: 4,
+              w: 2,
+              s: "Physical and Health Education",
+              t: "Importance of exercise; stretching routines",
+              f: "p4-t1-w2-phe.html",
+            },
+            {
+              c: 4,
+              w: 2,
+              s: "Social and Citizenship Studies",
+              t: "Roles of community helpers",
+              f: "p4-t1-w2-social-studies.html",
+            },
+            {
+              c: 4,
+              w: 2,
+              s: "Yoruba",
+              t: "Numbers 1 to 100; counting exercises",
+              f: "p4-t1-w2-yoruba.html",
+            },
+            {
+              c: 4,
+              w: 3,
+              s: "Basic Science",
+              t: "Uses of water in daily life; simple experiments",
+              f: "p4-t1-w3-basic-science.html",
+            },
+            {
+              c: 4,
+              w: 3,
+              s: "Cultural and Creative Arts",
+              t: "Introduction to music and rhythm",
+              f: "p4-t1-w3-creative-arts.html",
+            },
+            {
+              c: 4,
+              w: 3,
+              s: "Christian Religious Studies",
+              t: "Noah's Ark; God's covenant with man",
+              f: "p4-t1-w3-crs.html",
+            },
+            {
+              c: 4,
+              w: 3,
+              s: "English Studies",
+              t: "Reading and writing short sentences; comprehension",
+              f: "p4-t1-w3-english.html",
+            },
+            {
+              c: 4,
+              w: 3,
+              s: "Mathematics",
+              t: "Addition with regrouping; word problems",
+              f: "p4-t1-w3-mathematics.html",
+            },
+            {
+              c: 4,
+              w: 3,
+              s: "Nigerian History",
+              t: "Early Nigerian kingdoms and leadership",
+              f: "p4-t1-w3-nigerian-history.html",
+            },
+            {
+              c: 4,
+              w: 3,
+              s: "Physical and Health Education",
+              t: "Health routines and hygiene rules",
+              f: "p4-t1-w3-phe.html",
+            },
+            {
+              c: 4,
+              w: 3,
+              s: "Social and Citizenship Studies",
+              t: "Importance of rules and laws in society",
+              f: "p4-t1-w3-social-studies.html",
+            },
+            {
+              c: 4,
+              w: 3,
+              s: "Yoruba",
+              t: "Days of the week; forming simple sentences",
+              f: "p4-t1-w3-yoruba.html",
+            },
+            {
+              c: 4,
+              w: 4,
+              s: "Basic Science",
+              t: "Human body parts and their functions",
+              f: "p4-t1-w4-basic-science.html",
+            },
+            {
+              c: 4,
+              w: 4,
+              s: "Cultural and Creative Arts",
+              t: "Basic dance and movement exercises",
+              f: "p4-t1-w4-creative-arts.html",
+            },
+            {
+              c: 4,
+              w: 4,
+              s: "Christian Religious Studies",
+              t: "Abraham's obedience; faith and trust in God",
+              f: "p4-t1-w4-crs.html",
+            },
+            {
+              c: 4,
+              w: 4,
+              s: "English Studies",
+              t: "Reading and writing simple paragraphs; comprehension",
+              f: "p4-t1-w4-english.html",
+            },
+            {
+              c: 4,
+              w: 4,
+              s: "Mathematics",
+              t: "Subtraction with regrouping; word problems",
+              f: "p4-t1-w4-mathematics.html",
+            },
+            {
+              c: 4,
+              w: 4,
+              s: "Nigerian History",
+              t: "Nigerian music and dance traditions",
+              f: "p4-t1-w4-nigerian-history.html",
+            },
+            {
+              c: 4,
+              w: 4,
+              s: "Physical and Health Education",
+              t: "Importance of sleep and rest",
+              f: "p4-t1-w4-phe.html",
+            },
+            {
+              c: 4,
+              w: 4,
+              s: "Social and Citizenship Studies",
+              t: "Good manners and respect for others",
+              f: "p4-t1-w4-social-studies.html",
+            },
+            {
+              c: 4,
+              w: 4,
+              s: "Yoruba",
+              t: "Months of the year; forming sentences with months",
+              f: "p4-t1-w4-yoruba.html",
+            },
+            {
+              c: 4,
+              w: 5,
+              s: "Basic Science",
+              t: "Weather and seasons; impact on living things",
+              f: "p4-t1-w5-basic-science.html",
+            },
+            {
+              c: 4,
+              w: 5,
+              s: "Cultural and Creative Arts",
+              t: "Making patterns and art designs",
+              f: "p4-t1-w5-creative-arts.html",
+            },
+            {
+              c: 4,
+              w: 5,
+              s: "Christian Religious Studies",
+              t: "Moses and the Ten Commandments",
+              f: "p4-t1-w5-crs.html",
+            },
+            {
+              c: 4,
+              w: 5,
+              s: "English Studies",
+              t: "Writing sentences using descriptive words",
+              f: "p4-t1-w5-english.html",
+            },
+            {
+              c: 4,
+              w: 5,
+              s: "Mathematics",
+              t: "2D and 3D shapes; patterns and symmetry",
+              f: "p4-t1-w5-mathematics.html",
+            },
+            {
+              c: 4,
+              w: 5,
+              s: "Nigerian History",
+              t: "Nigerian festivals and their cultural significance",
+              f: "p4-t1-w5-nigerian-history.html",
+            },
+            {
+              c: 4,
+              w: 5,
+              s: "Physical and Health Education",
+              t: "Balanced diet and nutrition",
+              f: "p4-t1-w5-phe.html",
+            },
+            {
+              c: 4,
+              w: 5,
+              s: "Social and Citizenship Studies",
+              t: "Community roles and responsibilities",
+              f: "p4-t1-w5-social-studies.html",
+            },
+            {
+              c: 4,
+              w: 5,
+              s: "Yoruba",
+              t: "Proverbs and sayings; meanings and usage",
+              f: "p4-t1-w5-yoruba.html",
+            },
+            {
+              c: 4,
+              w: 6,
+              s: "Basic Science",
+              t: "Seasons and changes in the environment",
+              f: "p4-t1-w6-basic-science.html",
+            },
+            {
+              c: 4,
+              w: 6,
+              s: "Cultural and Creative Arts",
+              t: "Crafting simple seasonal models",
+              f: "p4-t1-w6-creative-arts.html",
+            },
+            {
+              c: 4,
+              w: 6,
+              s: "Christian Religious Studies",
+              t: "Birth of Jesus Christ; significance of Christmas",
+              f: "p4-t1-w6-crs.html",
+            },
+            {
+              c: 4,
+              w: 6,
+              s: "English Studies",
+              t: "Reading comprehension; writing short stories",
+              f: "p4-t1-w6-english.html",
+            },
+            {
+              c: 4,
+              w: 6,
+              s: "Mathematics",
+              t: "Telling time; reading clocks and calendars",
+              f: "p4-t1-w6-mathematics.html",
+            },
+            {
+              c: 4,
+              w: 6,
+              s: "Nigerian History",
+              t: "Historical landmarks in Nigeria",
+              f: "p4-t1-w6-nigerian-history.html",
+            },
+            {
+              c: 4,
+              w: 6,
+              s: "Physical and Health Education",
+              t: "Safety rules at home and school",
+              f: "p4-t1-w6-phe.html",
+            },
+            {
+              c: 4,
+              w: 6,
+              s: "Social and Citizenship Studies",
+              t: "Environmental cleanliness and care",
+              f: "p4-t1-w6-social-studies.html",
+            },
+            {
+              c: 4,
+              w: 6,
+              s: "Yoruba",
+              t: "Yoruba idioms and their meaning",
+              f: "p4-t1-w6-yoruba.html",
+            },
+            {
+              c: 4,
+              w: 7,
+              s: "Basic Science",
+              t: "Waste management and recycling",
+              f: "p4-t1-w7-basic-science.html",
+            },
+            {
+              c: 4,
+              w: 7,
+              s: "Cultural and Creative Arts",
+              t: "Performing simple plays or skits",
+              f: "p4-t1-w7-creative-arts.html",
+            },
+            {
+              c: 4,
+              w: 7,
+              s: "Christian Religious Studies",
+              t: "The Good Samaritan; helping others",
+              f: "p4-t1-w7-crs.html",
+            },
+            {
+              c: 4,
+              w: 7,
+              s: "English Studies",
+              t: "Writing simple letters and paragraphs; comprehension",
+              f: "p4-t1-w7-english.html",
+            },
+            {
+              c: 4,
+              w: 7,
+              s: "Mathematics",
+              t: "Counting money; simple buying and selling transactions",
+              f: "p4-t1-w7-mathematics.html",
+            },
+            {
+              c: 4,
+              w: 7,
+              s: "Nigerian History",
+              t: "Nigerian heroes and heroines",
+              f: "p4-t1-w7-nigerian-history.html",
+            },
+            {
+              c: 4,
+              w: 7,
+              s: "Physical and Health Education",
+              t: "Importance of personal hygiene and sanitation",
+              f: "p4-t1-w7-phe.html",
+            },
+            {
+              c: 4,
+              w: 7,
+              s: "Social and Citizenship Studies",
+              t: "Rights and responsibilities of citizens",
+              f: "p4-t1-w7-social-studies.html",
+            },
+            {
+              c: 4,
+              w: 7,
+              s: "Yoruba",
+              t: "Conversational phrases used in marketplaces",
+              f: "p4-t1-w7-yoruba.html",
+            },
+            {
+              c: 4,
+              w: 8,
+              s: "Basic Science",
+              t: "Animal habitats and adaptation",
+              f: "p4-t1-w8-basic-science.html",
+            },
+            {
+              c: 4,
+              w: 8,
+              s: "Cultural and Creative Arts",
+              t: "Creating art from recycled materials",
+              f: "p4-t1-w8-creative-arts.html",
+            },
+            {
+              c: 4,
+              w: 8,
+              s: "Christian Religious Studies",
+              t: "Jesus heals the sick",
+              f: "p4-t1-w8-crs.html",
+            },
+            {
+              c: 4,
+              w: 8,
+              s: "English Studies",
+              t: "Reading and writing paragraphs; comprehension",
+              f: "p4-t1-w8-english.html",
+            },
+            {
+              c: 4,
+              w: 8,
+              s: "Mathematics",
+              t: "Simple word problems; addition and subtraction",
+              f: "p4-t1-w8-mathematics.html",
+            },
+            {
+              c: 4,
+              w: 8,
+              s: "Nigerian History",
+              t: "Traditional Nigerian architecture and its cultural value",
+              f: "p4-t1-w8-nigerian-history.html",
+            },
+            {
+              c: 4,
+              w: 8,
+              s: "Physical and Health Education",
+              t: "Teamwork and cooperation",
+              f: "p4-t1-w8-phe.html",
+            },
+            {
+              c: 4,
+              w: 8,
+              s: "Social and Citizenship Studies",
+              t: "Respecting others and conflict resolution",
+              f: "p4-t1-w8-social-studies.html",
+            },
+            {
+              c: 4,
+              w: 8,
+              s: "Yoruba",
+              t: "Family members and relationships; sentences",
+              f: "p4-t1-w8-yoruba.html",
+            },
+            {
+              c: 4,
+              w: 9,
+              s: "Basic Science",
+              t: "Transportation and its impact on the environment",
+              f: "p4-t1-w9-basic-science.html",
+            },
+            {
+              c: 4,
+              w: 9,
+              s: "Cultural and Creative Arts",
+              t: "Making models of vehicles or boats",
+              f: "p4-t1-w9-creative-arts.html",
+            },
+            {
+              c: 4,
+              w: 9,
+              s: "Christian Religious Studies",
+              t: "The parable of the lost sheep",
+              f: "p4-t1-w9-crs.html",
+            },
+            {
+              c: 4,
+              w: 9,
+              s: "English Studies",
+              t: "Writing letters to friends; descriptive writing",
+              f: "p4-t1-w9-english.html",
+            },
+            {
+              c: 4,
+              w: 9,
+              s: "Mathematics",
+              t: "Understanding distance and direction; mapping exercises",
+              f: "p4-t1-w9-mathematics.html",
+            },
+            {
+              c: 4,
+              w: 9,
+              s: "Nigerian History",
+              t: "Development of transportation in Nigeria",
+              f: "p4-t1-w9-nigerian-history.html",
+            },
+            {
+              c: 4,
+              w: 9,
+              s: "Physical and Health Education",
+              t: "Road and pedestrian safety rules",
+              f: "p4-t1-w9-phe.html",
+            },
+            {
+              c: 4,
+              w: 9,
+              s: "Social and Citizenship Studies",
+              t: "Community development activities",
+              f: "p4-t1-w9-social-studies.html",
+            },
+            {
+              c: 4,
+              w: 9,
+              s: "Yoruba",
+              t: "Transportation vocabulary in Yoruba",
+              f: "p4-t1-w9-yoruba.html",
+            },
+          ],
+          cur = +location.hash.slice(1) || 1,
+          esc = function (x) {
+            return x.replace(/[&<>"]/g, function (c) {
+              return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+            });
+          };
+        function show() {
+          var cs = [
+            ...new Set(
+              L.map(function (x) {
+                return x.c;
+              })
+            ),
+          ];
+          if (cs.indexOf(cur) < 0) cur = cs[0];
+          document.getElementById("tabs").innerHTML = cs
+            .map(function (c) {
+              return (
+                '<button aria-pressed="' +
+                (c == cur) +
+                '" data-c="' +
+                c +
+                '">Primary ' +
+                c +
+                "</button>"
+              );
+            })
+            .join("");
+          var h = "";
+          for (var w = 1; w <= 10; w++) {
+            var r = L.filter(function (x) {
+              return x.c == cur && x.w == w;
+            });
+            if (!r.length) continue;
+            h +=
+              "<h2>Week " +
+              w +
+              '</h2><div class="grid">' +
+              r
+                .map(function (x) {
+                  return (
+                    '<a class="card" href="' +
+                    x.f +
+                    '"><span class="chip">' +
+                    esc(x.s) +
+                    "</span><strong>" +
+                    esc(x.t) +
+                    "</strong></a>"
+                  );
+                })
+                .join("") +
+              "</div>";
+          }
+          document.getElementById("list").innerHTML = h;
+        }
+        document.getElementById("tabs").onclick = function (e) {
+          var c = e.target.dataset && e.target.dataset.c;
+          if (c) {
+            cur = +c;
+            location.hash = c;
+            show();
+          }
+        };
+        show();
+      </script>
+    </main>
+  </body>
+</html>
