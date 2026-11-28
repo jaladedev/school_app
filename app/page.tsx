@@ -49,6 +49,12 @@ export default function HomePage() {
             >
               Sign in to your school
             </Link>
+            <a
+              href="/lessons/index.html"
+              className="rounded-lg border border-ink px-5 py-3 font-medium text-ink transition hover:bg-ink hover:text-paper"
+            >
+              Watch animated lessons
+            </a>
           </div>
         </div>
 
